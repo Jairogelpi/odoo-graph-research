@@ -1,0 +1,6 @@
+{
+ "python": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+ "plataforma": "Windows-11-10.0.26300-SP0",
+ "dependencias": "solo biblioteca est\u00e1ndar; psutil opcional para medir memoria",
+ "nota": "experimento en un \u00fanico equipo"
+}

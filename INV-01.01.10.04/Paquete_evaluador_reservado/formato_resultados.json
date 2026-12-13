@@ -1,0 +1,8 @@
+{
+  "evaluador": "<nombre o identificador>",
+  "clasificacion_previa": {"fecha": "<ISO>", "sha256_documento": "<hash>", "capacidades": {"<id>": "obligatoria_v0.1 | extensibilidad_futura | fuera_de_alcance"}},
+  "resultados": [
+    {"instancia": "<id>", "candidata": "A1|A2|A4", "orden_candidatas": ["A1", "A2", "A4"], "resultado": "correcta | incorrecta | abstencion_explicita | no_soportada | error_de_ejecucion",
+     "detalle": "<respuesta, motivo de la abstención o excepción>", "t_consulta_s": 0.0, "post_apertura": false, "clasificacion_de_fallo": "representacion | traduccion | reconciliacion | algoritmo_de_consulta | oraculo | implementacion | null"}
+  ]
+}
