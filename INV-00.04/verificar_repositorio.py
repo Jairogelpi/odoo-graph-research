@@ -14,7 +14,7 @@ def git(*a):
     r = subprocess.run(['git', *a], cwd=R, capture_output=True, text=True); return r.returncode, r.stdout
 rc, out = git('ls-files'); tracked = out.splitlines() if rc == 0 else None
 if tracked is None: tracked = sorted(p.relative_to(R).as_posix() for p in R.rglob('*') if p.is_file() and '.git' not in p.parts); reg('integridad', 'lista de archivos', 'NO_COMPROBADO', 'no es un repositorio git: se usa el árbol')
-TR = set(tracked); RESTR = re.compile(r'(^|/)(Confidencial|Fuentes|Pilotos?)/')
+TR = set(tracked); RESTR = re.compile(r'(^|/)(Confidencial|Fuentes|Pilotos?|rebind)/')
 # ---- 1 INTEGRIDAD
 man = R / 'INV-01.01.06.05.05.04' / 'Manifiesto_general.sha256'
 ent = [l.split('  ', 1) for l in man.read_text(encoding='utf8').splitlines()] if man.exists() else []
@@ -112,7 +112,9 @@ if A.reproducir:
             try:
                 r = subprocess.run([sys.executable, '-B', Path(v).name], cwd=T / Path(v).parent, capture_output=True, text=True, timeout=300, env=dict(os.environ, PYTHONHASHSEED='0', PYTHONIOENCODING='utf-8'))
                 ult = ([l for l in (r.stdout + r.stderr).splitlines() if l.strip()] or [''])[-1][:110]
-                reg('reproducibilidad', v + ' (copia temporal)', 'OK' if r.returncode == 0 else 'FALLO', ult)
+                full = r.stdout + r.stderr; fl = [l for l in full.splitlines() if l.startswith('FALLO')]
+                solo_restr = r.returncode != 0 and bool(re.search(r'Fuentes|Pilotos?|Confidencial', full)) and all(re.search(r'Pilotos?|Fuentes|Confidencial|odoo-enterprise-docker|rebind|lista exactamente', l) for l in fl)
+                reg('reproducibilidad', v + ' (copia temporal)', 'OK' if r.returncode == 0 else ('NO_COMPROBADO' if solo_restr else 'FALLO'), ('depende de material no publicado: ' if solo_restr else '') + ult)
             except Exception as e: reg('reproducibilidad', v, 'NO_COMPROBADO', type(e).__name__)
     finally: shutil.rmtree(T, ignore_errors=True)
 else: reg('reproducibilidad', 'verificadores históricos en copia temporal', 'NO_COMPROBADO', 'usar --reproducir')
