@@ -259,3 +259,11 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |ID|Cubre|Sin cubrir|
 |---|---|---|
 |09.01|inventario de 12 mecanismos, 35 propiedades de observabilidad, 5 modalidades (1 con evidencia), contrato, arquitectura, protocolo de validación|extracción automática de código (AST) y XML, interfaces externas, permisos, Odoo.sh/Online, segunda instalación|
+
+## INV-00.04 · Auditoría de suficiencia científica, reproducibilidad y preparación · 13 de diciembre de 2026
+
+[Informe](INV-00.04/Informe.md) · [Hallazgos](INV-00.04/Registro_hallazgos.md) · [Reproducibilidad](INV-00.04/Matriz_reproducibilidad.md) · [Verificadores](INV-00.04/Revision_verificadores.md) · [Analizador](INV-00.04/Evaluacion_analizador.md) · [Extractores](INV-00.04/Matriz_extractores.md) · [Antecedentes](INV-00.04/Reconciliacion_historica.md) · [Requisitos](INV-00.04/Catalogo_requisitos.md) · [Benchmark](INV-00.04/Benchmark_representacion.md) · [Bloqueos](INV-00.04/Matriz_bloqueos.md) · [Decisión](INV-00.04/Decision_GO_NOGO.md)
+
+|ID|Cubre|Sin cubrir|
+|---|---|---|
+|00.04|inventario y conciliación de 385 archivos; reproducibilidad por niveles; verificadores con pruebas negativas; evaluación del analizador; cobertura efectiva de extractores; 80 REQ catalogados; benchmark de 18 problemas|reconciliación individual de requisitos (AUD-01), series L/Rebind/VC/RC1/OBS/GEN-01/CMP-01, 122 requisitos históricos, validez científica afirmación-por-afirmación, conjunto reservado|

@@ -1,0 +1,37 @@
+# Odoo Graph Representation Benchmark (propuesto, para congelar antes de la fase 10)
+Define **problemas, no soluciones**. Ninguna representación (grafo de propiedades, multigrafo, hipergrafo, temporal, tipos, Datalog, máquinas de estados, procedencia, IR) se selecciona aquí. Cada candidata se evaluará con las **mismas entradas, consultas y criterios**. Los datos de desarrollo son las capturas de [07.01](../INV-01.01.07.01/Informe.md) y [08.02](../INV-01.01.08.02/Informe.md); **no son un conjunto ciego** (ya informaron el diseño). Hash de congelación: [Benchmark_congelado.sha256](Benchmark_congelado.sha256).
+
+**Formato de cada problema:** Entrada (captura/subconjunto) · Consulta o problema · Resultado esperado (con cifra de las capturas) · Justificación independiente (de dónde procede el esperado, sin usar la representación) · Contraejemplo (qué respuesta sería incorrecta) · Criterio de aceptación · Estado: **v0.1** (debe resolverse en el primer núcleo) o **futuro** (debe poder incorporarse sin rediseñar).
+|ID|Capacidad|Entrada|Consulta/problema|Resultado esperado|Justificación independiente|Contraejemplo|Criterio de aceptación|Estado|
+|---|---|---|---|---|---|---|---|---|
+|B01|Identidades distintas (clase, modelo, campo, tabla, columna)|08.02 registro+catálogo|¿Qué entidades corresponden a `sale.order.line.order_id` y cuántas son distintas?|1 campo, 1 columna `sale_order_line.order_id`, 1 tabla, 1 modelo; ninguna se funde con otra|definiciones del ORM y del catálogo (08.01 M01–M20)|tratar modelo y tabla como la misma entidad|las 5 entidades se devuelven distintas y enlazadas|v0.1|
+|B02|Almacenamiento compartido|08.02 X03, X15|¿Qué modelos usan la tabla `ir_actions`?|2 modelos (`ir.actions.act_window_close`, `ir.actions.actions`) más subtablas con PK compartida (X15) sobre **1** entidad física|08.02 F11/X03|duplicar la tabla por modelo|1 entidad física, ≥ 2 correspondencias|v0.1|
+|B03|Correspondencias múltiples Many2many|08.02 X16|¿Cuál es la tabla de `discuss_channel_member` y cuántos campos Many2many la usan?|1 tabla; es tabla de modelo y de relación a la vez (3 casos de X16)|catálogo + registro|clasificarla solo como relación|ambas funciones conservadas|v0.1|
+|B04|Herencia y delegación|07.01 (`_inherits`, delegados)|¿Qué campos de `res.users` proceden de `res.partner` por delegación?|los 51 campos relacionales `inherited` de `res.users` (la captura 07.01 solo registra relacionales) con su origen; igual en dos extracciones|campo `inherited`/`_inherits` del registro|listarlos como propios|conjunto exacto y procedencia por campo|v0.1|
+|B05|Relaciones inversas|07.01|¿Qué campo One2many invierte `sale.order.line.order_id`?|`sale.order.order_line` (inverse_name = `order_id`)|atributo `inverse_name`|devolver un campo no relacionado|resultado exacto y simétrico|v0.1|
+|B06|Pseudorrelaciones|07.01, 08.02 X04|¿Qué relaciones lógicas carecen de FK y por qué?|48 Many2one sin FK: 8 con comodelo `ir_actions`, 40 `company_dependent`|08.02 X04|asumir FK = relación|las 48 identificadas, con motivo|v0.1|
+|B07|Dependencias múltiples|06.07 (`depends`)|¿Qué campos recalculan si cambia el campo X con dependencia compuesta?|conjunto cerrado de la relación de disparo (ver 06.07.01–02)|[Informe 06.07.02](../INV-01.01.06.07.02/Informe.md)|una arista binaria por dependencia|conjunto exacto; la dependencia conserva sus *n* componentes|futuro (v0.1 almacena sin evaluar)|
+|B08|Evidencias contradictorias|08.02 F9|Presentar el estado de `inv00.effect.attempt.capability_id` FK|metadato dice «existe»; catálogo no tiene la FK; ambas observaciones conservadas y reconciliadas como «diferencia no explicada»|08.02 F9|descartar una|ambas observaciones consultables con su fuente|v0.1|
+|B09|Estado desconocido|08.02 X12, no_comparable|¿Qué valor tiene la propiedad X de `res_users.password`?|`desconocido/no observado`, no un valor inventado|7 columnas sin campo|devolver nulo sin estado|estado explícito ≠ ausencia|v0.1|
+|B10|Cambio entre revisiones|07.01 vs 08.02 (misma instalación) + mutaciones sintéticas del catálogo|¿Qué cambió al añadir la columna Y?|1 columna añadida; resto sin cambio|mutación conocida (copia de captura)|reportar cambios espurios por OID|diff exacto, sin diferencias efímeras|futuro|
+|B11|Efectos indirectos / impacto|07.01 + 06.07.07|Distinguir «alcanzable por FK en cascada» de «afectado por un borrado»|897 FK con `ON DELETE CASCADE` en el catálogo de 08.02 (308 de Many2one con `ondelete=cascade` en 07.01; el resto, tablas Many2many) son alcanzabilidad estructural; el efecto real exige datos|08.02 F4/F5; 06.07.07|equiparar alcanzabilidad a efecto|la respuesta marca «posible» vs «ocurrido»|futuro|
+|B12|Restricciones físicas|08.02 F7/F8|¿Qué definición efectiva tiene el índice `account_account__account_type_index`?|btree, columna `account_type`, válido, no parcial|catálogo|identificarlo solo por nombre|distingue un índice homónimo con otra definición (A01–A04)|v0.1|
+|B13|Autorización|(sin captura)|¿Quién puede leer el modelo M?|`no observado/no observable` en v0.1|09.01 OB31|inventar permisos|estado explícito|futuro|
+|B14|Procedencia|08.02|Para el hecho «la FK F tiene `ON DELETE cascade`», ¿quién lo afirma?|catálogo (captura original + hash), y el registro como declarado efectivo|contrato de observación|dato sin fuente|cadena fuente→captura verificable|v0.1|
+|B15|Operaciones: intención, ejecución, efecto, resultado|06.07.07|Una excepción en `write`: ¿está revertido?|no se puede afirmar sin observar (excepción ≠ reversión garantizada)|[06.07.07](../INV-01.01.06.07.07/Informe.md)|asumir reversión|cuatro estados distintos|futuro|
+|B16|Extensibilidad (vistas, automatizaciones, agentes)|(sin captura)|¿Se puede añadir un tipo de entidad «vista» sin cambiar identidad y procedencia?|sí, con el mismo contrato de observación|requisito REQ-AUD-06|rediseñar el identificador|incorporación en una prueba sintética|futuro|
+|B17|Reconciliación temporal|(sintético)|Dos capturas con estados distintos por una modificación concurrente|clasificar como «inconsistencia de captura», no de Odoo|REQ-AUD-01|tratarla como incoherencia de Odoo|clase de captura con ventana temporal|futuro|
+|B18|Colisión de esquemas/nombres|08.02 E01 (sintético)|Dos relaciones `res_partner` en esquemas distintos|2 entidades|E01|fundirlas|2 entidades|v0.1|
+
+## Conjuntos
+|Conjunto|Contenido|Acceso|
+|---|---|---|
+|Desarrollo|B01–B18 sobre las capturas ya existentes|abierto; **no ciego**|
+|Reservado|**≥ 6 problemas nuevos** redactados por una persona distinta del diseñador de la representación y, si es viable, sobre otra instalación compatible; se registra **solo su hash** antes del diseño|**no se accede** hasta la evaluación; el diseñador no lo ve|
+**Compromiso:** el titular genera el conjunto reservado, calcula su SHA-256 y lo anota en este repositorio antes de comenzar el diseño de la fase 10. Si no puede hacerlo, la evaluación final queda limitada a los problemas de desarrollo y se declara como tal. **No se ha creado ningún conjunto reservado en esta auditoría.**
+
+## Reglas de evaluación
+1. Las mismas entradas y consultas para todas las representaciones; resultados y tiempos guardados.
+2. Ningún cambio de problemas tras ver resultados (cambios → nueva revisión conservando la anterior).
+3. Una representación se descarta solo con una consulta que no puede expresar, no por preferencia.
+4. No todos los problemas «futuro» se implementan en v0.1, pero ninguna candidata puede impedirlos.

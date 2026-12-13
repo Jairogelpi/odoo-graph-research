@@ -1,0 +1,93 @@
+[
+ {
+  "verificador": "INV-01.01.06.05.04.03/verificar_huellas.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 2,
+  "ultima_linea": "OK  3 huellas de bloque",
+  "segundos": 0.6
+ },
+ {
+  "verificador": "INV-01.01.06.05.05.04/verificar_general.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 202,
+  "ultima_linea": "fallos: 202",
+  "segundos": 11.9
+ },
+ {
+  "verificador": "INV-01.01.06.06.03/verificar_evidencias.py",
+  "codigo_salida": 0,
+  "lineas_FALLO": 1,
+  "ultima_linea": "FALLOS: 0",
+  "segundos": 1.1
+ },
+ {
+  "verificador": "INV-01.01.06.07.03/verificar_referencias.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 0,
+  "ultima_linea": "FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\clon_inv0004_4247\\\\INV-01.01.06.07.03\\\\Fuentes\\\\orm_fields_relational.py'",
+  "segundos": 0.4
+ },
+ {
+  "verificador": "INV-01.01.06.07.04/verificar_referencias.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 0,
+  "ultima_linea": "FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\clon_inv0004_4247\\\\INV-01.01.06.07.04\\\\Fuentes\\\\orm_registry.py'",
+  "segundos": 0.3
+ },
+ {
+  "verificador": "INV-01.01.06.07.05/verificar_referencias.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 0,
+  "ultima_linea": "FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\clon_inv0004_4247\\\\INV-01.01.06.07.05\\\\Fuentes\\\\orm_models.py'",
+  "segundos": 0.4
+ },
+ {
+  "verificador": "INV-01.01.06.07.06/verificar_referencias.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 0,
+  "ultima_linea": "FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\clon_inv0004_4247\\\\INV-01.01.06.07.06\\\\Fuentes\\\\orm_fields_relational.py'",
+  "segundos": 0.3
+ },
+ {
+  "verificador": "INV-01.01.06.07.07/verificar_evidencias.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 0,
+  "ultima_linea": "FileNotFoundError: [WinError 3] El sistema no puede encontrar la ruta especificada: 'Pilotos'",
+  "segundos": 1.1
+ },
+ {
+  "verificador": "INV-01.01.06.07.08/verificar_sintesis.py",
+  "codigo_salida": 0,
+  "lineas_FALLO": 0,
+  "ultima_linea": "archivos: 13 Â· fallos: 0",
+  "segundos": 0.3
+ },
+ {
+  "verificador": "INV-01.01.07.01/verificar_evidencias.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 6,
+  "ultima_linea": "FALLO hash de extracciÃ³n ausente del registro",
+  "segundos": 2.2
+ },
+ {
+  "verificador": "INV-01.01.08.01/verificar_referencias.py",
+  "codigo_salida": 0,
+  "lineas_FALLO": 0,
+  "ultima_linea": "Fuera de rango: 0",
+  "segundos": 0.2
+ },
+ {
+  "verificador": "INV-01.01.08.02/verificar_evidencias.py",
+  "codigo_salida": 1,
+  "lineas_FALLO": 11,
+  "ultima_linea": "FALLO hash ausente del registro: 2 fisico",
+  "segundos": 5.6
+ },
+ {
+  "verificador": "INV-01.01.09.01/verificar.py",
+  "codigo_salida": 0,
+  "lineas_FALLO": 0,
+  "ultima_linea": "fallos: 0",
+  "segundos": 1.0
+ }
+]

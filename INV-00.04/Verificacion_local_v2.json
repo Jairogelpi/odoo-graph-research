@@ -1,0 +1,152 @@
+[
+ {
+  "tipo": "integridad",
+  "comprobacion": "manifiesto general (266 entradas)",
+  "estado": "OK",
+  "detalle": "{'OK': 266}"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "archivos publicados fuera del manifiesto general",
+  "estado": "NO_COMPROBADO",
+  "detalle": "165 (cubiertos, si lo están, por manifiestos propios de su carpeta)"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "manifiestos .sha256 por carpeta",
+  "estado": "OK",
+  "detalle": "{'NO_COMPROBADO': 1080, 'OK': 17}"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "enlaces .md a archivos del repositorio",
+  "estado": "FALLO",
+  "detalle": "427 rotos (ej. [('INV-01.01.06.05.03.02/Corte_anterior/COVERAGE_MATRIX.md', 'INV-00.03/Informe.md'), ('INV-01.01.06.05.03.02/Corte_anterior/COVERAGE_MATRIX.md', 'INV-01.01.06.05.03.01/Efectos.md')])"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "enlaces .md a material restringido no publicado (Fuentes/Confidencial/Pilotos)",
+  "estado": "OK",
+  "detalle": "0"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "enlaces .md a archivos fuera del repositorio (carpetas hermanas del escritorio)",
+  "estado": "OK",
+  "detalle": "0; no reproducibles desde un clon"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "identificadores K: únicos y contiguos",
+  "estado": "OK",
+  "detalle": "139 definidos (K1–K139); duplicados []"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "identificadores Q y REQ: definición verificable por máquina",
+  "estado": "NO_COMPROBADO",
+  "detalle": "se definen en prosa («Se abren Q23–Q30», «**REQ-REL-01** …»), sin tabla: no se pueden detectar duplicados ni huecos automáticamente"
+ },
+ {
+  "tipo": "validez",
+  "comprobacion": "cada K tiene celda de evidencia no vacía (consistencia estructural, NO corrección)",
+  "estado": "OK",
+  "detalle": "0 de 139 con la celda de evidencia vacía: []"
+ },
+ {
+  "tipo": "validez",
+  "comprobacion": "correspondencia afirmación–evidencia–conclusión",
+  "estado": "NO_COMPROBADO",
+  "detalle": "requiere revisión humana o por pares; ningún verificador automático la establece"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "patrón «token» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "estado": "OK",
+  "detalle": "candidatos: []"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "patrón «clave_privada» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "estado": "OK",
+  "detalle": "candidatos: []"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "patrón «secreto_asignado» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "estado": "OK",
+  "detalle": "candidatos: []"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "patrón «correo_personal» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "estado": "OK",
+  "detalle": "candidatos: []"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "patrón «ruta_usuario» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "estado": "FALLO",
+  "detalle": "candidatos: ['INV-01.01.01/Informe.md', 'INV-01.01.02/Informe.md', 'INV-01.01.05.01/Inventario.md', 'REA_INV-00.03.json']"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "patrón «termino_historico_sensible» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "estado": "OK",
+  "detalle": "candidatos: []"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "archivos binarios no analizados",
+  "estado": "OK",
+  "detalle": "0"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "ninguna ruta restringida (Confidencial/Fuentes/Pilotos) versionada",
+  "estado": "OK",
+  "detalle": "[]"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "historial git (1 revisiones): token, clave privada, correo",
+  "estado": "OK",
+  "detalle": "revisiones analizadas: 1"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "ACL (descripción de permisos; NO es una comprobación de acceso efectivo)",
+  "estado": "OK",
+  "detalle": "identidades: 3; generales: []"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "acceso efectivo con identidad no autorizada",
+  "estado": "NO_COMPROBADO",
+  "detalle": "bloqueo del titular (no realizado)"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "copia cifrada de recuperación",
+  "estado": "NO_COMPROBADO",
+  "detalle": "bloqueo del titular (no realizado)"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "README raíz",
+  "estado": "NO_COMPROBADO",
+  "detalle": "ausente: documentación pendiente"
+ },
+ {
+  "tipo": "seguridad",
+  "comprobacion": "licencia del proyecto",
+  "estado": "NO_COMPROBADO",
+  "detalle": "decisión del titular pendiente; no se selecciona ninguna"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "verificadores históricos en copia temporal",
+  "estado": "NO_COMPROBADO",
+  "detalle": "usar --reproducir"
+ }
+]

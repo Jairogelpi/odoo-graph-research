@@ -1,0 +1,10 @@
+# Matriz de reproducibilidad (INV-00.04)
+Cinco niveles, **separados**. Un resultado «0 fallos» local pertenece solo al nivel A.
+|Nivel|Qué se puede reproducir|Requiere|Estado|Evidencia|
+|---|---|---|---|---|
+|A Verificación local completa|todos los verificadores históricos, con `Fuentes/`, `Pilotos/` y `Confidencial/`|el equipo del titular|**OK** (0 fallos en los verificadores históricos; ver 08.02 y 09.01)|ejecuciones previas|
+|B Repositorio público (clon)|integridad (hashes, enlaces, identificadores), seguridad de patrones, 07.01/08.02/09.01 (análisis desde capturas), 06.07.08|clon con bytes preservados (`.gitattributes`)|**OK tras la corrección local** (v2 en copia temporal: los verificadores 07.01, 08.02, 09.01, 06.07.08, 06.06.03 y huellas pasan); **antes: FALLO** (H-01); pendiente publicar la corrección|[Verificacion_local_v2.json](Verificacion_local_v2.json), [Reproduccion_clon.json](Reproduccion_clon.json)|
+|C Reproducción sin Odoo|análisis y reconciliación desde las capturas JSON (08.02, 09.01, esta auditoría); matrices|Python estándar|**OK** (`analizar.py`, `posthoc.py`, `matrices.py`, `artefactos.py`)|08.02 verificar_evidencias|
+|D Reproducción con instalación compatible|nuevas extracciones (07.01, 08.02)|Docker, imagen de Odoo Enterprise (licencia), copia de la instalación|**no verificable públicamente**; infraestructura documentada, **no se repitió en esta auditoría**|`laboratorio.py`|
+|E Solo personal autorizado|evidencia confidencial (Q-S15), código fuente de Odoo (`Fuentes/`), pilotos|acceso del titular|**no verificable desde el repositorio público** (a propósito); los hashes de `Fuentes.sha256` se publican pero no sus archivos|manifiestos|
+**Archivos no reproducibles desde el clon (por diseño):** 45 pilotos (Pilotos/), 12 carpetas `Fuentes/`, `Confidencial/`, `rebind/`. **Procedimiento desde un clon limpio:** `git clone`, `python -B INV-00.04/verificar_repositorio.py --reproducir`; los resultados `NO_COMPROBADO` son esperables (acceso efectivo, copia cifrada, licencia, revisión científica).

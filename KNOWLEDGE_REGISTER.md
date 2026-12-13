@@ -384,3 +384,19 @@ Predicciones: 6 respaldadas, 5 refutadas (F1, F6, F8, F9, F12), 1 exploratoria. 
 |K139|2 · Hipótesis de diseño|Alcance propuesto de v0.1: núcleo estructural y de solo lectura con evidencia, normalización y reconciliación de cinco clases; lo dinámico, XML y la detección de revisiones, posteriores.|[Arquitectura](INV-01.01.09.01/Arquitectura_adquisicion.md)|
 
 Sin experimentos nuevos. Los puntos de 01–06.07 se citan de informes aceptados, sin reinspección. «K134» es el identificador citado por REQ-OBS-07 como referencia al principio de observación local (K128–K133 de 08.02 + K134).
+
+## INV-00.04 · Auditoría de suficiencia científica, reproducibilidad y preparación · 13 de diciembre de 2026
+
+[Informe](INV-00.04/Informe.md) · [Hallazgos](INV-00.04/Registro_hallazgos.md) · [Reproducibilidad](INV-00.04/Matriz_reproducibilidad.md) · [Verificadores](INV-00.04/Revision_verificadores.md) · [Analizador](INV-00.04/Evaluacion_analizador.md) · [Extractores](INV-00.04/Matriz_extractores.md) · [Antecedentes](INV-00.04/Reconciliacion_historica.md) · [Requisitos](INV-00.04/Catalogo_requisitos.md) · [Benchmark](INV-00.04/Benchmark_representacion.md) · [Bloqueos](INV-00.04/Matriz_bloqueos.md) · [Decisión](INV-00.04/Decision_GO_NOGO.md)
+
+|ID|Nivel|Afirmación|Evidencia|
+|---|---|---|---|
+|K140|3 · Auditoría|Los hashes de los manifiestos no se reproducían desde un clon: 224 de 385 archivos publicados diferían por conversión de fin de línea; corregido localmente con `.gitattributes`, sin publicar.|[H-01](INV-00.04/Registro_hallazgos.md), [Matriz](INV-00.04/Matriz_reproducibilidad.md)|
+|K141|3 · Auditoría|Los recuentos externos (385 / 266 / 221 / 45 / 164) se verifican; los 45 ausentes son pilotos listados en el manifiesto pero excluidos del repositorio.|[Conciliación](INV-00.04/Conciliacion_manifiesto.json)|
+|K142|3 · Auditoría|El verificador general histórico tiene tres defectos (ACL fallida = correcta, `.jsonl` sin analizar, falso positivo de 08.01 sin fuentes); v2 los corrige sin modificar los históricos.|[Revisión](INV-00.04/Revision_verificadores.md)|
+|K143|4 · Experimento (copias de capturas)|El analizador congelado de 08.02 no detecta índices homónimos con otra definición, definiciones físicas distintas con comentario intacto ni tablas homónimas en otro esquema (8 de 20 mutaciones); F7/F8 acreditan nombres y comentarios, no definiciones.|[Evaluación](INV-00.04/Evaluacion_analizador.md)|
+|K144|3 · Auditoría|Cobertura implementada de los extractores: completa en 14 de 35 propiedades; la observabilidad de 09.01 (25/35) es teórica. OB13 es `ondelete` efectivo, no declarado.|[Matriz](INV-00.04/Matriz_extractores.md)|
+|K145|1 · Sin evidencia propia|Los 122 requisitos históricos no se han localizado ni reconciliado.|[Antecedentes](INV-00.04/Reconciliacion_historica.md)|
+|K146|3 · Auditoría|No hay credenciales ni términos sensibles en los 386 archivos de texto versionados ni en el historial git (1 revisión); la licencia y el acceso efectivo con una identidad no autorizada no están comprobados.|[v2](INV-00.04/Verificacion_local_v2.json)|
+
+Decisión: fase 10 **GO condicionado**; implementar v0.1 **NO-GO** ([Decisión](INV-00.04/Decision_GO_NOGO.md)).

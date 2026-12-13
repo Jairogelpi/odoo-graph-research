@@ -1,0 +1,189 @@
+{
+ "linea_base": {
+  "F1": "refutada",
+  "F10": "respaldada",
+  "F11": "exploratoria",
+  "F12": "refutada",
+  "F2": "respaldada",
+  "F3": "respaldada",
+  "F4": "respaldada",
+  "F5": "respaldada",
+  "F6": "refutada",
+  "F7": "respaldada",
+  "F8": "refutada",
+  "F9": "refutada"
+ },
+ "casos": [
+  {
+   "id": "A01",
+   "mutacion": "índice de campo: mismo nombre, otra columna (columnas e indexdef)",
+   "esperado": "detectada",
+   "obtenido": "NO_DETECTADA",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "A02",
+   "mutacion": "índice de campo: mismo nombre, método hash",
+   "esperado": "detectada",
+   "obtenido": "NO_DETECTADA",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "A03",
+   "mutacion": "índice de campo inválido (indisvalid=false)",
+   "esperado": "detectada",
+   "obtenido": "NO_DETECTADA",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "A04",
+   "mutacion": "índice de campo parcial (WHERE)",
+   "esperado": "detectada",
+   "obtenido": "NO_DETECTADA",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "B01",
+   "mutacion": "FK: ON DELETE cascade→set null",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F5"
+   ]
+  },
+  {
+   "id": "B02",
+   "mutacion": "FK: apunta a otra tabla destino",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F5"
+   ]
+  },
+  {
+   "id": "B03",
+   "mutacion": "FK: no validada",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F4",
+    "X11_fk_duplicada_misma_columna"
+   ]
+  },
+  {
+   "id": "B04",
+   "mutacion": "FK: diferible",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F4",
+    "X11_fk_duplicada_misma_columna"
+   ]
+  },
+  {
+   "id": "B05",
+   "mutacion": "FK: ON UPDATE cascade",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F4",
+    "X11_fk_duplicada_misma_columna"
+   ]
+  },
+  {
+   "id": "B06",
+   "mutacion": "FK añadida sin contraparte en el ORM",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F5"
+   ]
+  },
+  {
+   "id": "B07",
+   "mutacion": "FK con columna de origen duplicada (compuesta aparente)",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F4",
+    "F5",
+    "X04_m2o_sin_fk",
+    "X11_fk_duplicada_misma_columna"
+   ]
+  },
+  {
+   "id": "C01",
+   "mutacion": "UNIQUE declarado: definición física distinta, comentario intacto",
+   "esperado": "detectada",
+   "obtenido": "NO_DETECTADA",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "C02",
+   "mutacion": "CHECK declarado: definición física distinta, comentario intacto",
+   "esperado": "detectada",
+   "obtenido": "NO_DETECTADA",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "D01",
+   "mutacion": "columna física renombrada (falta la esperada)",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F2"
+   ]
+  },
+  {
+   "id": "D02",
+   "mutacion": "tipo físico cambiado (varchar→integer)",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F2"
+   ]
+  },
+  {
+   "id": "D03",
+   "mutacion": "NOT NULL retirado de una columna `required` almacenada",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F3"
+   ]
+  },
+  {
+   "id": "E01",
+   "mutacion": "tabla homónima en otro esquema (colisión de nombre)",
+   "esperado": "detectada",
+   "obtenido": "NO_DETECTADA",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "E02",
+   "mutacion": "tabla física sin modelo (debe clasificarse en F11)",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": []
+  },
+  {
+   "id": "F01",
+   "mutacion": "F9: FK reflejada ausente en su tabla pero con el mismo nombre en otra tabla",
+   "esperado": "detectada",
+   "obtenido": "detectada",
+   "comprobaciones_afectadas": [
+    "F5",
+    "X04_m2o_sin_fk"
+   ]
+  },
+  {
+   "id": "G01",
+   "mutacion": "F12 post hoc: dos registros que difieren en un nombre con forma hexadecimal (0xa1 / 0xb2)",
+   "esperado": "detectada",
+   "obtenido": "OCULTADA por la normalización post hoc",
+   "comprobaciones_afectadas": [
+    "posthoc.norm"
+   ]
+  }
+ ]
+}

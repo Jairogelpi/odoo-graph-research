@@ -221,3 +221,9 @@ Fase 08 original completada dentro de su alcance (estático + extracción físic
 [Informe](INV-01.01.09.01/Informe.md) · [Mecanismos](INV-01.01.09.01/Inventario_mecanismos.md) · [Matriz de observabilidad](INV-01.01.09.01/Matriz_observabilidad.md) · [Cobertura por modalidad](INV-01.01.09.01/Matriz_cobertura_instalacion.md) · [Contrato](INV-01.01.09.01/Contrato_observacion.md) · [Arquitectura](INV-01.01.09.01/Arquitectura_adquisicion.md) · [Protocolo de validación](INV-01.01.09.01/Protocolo_validacion.md) · [Propuesta de cierre](INV-01.01.09.01/Propuesta_cierre_fase09.md) · [Preguntas](INV-01.01.09.01/Preguntas.md) · [Requisitos](INV-01.01.09.01/Requisitos_candidatos.md)
 
 Fase 09 estudiada documentalmente; [propuesta de cierre](INV-01.01.09.01/Propuesta_cierre_fase09.md) **pendiente de aprobación**. Siguiente: fase 10 (formalización), con la entrada de problemas listada en la propuesta. Odoo Graph Core v0.1 no iniciado.
+
+## INV-00.04 · Auditoría de suficiencia científica, reproducibilidad y preparación · 13 de diciembre de 2026
+
+[Informe](INV-00.04/Informe.md) · [Hallazgos](INV-00.04/Registro_hallazgos.md) · [Reproducibilidad](INV-00.04/Matriz_reproducibilidad.md) · [Verificadores](INV-00.04/Revision_verificadores.md) · [Analizador](INV-00.04/Evaluacion_analizador.md) · [Extractores](INV-00.04/Matriz_extractores.md) · [Antecedentes](INV-00.04/Reconciliacion_historica.md) · [Requisitos](INV-00.04/Catalogo_requisitos.md) · [Benchmark](INV-00.04/Benchmark_representacion.md) · [Bloqueos](INV-00.04/Matriz_bloqueos.md) · [Decisión](INV-00.04/Decision_GO_NOGO.md)
+
+Puerta de control entre la fase 09 y la 10: **GO condicionado** a (a) aprobación del [benchmark](INV-00.04/Benchmark_representacion.md) y conjunto reservado, (b) publicación de la corrección de reproducibilidad. v0.1 y operaciones empresariales: NO-GO. La fase 10 **no se ha iniciado**.

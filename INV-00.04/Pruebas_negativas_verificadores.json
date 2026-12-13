@@ -1,0 +1,93 @@
+[
+ {
+  "id": "N01",
+  "mutacion": "un bit alterado en un archivo del manifiesto general",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N02",
+  "mutacion": "archivo del manifiesto general eliminado",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N03",
+  "mutacion": "analizador congelado de 08.02 modificado (listado en Congelado.sha256)",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N04",
+  "mutacion": "token con forma de credencial en un .jsonl",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N05",
+  "mutacion": "archivo bajo Confidencial/ versionado",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N06",
+  "mutacion": "enlace roto en un .md",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N07",
+  "mutacion": "identificador K duplicado",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N08",
+  "mutacion": "el comando de ACL no existe/falla",
+  "esperado": "NO_COMPROBADO",
+  "obtenido": "NO_COMPROBADO",
+  "detectado": true
+ },
+ {
+  "id": "N09",
+  "mutacion": "histórico 08.02: captura corrompida",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N10",
+  "mutacion": "histórico 07.01: captura eliminada",
+  "esperado": "FALLO",
+  "obtenido": "FALLO",
+  "detectado": true
+ },
+ {
+  "id": "N11",
+  "mutacion": "histórico 08.01: fuentes ausentes (clon público)",
+  "esperado": "FALLO",
+  "obtenido": "FALSO_POSITIVO(rc=0: Fuera de rango: 0)",
+  "detectado": false
+ },
+ {
+  "id": "N12",
+  "mutacion": "histórico general: ¿analiza .jsonl en el escaneo sensible?",
+  "esperado": "FALLO",
+  "obtenido": "NO_DETECTADO(.jsonl no se analiza)",
+  "detectado": false
+ },
+ {
+  "id": "N13",
+  "mutacion": "histórico general: ¿distingue un icacls fallido?",
+  "esperado": "FALLO",
+  "obtenido": "NO_DETECTADO(el fallo de icacls se interpreta como ausencia de grupos generales)",
+  "detectado": false
+ }
+]

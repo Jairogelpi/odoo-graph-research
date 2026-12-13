@@ -159,3 +159,7 @@ REQ-FIS-07..11 ([Requisitos candidatos](INV-01.01.08.02/Requisitos_candidatos.md
 ## INV-01.01.09.01 · Requisitos de observación candidatos
 
 REQ-OBS-01..09 ([Requisitos](INV-01.01.09.01/Requisitos_candidatos.md)): contrato de observación, separación de etapas, estados de ausencia, conservación de contradicciones, exclusión de identificadores efímeros, marca de artefactos, alcance explícito, solo lectura efectiva, informe de cobertura.
+
+## INV-00.04 · Requisitos propuestos por la auditoría
+
+REQ-AUD-01..06 ([Catálogo](INV-00.04/Catalogo_requisitos.md)): consistencia temporal de capturas, revisión como tupla, comparación de definiciones efectivas, verificaciones con tipo y estado «no comprobado», propiedad efectiva frente a declarada, extensibilidad hacia vistas, automatizaciones y agentes. Clasificación provisional de los 80 REQ por familia: 28 obligatorios v0.1, 35 de extensibilidad, 9 posteriores, 8 pendientes de validación.

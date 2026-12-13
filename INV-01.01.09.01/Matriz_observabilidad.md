@@ -14,7 +14,7 @@ Cada propiedad estudiada en las fases 01–08 se clasifica por **cómo puede obt
 |OB10|`required` (ORM) y `NOT NULL` (físico)|C|M-02, M-04|08.02 F3|obs|desalineación posible (el ORM exige en tiempo de ejecución, SQL solo si `required` almacenado)|REQ-FIS-*|
 |OB11|Traducibilidad y `company_dependent` (almacenamiento `jsonb`)|C|M-02, M-04|08.02 X06|obs|—|—|
 |OB12|Comodelo y tipo de relación (many2one/one2many/many2many)|D|M-02|07.01|obs|—|REQ-REL-*|
-|OB13|Política de borrado `ondelete` declarada|D|M-02|07.01|obs|—|—|
+|OB13|Política de borrado `ondelete` **efectiva** en el registro (corrección de INV-00.04: no es la declaración original del código, que exige análisis de código)|D|M-02|07.01|obs|—|—|
 |OB14|Política de borrado física (`ON DELETE`)|D|M-04|08.02 F4/F5|obs|FK ausente por regla (X04): no implica ausencia de relación|REQ-FIS-*|
 |OB15|Efecto real de un borrado (qué registros resultan afectados)|O / E|M-06|[06.07.07](../INV-01.01.06.07.07/Informe.md)|obs (celdas)|**requiere datos y ejecución**; el catálogo no lo demuestra|—|
 |OB16|Tabla relacional Many2many y sus columnas|C|M-02, M-04|08.02 F6, X02, X16|obs|tabla ausente (X02) o compartida con un modelo (X16)|Q79|
