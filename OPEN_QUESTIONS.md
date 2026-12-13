@@ -281,5 +281,8 @@ Q105–Q108 (10.02) siguen abiertas. Pendientes del titular: copia cifrada, aisl
 |Q114|¿Debe el oráculo B06a guardar la lista de 48 y el motivo de cada campo? Sin ello no se detectan permutaciones de motivos (O1).|
 |Q115|¿Cómo se modela la ventana temporal en la comparabilidad (hoy solo revisión e instalación)?|
 |Q116|¿Qué esquema tienen las filas de metadatos de restricción (hoy se asume `public`)?|
+|Q117|¿Qué produce la deriva por bloques de los tiempos (frecuencia/energía/carga ajena)? Repetir las mediciones de tiempo en un equipo controlado antes de concluir nada sobre latencia o construcción.|
+|Q118|¿Se mantiene la equivalencia observada entre candidatas ante el conjunto reservado (bloque B, evaluador independiente)? Sin abrir; pendiente de autorización.|
+|Q119|¿Un oráculo de B06a con motivo por campo, congelado desde la fuente, sustituye al suplementario calculado por mí? (L4)|
 
 Q109–Q112 (10.03) siguen abiertas. Pendientes del titular: copia cifrada, aislamiento efectivo, licencia y verificación del hash del conjunto reservado. Q-S15 abierta y confidencial; Q44 no evaluada.

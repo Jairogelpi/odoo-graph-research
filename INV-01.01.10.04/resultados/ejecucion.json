@@ -1,0 +1,55 @@
+[
+ {
+  "paso": "verificar_manifiesto_congelacion",
+  "fallos": []
+ },
+ {
+  "paso": "pruebas_unitarias",
+  "codigo": 0,
+  "segundos": 7,
+  "ultima_linea": "",
+  "err": "..............\n----------------------------------------------------------------------\nRan 14 tests in 6.222s\n\nOK"
+ },
+ {
+  "paso": "reproduccion_defectos_v4",
+  "codigo": 0,
+  "segundos": 0,
+  "ultima_linea": "{'E01': {'A1': True, 'A2': True, 'A4': True}, 'E02': {'A1': True, 'A2': True, 'A4': True}, 'E03': {'A1': True, 'A2': True, 'A4': True}, 'E04': {'A1': True, 'A2': True, 'A4': True}, 'D01': {'A1': True, 'A2': True, 'A4': True}, 'D02': {'A1': True, 'A2': True, 'A4': True}, 'D03': {'A1': True, 'A2': Tru",
+  "err": ""
+ },
+ {
+  "paso": "diferencial_contra_referencia",
+  "codigo": 0,
+  "segundos": 14,
+  "ultima_linea": "{\"A1\": {}, \"A2\": {}, \"A4\": {}} []",
+  "err": ""
+ },
+ {
+  "paso": "evaluador_pruebas_negativas",
+  "codigo": 0,
+  "segundos": 16,
+  "ultima_linea": "44 pruebas; incorrectas: []",
+  "err": ""
+ },
+ {
+  "paso": "oraculo_B06a_independiente_reproducido",
+  "codigo": 0,
+  "segundos": 0,
+  "ultima_linea": "48 {'n': True, 'muestra': True, 'motivos': {'company_dependent': 40, 'comodelo_ir_actions': 8}}",
+  "err": ""
+ },
+ {
+  "paso": "desarrollo_completo",
+  "codigo": 0,
+  "segundos": 1111,
+  "ultima_linea": "ok 1107",
+  "err": ""
+ },
+ {
+  "paso": "oraculos_subconjuntos",
+  "codigo": 0,
+  "segundos": 10978,
+  "ultima_linea": "1.0 634647 {'B01': True, 'B02': True, 'B03': True, 'B04': True, 'B05': True, 'B06a': True, 'B06b': True, 'B08': True, 'B09': True, 'B12': True, 'B14': True, 'B18': True}",
+  "err": ""
+ }
+]

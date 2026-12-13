@@ -1,0 +1,356 @@
+{
+ "pruebas": [
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B01",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B02",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B03",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B04",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B05",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B06a",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B06b",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B08",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B09",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B12",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B14",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B18",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B11",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "respuesta verdadera aceptada",
+   "B": "B13",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B01 una entidad cambiada (mismo recuento)",
+   "B": "B01",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B01 sin derivación (regla/premisas)",
+   "B": "B01",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B02 un modelo sin secuencia cambiado (mismo recuento)",
+   "B": "B02",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B02 sin lista de sin-secuencia",
+   "B": "B02",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B03 un campo cambiado (mismo recuento)",
+   "B": "B03",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B04 un heredado cambiado (mismo recuento)",
+   "B": "B04",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B05 inversa cambiada",
+   "B": "B05",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B06a un campo cambiado (48 igual)",
+   "B": "B06a",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B06a motivos con recuento distinto (mismo total 48)",
+   "B": "B06a",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B06a motivos permutados entre campos (recuentos de motivo iguales)",
+   "B": "B06a",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": "el oráculo congelado NO puede rechazarla (O1); la rechaza el oráculo SUPLEMENTARIO independiente (Oraculo_suplementario_B06a.json)"
+  },
+  {
+   "prueba": "B06a pseudorrelación mezclada con B06a",
+   "B": "B06a",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B06b un elemento cambiado",
+   "B": "B06b",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B08 nombre cambiado",
+   "B": "B08",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B08 afirma existencia actual",
+   "B": "B08",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B08 clase cambiada",
+   "B": "B08",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B09 una columna con valor inventado",
+   "B": "B09",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B09 control sin valor",
+   "B": "B09",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B09 columna del oráculo ausente de la lista de columnas sin campo",
+   "B": "B09",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B11 conteo cambiado",
+   "B": "B11",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B13 autorización resuelta",
+   "B": "B13",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B12 otra columna",
+   "B": "B12",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B12 definición distinta con mismo método",
+   "B": "B12",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B12 sobre una COPIA MUTADA del índice (otra columna)",
+   "B": "B12",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B14 valor de catálogo cambiado",
+   "B": "B14",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B14 integridad no verificada",
+   "B": "B14",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B14 declaración afirmada",
+   "B": "B14",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B18 cuatro entidades pero dos fundidas y una inventada",
+   "B": "B18",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B18 3 entidades (fundidas)",
+   "B": "B18",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true,
+   "nota": null
+  },
+  {
+   "prueba": "B23 respuestas idénticas aceptadas",
+   "B": "B23",
+   "aceptada": true,
+   "esperado_aceptada": true,
+   "correcto": true
+  },
+  {
+   "prueba": "B23 una respuesta distinta con recuentos iguales rechazada",
+   "B": "B23",
+   "aceptada": false,
+   "esperado_aceptada": false,
+   "correcto": true
+  }
+ ],
+ "n": 44,
+ "incorrectas": []
+}

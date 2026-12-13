@@ -307,3 +307,4 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |ID|Cubre|Sin cubrir|
 |---|---|---|
 |10.03.01|D01–D10; diferencial contra referencia (60 semillas); evaluador estricto; reconciliación en 4 criterios; arnés de mediciones y piloto de 2 repeticiones|evaluación reservada; formal de mediciones; ventana temporal; A1 relacional clásica|
+|10.04 A|Identidad/ámbito/orden de capturas; diferencial 3 instalaciones; oráculo B06a suplementario; benchmark rev.2 y fidelidad desde clon limpio; 270 mediciones de tiempo y 45 de memoria en un equipo; análisis predeclarado|conjunto reservado (bloque B); segundo equipo; tiempos sin deriva; ventana temporal|

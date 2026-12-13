@@ -1,0 +1,1 @@
+oraculos_subconjuntos 0 10978 (terminado a las 19:52; el orquestador fue detenido por error del asistente justo al empezar las mediciones; se reanudan solo las mediciones y el analisis con el mismo codigo congelado)
