@@ -14,6 +14,9 @@ def git(*a):
     r = subprocess.run(['git', *a], cwd=R, capture_output=True, text=True); return r.returncode, r.stdout
 rc, out = git('ls-files'); tracked = out.splitlines() if rc == 0 else None
 if tracked is None: tracked = sorted(p.relative_to(R).as_posix() for p in R.rglob('*') if p.is_file() and '.git' not in p.parts); reg('integridad', 'lista de archivos', 'NO_COMPROBADO', 'no es un repositorio git: se usa el árbol')
+faltan = [p for p in tracked if not (R / p).is_file()]
+if faltan: reg('integridad', 'archivos versionados ausentes del árbol de trabajo', 'FALLO', '%d, p. ej. %s' % (len(faltan), faltan[:3]))
+tracked = [p for p in tracked if (R / p).is_file()]
 TR = set(tracked); RESTR = re.compile(r'(^|/)(Confidencial|Fuentes|Pilotos?|rebind)(/|$)')
 # ---- 1 INTEGRIDAD
 man = R / 'INV-01.01.06.05.05.04' / 'Manifiesto_general.sha256'

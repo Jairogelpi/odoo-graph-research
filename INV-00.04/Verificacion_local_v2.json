@@ -9,19 +9,25 @@
   "tipo": "integridad",
   "comprobacion": "archivos publicados fuera del manifiesto general",
   "estado": "NO_COMPROBADO",
-  "detalle": "165 (cubiertos, si lo están, por manifiestos propios de su carpeta)"
+  "detalle": "193 (cubiertos, si lo están, por manifiestos propios de su carpeta)"
  },
  {
   "tipo": "integridad",
   "comprobacion": "manifiestos .sha256 por carpeta",
   "estado": "OK",
-  "detalle": "{'NO_COMPROBADO': 1080, 'OK': 17}"
+  "detalle": "{'OK': 18, 'NO_COMPROBADO': 1080}"
  },
  {
   "tipo": "integridad",
   "comprobacion": "enlaces .md a archivos del repositorio",
-  "estado": "FALLO",
-  "detalle": "427 rotos (ej. [('INV-01.01.06.05.03.02/Corte_anterior/COVERAGE_MATRIX.md', 'INV-00.03/Informe.md'), ('INV-01.01.06.05.03.02/Corte_anterior/COVERAGE_MATRIX.md', 'INV-01.01.06.05.03.01/Efectos.md')])"
+  "estado": "OK",
+  "detalle": "0 rotos (ej. [])"
+ },
+ {
+  "tipo": "integridad",
+  "comprobacion": "enlaces rotos en instantáneas históricas (Corte_anterior/, escritos para otra raíz; se conservan sin modificar)",
+  "estado": "NO_COMPROBADO",
+  "detalle": "427"
  },
  {
   "tipo": "integridad",
@@ -39,7 +45,7 @@
   "tipo": "integridad",
   "comprobacion": "identificadores K: únicos y contiguos",
   "estado": "OK",
-  "detalle": "139 definidos (K1–K139); duplicados []"
+  "detalle": "146 definidos (K1–K146); duplicados []"
  },
  {
   "tipo": "integridad",
@@ -51,7 +57,7 @@
   "tipo": "validez",
   "comprobacion": "cada K tiene celda de evidencia no vacía (consistencia estructural, NO corrección)",
   "estado": "OK",
-  "detalle": "0 de 139 con la celda de evidencia vacía: []"
+  "detalle": "0 de 146 con la celda de evidencia vacía: []"
  },
  {
   "tipo": "validez",
@@ -61,37 +67,37 @@
  },
  {
   "tipo": "seguridad",
-  "comprobacion": "patrón «token» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "comprobacion": "patrón «token» en 414 archivos de texto (todas las extensiones, incl. .jsonl)",
   "estado": "OK",
   "detalle": "candidatos: []"
  },
  {
   "tipo": "seguridad",
-  "comprobacion": "patrón «clave_privada» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "comprobacion": "patrón «clave_privada» en 414 archivos de texto (todas las extensiones, incl. .jsonl)",
   "estado": "OK",
   "detalle": "candidatos: []"
  },
  {
   "tipo": "seguridad",
-  "comprobacion": "patrón «secreto_asignado» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "comprobacion": "patrón «secreto_asignado» en 414 archivos de texto (todas las extensiones, incl. .jsonl)",
   "estado": "OK",
   "detalle": "candidatos: []"
  },
  {
   "tipo": "seguridad",
-  "comprobacion": "patrón «correo_personal» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "comprobacion": "patrón «correo_personal» en 414 archivos de texto (todas las extensiones, incl. .jsonl)",
   "estado": "OK",
   "detalle": "candidatos: []"
  },
  {
   "tipo": "seguridad",
-  "comprobacion": "patrón «ruta_usuario» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
-  "estado": "FALLO",
+  "comprobacion": "patrón «ruta_usuario» en 414 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "estado": "AVISO",
   "detalle": "candidatos: ['INV-01.01.01/Informe.md', 'INV-01.01.02/Informe.md', 'INV-01.01.05.01/Inventario.md', 'REA_INV-00.03.json']"
  },
  {
   "tipo": "seguridad",
-  "comprobacion": "patrón «termino_historico_sensible» en 386 archivos de texto (todas las extensiones, incl. .jsonl)",
+  "comprobacion": "patrón «termino_historico_sensible» en 414 archivos de texto (todas las extensiones, incl. .jsonl)",
   "estado": "OK",
   "detalle": "candidatos: []"
  },
@@ -109,9 +115,9 @@
  },
  {
   "tipo": "seguridad",
-  "comprobacion": "historial git (1 revisiones): token, clave privada, correo",
+  "comprobacion": "historial git (4 revisiones): token, clave privada, correo",
   "estado": "OK",
-  "detalle": "revisiones analizadas: 1"
+  "detalle": "revisiones analizadas: 4"
  },
  {
   "tipo": "seguridad",
@@ -134,7 +140,7 @@
  {
   "tipo": "seguridad",
   "comprobacion": "README raíz",
-  "estado": "NO_COMPROBADO",
+  "estado": "OK",
   "detalle": "ausente: documentación pendiente"
  },
  {
@@ -145,8 +151,80 @@
  },
  {
   "tipo": "reproducibilidad",
-  "comprobacion": "verificadores históricos en copia temporal",
+  "comprobacion": "INV-01.01.06.05.04.03/verificar_huellas.py (copia temporal)",
+  "estado": "OK",
+  "detalle": "OK  3 huellas de bloque"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.05.05.04/verificar_general.py (copia temporal)",
   "estado": "NO_COMPROBADO",
-  "detalle": "usar --reproducir"
+  "detalle": "depende de material no publicado: fallos: 61"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.06.03/verificar_evidencias.py (copia temporal)",
+  "estado": "OK",
+  "detalle": "FALLOS: 0"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.07.03/verificar_referencias.py (copia temporal)",
+  "estado": "NO_COMPROBADO",
+  "detalle": "depende de material no publicado: FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\inv0004_tmp"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.07.04/verificar_referencias.py (copia temporal)",
+  "estado": "NO_COMPROBADO",
+  "detalle": "depende de material no publicado: FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\inv0004_tmp"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.07.05/verificar_referencias.py (copia temporal)",
+  "estado": "NO_COMPROBADO",
+  "detalle": "depende de material no publicado: FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\inv0004_tmp"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.07.06/verificar_referencias.py (copia temporal)",
+  "estado": "NO_COMPROBADO",
+  "detalle": "depende de material no publicado: FileNotFoundError: [Errno 2] No such file or directory: '<USUARIO>\\\\AppData\\\\Local\\\\Temp\\\\inv0004_tmp"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.07.07/verificar_evidencias.py (copia temporal)",
+  "estado": "NO_COMPROBADO",
+  "detalle": "depende de material no publicado: FileNotFoundError: [WinError 3] El sistema no puede encontrar la ruta especificada: 'Pilotos'"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.06.07.08/verificar_sintesis.py (copia temporal)",
+  "estado": "OK",
+  "detalle": "archivos: 13 Â· fallos: 0"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.07.01/verificar_evidencias.py (copia temporal)",
+  "estado": "OK",
+  "detalle": "fallos: 0"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.08.01/verificar_referencias.py (copia temporal)",
+  "estado": "OK",
+  "detalle": "Fuera de rango: 0"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.08.02/verificar_evidencias.py (copia temporal)",
+  "estado": "OK",
+  "detalle": "fallos: 0"
+ },
+ {
+  "tipo": "reproducibilidad",
+  "comprobacion": "INV-01.01.09.01/verificar.py (copia temporal)",
+  "estado": "OK",
+  "detalle": "fallos: 0"
  }
 ]

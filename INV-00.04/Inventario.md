@@ -4,7 +4,7 @@
 |`Informe.md`|informe de auditoría integral|
 |`inventario.py`, `Inventario_completo.csv`, `Conciliacion_manifiesto.json`|inventario de los 385 archivos publicados + 247 solo locales, clasificado; conciliación con el manifiesto|
 |`Matriz_reproducibilidad.md`, `clon_limpio.py`, `Reproduccion_clon.json`|niveles de reproducción; resultado en clon **antes** de la corrección H-01 (histórico)|
-|`verificar_repositorio.py`, `Verificacion_local_v2.json`|verificador v2|
+|`verificar_repositorio.py`, `Verificacion_local_v2.json`, `Verificacion_clon_postcorreccion.json`|verificador v2|
 |`pruebas_negativas_verificadores.py`, `Pruebas_negativas_verificadores.json`, `Revision_verificadores.md`|revisión de verificadores|
 |`pruebas_negativas_analizador.py`, `Pruebas_negativas_analizador.json`, `Evaluacion_analizador.md`|evaluación del analizador de 08.02|
 |`Matriz_extractores.md`|cobertura efectiva de los extractores|
