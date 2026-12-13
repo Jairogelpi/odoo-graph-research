@@ -400,3 +400,14 @@ Sin experimentos nuevos. Los puntos de 01–06.07 se citan de informes aceptados
 |K146|3 · Auditoría|No hay credenciales ni términos sensibles en los 386 archivos de texto versionados ni en el historial git (1 revisión); la licencia y el acceso efectivo con una identidad no autorizada no están comprobados.|[v2](INV-00.04/Verificacion_local_v2.json)|
 
 Decisión: fase 10 **GO condicionado**; implementar v0.1 **NO-GO** ([Decisión](INV-00.04/Decision_GO_NOGO.md)).
+
+## INV-00.04.01 · Cierre de la auditoría y preparación de la fase 10 · 13 de diciembre de 2026
+
+[Informe](INV-00.04.01/Informe.md) · [Reproducción remota](INV-00.04.01/Reproduccion_remoto.md) · [Benchmark rev.2](INV-00.04.01/Benchmark_representacion_rev2.md) · [Cambios](INV-00.04.01/Registro_cambios_benchmark.md) · [Criterios](INV-00.04.01/Criterios_evaluacion.md) · [Requisitos históricos](INV-00.04.01/Requisitos_historicos_estado.md) · [Licencia](INV-00.04.01/Revision_licencia.md) · [Bloqueos](INV-00.04.01/Matriz_bloqueos_rev2.md) · [Decisión](INV-00.04.01/Decision_GO_NOGO_rev2.md)
+
+|ID|Nivel|Afirmación|Evidencia|
+|---|---|---|---|
+|K147|3 · Auditoría|Un clon remoto del commit `2934fb8` verificado con el verificador v2 da 0 FALLO y no modifica ningún archivo (un entorno: Windows).|[Reproducción](INV-00.04.01/Reproduccion_remoto.md)|
+|K148|3 · Auditoría|Los resultados esperados del benchmark rev.2 se calculan de las capturas (no a mano); 15 pruebas son obligatorias para v0.1, 2 solo se miden y 7 son de extensibilidad futura.|[Benchmark](INV-00.04.01/Benchmark_representacion_rev2.md), [esperados](INV-00.04.01/Benchmark_esperados.json)|
+|K149|3 · Auditoría|Los 122 requisitos históricos no están disponibles en ninguna fuente conocida (el número solo figura como comunicado); su indisponibilidad queda registrada y no bloquea la fase 10.|[Estado](INV-00.04.01/Requisitos_historicos_estado.md)|
+|K150|3 · Auditoría|Tres informes contienen fragmentos verbatim del ORM de Odoo cuya edición de origen no está registrada; la licencia del proyecto queda provisionalmente como todos los derechos reservados.|[Revisión](INV-00.04.01/Revision_licencia.md)|

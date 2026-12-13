@@ -1,0 +1,64 @@
+{
+ "cambios_conocidos": [
+  {
+   "objeto": "public.res_partner.x_nueva",
+   "tipo": "columna_añadida"
+  },
+  {
+   "objeto": "public.sale_order_line.sale_order_line_order_id_fkey",
+   "tipo": "restriccion_eliminada"
+  },
+  {
+   "antes": "n",
+   "campo": "al_borrar",
+   "despues": "c",
+   "objeto": "public.account_account.account_account_account_stock_expense_id_fkey",
+   "tipo": "comportamiento_modificado"
+  },
+  {
+   "objeto": "public.res_partner__x_nueva_index",
+   "tipo": "indice_añadido"
+  },
+  {
+   "antes": "character varying",
+   "despues": "text",
+   "objeto": "public.res_partner.name",
+   "tipo": "tipo_modificado"
+  },
+  {
+   "objeto": "sintetica_ext",
+   "tipo": "extension_añadida"
+  }
+ ],
+ "diferencias_esperadas": [
+  [
+   "añadido",
+   "extensiones/3"
+  ],
+  [
+   "añadido",
+   "indices/public.res_partner__x_nueva_index"
+  ],
+  [
+   "modificado",
+   "restricciones/public.account_account.account_account_account_stock_expense_id_fkey/comportamiento/al_borrar"
+  ],
+  [
+   "eliminado",
+   "restricciones/public.sale_order_line.sale_order_line_order_id_fkey"
+  ],
+  [
+   "modificado",
+   "tablas/public.res_partner/columnas/name/tipo"
+  ],
+  [
+   "añadido",
+   "tablas/public.res_partner/columnas/x_nueva"
+  ]
+ ],
+ "n_diferencias": 6,
+ "nota": "rename no incluido: la identidad entre revisiones se resuelve en la fase 10; un renombrado se evalúa por separado y puede aceptarse como baja+alta",
+ "revision_A": "INV-01.01.08.02/Inventario_fisico_normalizado.json",
+ "revision_A_sha256": "98aebaebe91ad9fe458f92db45d6f37d5bbdbcf6898ed4d028afaf65399f056b",
+ "revision_B_sha256": "73c45fb6379101a0a3f6a5a9d881558b7d9db7f5237ed45b6d51f2e43efdcc33"
+}

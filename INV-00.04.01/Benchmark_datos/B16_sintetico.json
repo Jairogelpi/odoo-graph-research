@@ -1,0 +1,23 @@
+{
+ "consulta": "vistas que afectan a res.partner",
+ "entidades": [
+  {
+   "arco_hash": "h1",
+   "fuente": "xml",
+   "id": "view:1",
+   "modelo": "res.partner"
+  },
+  {
+   "arco_hash": "h2",
+   "fuente": "xml",
+   "id": "view:2",
+   "modelo": "sale.order"
+  }
+ ],
+ "propiedades": [
+  "modelo",
+  "arco_hash",
+  "fuente"
+ ],
+ "tipo_nuevo": "vista"
+}

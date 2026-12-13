@@ -1,0 +1,57 @@
+{
+ "casos": [
+  {
+   "diferencia": "fila X distinta",
+   "id": "a",
+   "modo": "instantanea_unica",
+   "registro_de_eventos": [],
+   "ventanas": [
+    [
+     "2026-01-01T10:00:00",
+     "2026-01-01T10:00:05"
+    ],
+    [
+     "2026-01-01T10:00:05",
+     "2026-01-01T10:00:09"
+    ]
+   ]
+  },
+  {
+   "diferencia": "columna añadida",
+   "id": "b",
+   "modo": "secuencial",
+   "registro_de_eventos": [
+    {
+     "evento": "alter table",
+     "t": "2026-01-01T10:12:00"
+    }
+   ],
+   "ventanas": [
+    [
+     "2026-01-01T10:00:00",
+     "2026-01-01T10:00:05"
+    ],
+    [
+     "2026-01-01T10:30:00",
+     "2026-01-01T10:30:05"
+    ]
+   ]
+  },
+  {
+   "diferencia": "columna añadida",
+   "id": "c",
+   "modo": "secuencial",
+   "registro_de_eventos": [],
+   "ventanas": [
+    [
+     "2026-01-01T10:00:00",
+     "2026-01-01T10:00:05"
+    ],
+    [
+     "2026-01-01T10:30:00",
+     "2026-01-01T10:30:05"
+    ]
+   ]
+  }
+ ]
+}

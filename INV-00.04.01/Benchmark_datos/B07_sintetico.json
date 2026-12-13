@@ -1,0 +1,45 @@
+{
+ "campos_calculados": {
+  "m.a.c1": {
+   "depends": [
+    "x",
+    "y"
+   ]
+  },
+  "m.a.c2": {
+   "depends": [
+    "b_id.z"
+   ]
+  },
+  "m.a.c3": {
+   "depends": [
+    "c1",
+    "c2"
+   ]
+  },
+  "m.b.d1": {
+   "depends": [
+    "a_ids.c3"
+   ]
+  }
+ },
+ "inversas": {
+  "m.a.b_id": "m.b.a_ids"
+ },
+ "modelos": {
+  "m.a": [
+   "x",
+   "y",
+   "b_id"
+  ],
+  "m.b": [
+   "z",
+   "a_ids"
+  ]
+ },
+ "reglas": [
+  "si cambia un campo F, se recalculan los calculados cuyo depends contiene F",
+  "un depends con ruta r.s se dispara al cambiar s en el modelo destino de r, y alcanza los registros origen por la inversa",
+  "el cierre transitivo se aplica a calculados que dependen de calculados"
+ ]
+}

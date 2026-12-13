@@ -1,0 +1,25 @@
+{
+ "pregunta": "¿está revertido el cambio?",
+ "secuencia": [
+  {
+   "paso": 1,
+   "texto": "write(order_line, qty=0)",
+   "tipo": "intencion"
+  },
+  {
+   "estado": "iniciada",
+   "paso": 2,
+   "tipo": "ejecucion"
+  },
+  {
+   "paso": 3,
+   "texto": "ValidationError en el paso de cómputo",
+   "tipo": "excepcion"
+  },
+  {
+   "observado": false,
+   "paso": 4,
+   "tipo": "efecto"
+  }
+ ]
+}

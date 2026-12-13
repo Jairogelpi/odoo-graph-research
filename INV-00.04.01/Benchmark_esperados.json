@@ -1,0 +1,340 @@
+{
+ "B01": {
+  "distintas_entre_si": true,
+  "entidades_no_observadas": [
+   "clase_python (no extraída; OB04)",
+   "fichero_y_linea_fuente (no extraído)"
+  ],
+  "entidades_observadas": [
+   "campo:sale.order.line.order_id",
+   "columna:public.sale_order_line.order_id",
+   "fila_metadatos:ir_model_fields(sale.order.line,order_id)",
+   "modelo:sale.order.line",
+   "restriccion_fk:public.sale_order_line.sale_order_line_order_id_fkey",
+   "tabla:public.sale_order_line"
+  ],
+  "n_no_observadas": 2,
+  "n_observadas": 6,
+  "sujeto": "sale.order.line.order_id"
+ },
+ "B02": {
+  "entidades_fisicas": 1,
+  "modelos_con_tabla_ir_actions": [
+   "ir.actions.act_window_close",
+   "ir.actions.actions"
+  ],
+  "modelos_sin_secuencia_propia_en_id": [
+   "ir.actions.act_url",
+   "ir.actions.act_window",
+   "ir.actions.client",
+   "ir.actions.report",
+   "ir.actions.server"
+  ],
+  "tabla_compartida": "ir_actions",
+  "tablas_compartidas_totales": {
+   "ir_actions": [
+    "ir.actions.act_window_close",
+    "ir.actions.actions"
+   ]
+  }
+ },
+ "B03": {
+  "n_campos": 3,
+  "n_tablas": 2,
+  "tablas_que_son_modelo_y_relacion": {
+   "discuss_channel_member": {
+    "campos_many2many": [
+     "mail.guest.channel_ids(guest_id,channel_id)",
+     "res.partner.channel_ids(partner_id,channel_id)"
+    ],
+    "modelo": "discuss.channel.member"
+   },
+   "mail_notification": {
+    "campos_many2many": [
+     "mail.message.notified_partner_ids(mail_message_id,res_partner_id)"
+    ],
+    "modelo": "mail.notification"
+   }
+  }
+ },
+ "B04": {
+  "campos_relacionales_heredados": [
+   "account_represented_company_ids",
+   "agent_ids",
+   "available_invoice_template_pdf_report_ids",
+   "bank_ids",
+   "buyer_id",
+   "category_id",
+   "channel_ids",
+   "channel_member_ids",
+   "child_ids",
+   "city_id",
+   "commercial_partner_id",
+   "contract_ids",
+   "country_id",
+   "currency_id",
+   "duplicate_bank_partner_ids",
+   "followup_line_id",
+   "followup_responsible_id",
+   "followup_single_currency_id",
+   "incoterm_id",
+   "industry_id",
+   "invoice_ids",
+   "invoice_template_pdf_report_id",
+   "main_user_id",
+   "meeting_ids",
+   "opportunity_ids",
+   "parent_id",
+   "payment_token_ids",
+   "properties_base_definition_id",
+   "property_account_payable_id",
+   "property_account_position_id",
+   "property_account_receivable_id",
+   "property_inbound_payment_method_line_id",
+   "property_outbound_payment_method_line_id",
+   "property_payment_term_id",
+   "property_product_pricelist",
+   "property_purchase_currency_id",
+   "property_stock_customer",
+   "property_stock_supplier",
+   "property_supplier_payment_term_id",
+   "purchase_incoterm_id",
+   "purchase_line_ids",
+   "ref_company_ids",
+   "rtc_session_ids",
+   "sale_order_ids",
+   "same_vat_partner_id",
+   "self",
+   "specific_property_product_pricelist",
+   "state_id",
+   "unreconciled_aml_ids",
+   "user_id",
+   "user_ids"
+  ],
+  "modelo": "res.users",
+  "n": 51,
+  "nota": "07.01 solo captura campos relacionales"
+ },
+ "B05": {
+  "entrada": "sale.order.line.order_id",
+  "inversas": [
+   "sale.order.order_line"
+  ]
+ },
+ "B06a": {
+  "many2one_almacenados_sin_fk": 48,
+  "muestra": [
+   "account.cash.rounding.loss_account_id",
+   "account.cash.rounding.profit_account_id",
+   "account.depreciation.model.journal_id",
+   "account.depreciation.model.ledger_depreciation_account_id",
+   "account.depreciation.model.ledger_expense_account_id"
+  ],
+  "nota": "la regla de 08.02 (X04) los explica: comodelo ir_actions o company_dependent"
+ },
+ "B06b": {
+  "criterio": "campos reference/many2one_reference: relación lógica sin FK por construcción",
+  "n": 32,
+  "pseudorrelaciones": [
+   "account.bank.statement.line.utm_reference:reference",
+   "account.move.utm_reference:reference",
+   "ai.embedding.res_id:many2one_reference",
+   "ai.session.res_id:many2one_reference",
+   "base.automation.trg_field_ref:many2one_reference",
+   "calendar.event.res_id:many2one_reference",
+   "calendar.event.res_record:reference",
+   "crm.lead.utm_reference:reference",
+   "ir.actions.server.resource_ref:reference",
+   "ir.attachment.res_id:many2one_reference",
+   "ir.cron.resource_ref:reference",
+   "ir.model.data.res_id:many2one_reference",
+   "ir.ui.menu.action:reference",
+   "mail.activity.res_id:many2one_reference",
+   "mail.followers.res_id:many2one_reference",
+   "mail.mail.res_id:many2one_reference",
+   "mail.message.res_id:many2one_reference",
+   "mail.scheduled.message.res_id:many2one_reference",
+   "mail.template.preview.resource_ref:reference",
+   "portal.share.resource_ref:reference",
+   "privacy.lookup.wizard.line.resource_ref:reference",
+   "product.document.res_id:many2one_reference",
+   "quotation.document.res_id:many2one_reference",
+   "sale.order.utm_reference:reference",
+   "sale.report.order_reference:reference",
+   "sale.report.utm_reference:reference",
+   "sms.template.preview.resource_ref:reference",
+   "spreadsheet.revision.res_id:many2one_reference",
+   "studio.approval.entry.res_id:many2one_reference",
+   "studio.approval.request.res_id:many2one_reference",
+   "studio.export.wizard.data.res_id:many2one_reference",
+   "utm.mixin.utm_reference:reference"
+  ]
+ },
+ "B07": {
+  "cambio": "m.a.x",
+  "cambio2": "m.b.z",
+  "cambio3": "m.a.y",
+  "dependencias_n_arias": [
+   "m.a.c3 depende de 2 campos a la vez",
+   "m.a.c1 de 2"
+  ],
+  "recalculan2": [
+   "m.a.c2",
+   "m.a.c3",
+   "m.b.d1"
+  ],
+  "recalculan3": [
+   "m.a.c1",
+   "m.a.c3",
+   "m.b.d1"
+  ],
+  "recalculan_en_orden_topologico": [
+   "m.a.c1",
+   "m.a.c3",
+   "m.b.d1"
+  ]
+ },
+ "B08": {
+  "clase_esperada": "discrepancia no explicada (reflejo persistido sin respaldo físico en la captura)",
+  "metadatos_sin_objeto_fisico": [
+   "inv00_effect_attempt_capability_id_fkey",
+   "inv00_effect_attempt_company_id_fkey"
+  ],
+  "n": 2,
+  "no_debe_afirmarse": "que la restricción exista actualmente"
+ },
+ "B09": {
+  "desconocidos": [
+   "res_users.password",
+   "res_users.totp_secret",
+   "auth_passkey_key.public_key",
+   "ir_module_module.web",
+   "oauth_authorization_code.code_hash",
+   "oauth_authorization_code.code_index",
+   "product_product.qty_available"
+  ],
+  "estado_esperado": "no observado (no inventar valor)",
+  "propiedad": "campo ORM asociado a la columna"
+ },
+ "B10": {
+  "cambios_conocidos": [
+   {
+    "objeto": "public.res_partner.x_nueva",
+    "tipo": "columna_añadida"
+   },
+   {
+    "objeto": "public.sale_order_line.sale_order_line_order_id_fkey",
+    "tipo": "restriccion_eliminada"
+   },
+   {
+    "antes": "n",
+    "campo": "al_borrar",
+    "despues": "c",
+    "objeto": "public.account_account.account_account_account_stock_expense_id_fkey",
+    "tipo": "comportamiento_modificado"
+   },
+   {
+    "objeto": "public.res_partner__x_nueva_index",
+    "tipo": "indice_añadido"
+   },
+   {
+    "antes": "character varying",
+    "despues": "text",
+    "objeto": "public.res_partner.name",
+    "tipo": "tipo_modificado"
+   },
+   {
+    "objeto": "sintetica_ext",
+    "tipo": "extension_añadida"
+   }
+  ],
+  "diferencias_esperadas": [
+   [
+    "añadido",
+    "extensiones/3"
+   ],
+   [
+    "añadido",
+    "indices/public.res_partner__x_nueva_index"
+   ],
+   [
+    "modificado",
+    "restricciones/public.account_account.account_account_account_stock_expense_id_fkey/comportamiento/al_borrar"
+   ],
+   [
+    "eliminado",
+    "restricciones/public.sale_order_line.sale_order_line_order_id_fkey"
+   ],
+   [
+    "modificado",
+    "tablas/public.res_partner/columnas/name/tipo"
+   ],
+   [
+    "añadido",
+    "tablas/public.res_partner/columnas/x_nueva"
+   ]
+  ],
+  "n_diferencias": 6,
+  "nota": "rename no incluido: la identidad entre revisiones se resuelve en la fase 10; un renombrado se evalúa por separado y puede aceptarse como baja+alta",
+  "revision_A": "INV-01.01.08.02/Inventario_fisico_normalizado.json",
+  "revision_A_sha256": "98aebaebe91ad9fe458f92db45d6f37d5bbdbcf6898ed4d028afaf65399f056b",
+  "revision_B_sha256": "73c45fb6379101a0a3f6a5a9d881558b7d9db7f5237ed45b6d51f2e43efdcc33"
+ },
+ "B11": {
+  "efecto_real": "no observable sin datos",
+  "fk_on_delete_cascade_catalogo": 897,
+  "many2one_ondelete_cascade_07_01": 324
+ },
+ "B12": {
+  "columnas": [
+   "account_type"
+  ],
+  "definicion": "CREATE INDEX account_account__account_type_index ON public.account_account USING btree (account_type)",
+  "indice": "public.account_account__account_type_index",
+  "metodo": "btree",
+  "parcial": false,
+  "unico": false,
+  "valido": true
+ },
+ "B14": {
+  "declaracion_codigo": "no observada (OB13)",
+  "fuente_catalogo": "Extraccion_1_fisico.json:restricciones",
+  "fuente_registro": "Extraccion_1_registro.json:campos",
+  "hecho": "FK public.sale_order_line.sale_order_line_order_id_fkey: ON DELETE",
+  "valor_catalogo": "c",
+  "valor_registro_ondelete_efectivo": "cascade"
+ },
+ "B15": {
+  "estados_esperados": {
+   "efecto": "no observado",
+   "ejecucion": "iniciada",
+   "intencion": "registrada",
+   "resultado": "excepción observada; reversión no demostrada"
+  },
+  "no_debe_afirmarse": "que el cambio se revirtió"
+ },
+ "B16": {
+  "criterio": "0 definiciones de identidad/procedencia modificadas; 0 pruebas previas rotas",
+  "medidas": [
+   "n_definiciones_existentes_modificadas",
+   "n_pruebas_previas_que_dejan_de_pasar",
+   "n_lineas_nuevas",
+   "n_conceptos_nuevos"
+  ],
+  "resultado_consulta": [
+   "view:1"
+  ]
+ },
+ "B17": {
+  "clases_esperadas": {
+   "a": "contradicción dentro de la misma instantánea",
+   "b": "cambio entre capturas explicado por evento registrado",
+   "c": "indeterminado: cambio entre capturas sin evento; no concluir inconsistencia de Odoo ni modificación concurrente"
+  }
+ },
+ "B18": {
+  "entidades_esperadas": 4,
+  "restricciones_distintas": 2,
+  "tablas_distintas": 2
+ }
+}

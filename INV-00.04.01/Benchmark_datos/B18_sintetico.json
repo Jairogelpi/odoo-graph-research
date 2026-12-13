@@ -1,0 +1,24 @@
+{
+ "relaciones": [
+  {
+   "esquema": "public",
+   "nombre": "res_partner"
+  },
+  {
+   "esquema": "otro",
+   "nombre": "res_partner"
+  }
+ ],
+ "restricciones": [
+  {
+   "esquema": "public",
+   "nombre": "res_partner_pkey",
+   "tabla": "res_partner"
+  },
+  {
+   "esquema": "otro",
+   "nombre": "res_partner_pkey",
+   "tabla": "res_partner"
+  }
+ ]
+}

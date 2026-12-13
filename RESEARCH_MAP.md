@@ -227,3 +227,9 @@ Fase 09 estudiada documentalmente; [propuesta de cierre](INV-01.01.09.01/Propues
 [Informe](INV-00.04/Informe.md) · [Hallazgos](INV-00.04/Registro_hallazgos.md) · [Reproducibilidad](INV-00.04/Matriz_reproducibilidad.md) · [Verificadores](INV-00.04/Revision_verificadores.md) · [Analizador](INV-00.04/Evaluacion_analizador.md) · [Extractores](INV-00.04/Matriz_extractores.md) · [Antecedentes](INV-00.04/Reconciliacion_historica.md) · [Requisitos](INV-00.04/Catalogo_requisitos.md) · [Benchmark](INV-00.04/Benchmark_representacion.md) · [Bloqueos](INV-00.04/Matriz_bloqueos.md) · [Decisión](INV-00.04/Decision_GO_NOGO.md)
 
 Puerta de control entre la fase 09 y la 10: **GO condicionado** a (a) aprobación del [benchmark](INV-00.04/Benchmark_representacion.md) y conjunto reservado, (b) publicación de la corrección de reproducibilidad. v0.1 y operaciones empresariales: NO-GO. La fase 10 **no se ha iniciado**.
+
+## INV-00.04.01 · Cierre de la auditoría y preparación de la fase 10 · 13 de diciembre de 2026
+
+[Informe](INV-00.04.01/Informe.md) · [Reproducción remota](INV-00.04.01/Reproduccion_remoto.md) · [Benchmark rev.2](INV-00.04.01/Benchmark_representacion_rev2.md) · [Cambios](INV-00.04.01/Registro_cambios_benchmark.md) · [Criterios](INV-00.04.01/Criterios_evaluacion.md) · [Requisitos históricos](INV-00.04.01/Requisitos_historicos_estado.md) · [Licencia](INV-00.04.01/Revision_licencia.md) · [Bloqueos](INV-00.04.01/Matriz_bloqueos_rev2.md) · [Decisión](INV-00.04.01/Decision_GO_NOGO_rev2.md)
+
+Puerta de control: fase 10 **GO condicionado** a la aprobación de la [rev.2 del benchmark](INV-00.04.01/Benchmark_representacion_rev2.md) y al compromiso (o renuncia) del conjunto reservado. La fase 10 **no se ha iniciado**.

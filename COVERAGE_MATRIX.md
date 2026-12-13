@@ -267,3 +267,11 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |ID|Cubre|Sin cubrir|
 |---|---|---|
 |00.04|inventario y conciliación de 385 archivos; reproducibilidad por niveles; verificadores con pruebas negativas; evaluación del analizador; cobertura efectiva de extractores; 80 REQ catalogados; benchmark de 18 problemas|reconciliación individual de requisitos (AUD-01), series L/Rebind/VC/RC1/OBS/GEN-01/CMP-01, 122 requisitos históricos, validez científica afirmación-por-afirmación, conjunto reservado|
+
+## INV-00.04.01 · Cierre de la auditoría y preparación de la fase 10 · 13 de diciembre de 2026
+
+[Informe](INV-00.04.01/Informe.md) · [Reproducción remota](INV-00.04.01/Reproduccion_remoto.md) · [Benchmark rev.2](INV-00.04.01/Benchmark_representacion_rev2.md) · [Cambios](INV-00.04.01/Registro_cambios_benchmark.md) · [Criterios](INV-00.04.01/Criterios_evaluacion.md) · [Requisitos históricos](INV-00.04.01/Requisitos_historicos_estado.md) · [Licencia](INV-00.04.01/Revision_licencia.md) · [Bloqueos](INV-00.04.01/Matriz_bloqueos_rev2.md) · [Decisión](INV-00.04.01/Decision_GO_NOGO_rev2.md)
+
+|ID|Cubre|Sin cubrir|
+|---|---|---|
+|00.04.01|clon remoto verificado; benchmark rev.2 con esperados calculados; búsqueda acotada de los 122 requisitos; revisión de licencia; procedimientos del titular|conjunto reservado, copia cifrada, aislamiento, licencia definitiva, pruebas en Linux|
