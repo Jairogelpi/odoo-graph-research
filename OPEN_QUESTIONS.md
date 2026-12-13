@@ -244,3 +244,16 @@ Sin preguntas nuevas. Q100 (fuente de los 122 requisitos) queda **sin fuente con
 |Q104|¿Qué consultas de inferencia y de impacto son estructurales y cuáles requieren validez de premisas?|
 
 Abiertas: copia cifrada, aislamiento efectivo y licencia (titular). Q-S15 abierta y confidencial; Q44 no evaluada.
+
+## INV-01.01.10.02 · Axiomatización y análisis comparativo · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.02/Informe.md) · [Bibliografía](INV-01.01.10.02/Revision_bibliografica.md) · [Correcciones](INV-01.01.10.02/Correcciones_formalizacion.md) · [Axiomatización](INV-01.01.10.02/Axiomatizacion_minima.md) · [Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md) · [Expresividad](INV-01.01.10.02/Matriz_expresividad.md) · [Complejidad](INV-01.01.10.02/Analisis_complejidad.md) · [Arquitecturas](INV-01.01.10.02/Arquitecturas_candidatas.md) · [Protocolo 10.03](INV-01.01.10.02/Protocolo_prototipado_10_03.md)
+
+|ID|Pregunta|
+|---|---|
+|Q105|¿Basta la lógica de cuatro valores más cobertura para v0.1 (H1), o hace falta distinguir fuentes con fiabilidad distinta?|
+|Q106|¿Requiere v0.1 recursión (Datalog) o basta con cierre acotado (H2)?|
+|Q107|¿Qué tamaño alcanzan las anotaciones de procedencia en derivaciones recursivas (medición en 10.03)?|
+|Q108|¿Son suficientes las cinco máquinas de estados de operación (H-op)?|
+
+Q102–Q104 (10.01) se refinan: Q102 → H-ctn (continuidad como hipótesis), Q103 y Q104 siguen abiertas. Pendientes del titular: copia cifrada, aislamiento y licencia. Q-S15 abierta y confidencial; Q44 no evaluada.

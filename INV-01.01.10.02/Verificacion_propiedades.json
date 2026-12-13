@@ -1,0 +1,82 @@
+{
+ "belnap_join_conocimiento_ACI": {
+  "cumple": true,
+  "detalle": "asociativa, conmutativa, idempotente (16/64 casos)"
+ },
+ "belnap_conjuncion_ACI": {
+  "cumple": true,
+  "detalle": "asociativa, conmutativa, idempotente (16/64 casos)"
+ },
+ "belnap_disyuncion_ACI": {
+  "cumple": true,
+  "detalle": "asociativa, conmutativa, idempotente (16/64 casos)"
+ },
+ "belnap_absorcion": {
+  "cumple": true,
+  "detalle": "retículo distributivo de verdad (absorción)"
+ },
+ "belnap_doble_negacion_demorgan": {
+  "cumple": true,
+  "detalle": "involución y De Morgan"
+ },
+ "paraconsistencia_sin_explosion": {
+  "cumple": true,
+  "detalle": "contraejemplo p=B, q=F: p y ¬p designados, q no: una contradicción NO implica todo"
+ },
+ "silogismo_disyuntivo_falla": {
+  "cumple": true,
+  "detalle": "p=B,q=F: p∨q y ¬p designados, q no: el silogismo disyuntivo no es admisible con B"
+ },
+ "modus_ponens_material_falla": {
+  "cumple": true,
+  "detalle": "p=B,q=F: p y (¬p∨q) designados, q no: el condicional material no es MP válido"
+ },
+ "union_ACI": {
+  "cumple": true,
+  "detalle": "∪ de conjuntos de observaciones"
+ },
+ "valor_es_homomorfismo": {
+  "cumple": true,
+  "detalle": "val(A∪B)=val(A)⊕val(B)"
+ },
+ "acumulacion_monotona_conocimiento": {
+  "cumple": true,
+  "detalle": "añadir evidencia nunca reduce el valor en el orden de conocimiento"
+ },
+ "derivacion_NAF_no_monotona": {
+  "cumple": true,
+  "detalle": "‘ausente’ concluido de A se invalida al añadir una observación positiva sin modificar ninguna captura"
+ },
+ "derivacion_NAF_no_homomorfismo": {
+  "cumple": true,
+  "detalle": "g(A∪B)=(1, 0) pero g(A)⊕g(B)=(1, 1): acumulación y derivación se separan"
+ },
+ "nu_igual_no_implica_identidad": {
+  "cumple": true,
+  "detalle": "dos instalaciones clonadas: ν igual, identidad distinta"
+ },
+ "continuidad_por_contenido_ambigua": {
+  "cumple": true,
+  "detalle": "2 biyecciones consistentes con el contenido: el contenido no determina la continuidad"
+ },
+ "renombrado_vs_sustitucion_indistinguible": {
+  "cumple": true,
+  "detalle": "baja+alta con el mismo contenido y renombrado producen la misma pareja de estados"
+ },
+ "proyeccion_binaria_pierde_informacion": {
+  "cumple": true,
+  "detalle": "dos relaciones ternarias distintas con las mismas tres proyecciones binarias: [(0, 0, 1), (0, 1, 0), (1, 0, 0)] y [(0, 0, 0), (0, 0, 1), (0, 1, 0), (1, 0, 0)]"
+ },
+ "reificacion_con_roles_conserva": {
+  "cumple": true,
+  "detalle": "reificar con nodo de tupla y roles es biyectiva sobre este dominio"
+ },
+ "argumentos_no_determinan_disparo": {
+  "cumple": true,
+  "detalle": "mismos argumentos, distinto conjunto de disparo: recomputa o no según el campo modificado"
+ },
+ "huella_no_acredita_verdad": {
+  "cumple": true,
+  "detalle": "una afirmación falsa tiene huella válida: integridad ≠ verdad"
+ }
+}

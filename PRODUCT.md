@@ -169,3 +169,9 @@ REQ-AUD-01..06 ([Catálogo](INV-00.04/Catalogo_requisitos.md)): consistencia tem
 [Informe](INV-01.01.10.01/Informe.md)
 
 Sin nuevos requisitos. Se añaden **criterios de aceptación candidatos** para v0.1 derivados de las 15 pruebas V del benchmark rev.2 y de las [propiedades exigibles](INV-01.01.10.01/Propiedades_exigibles.md); no alteran el catálogo de 80 REQ.
+
+## INV-01.01.10.02 · Axiomatización y análisis comparativo · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.02/Informe.md) · [Bibliografía](INV-01.01.10.02/Revision_bibliografica.md) · [Correcciones](INV-01.01.10.02/Correcciones_formalizacion.md) · [Axiomatización](INV-01.01.10.02/Axiomatizacion_minima.md) · [Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md) · [Expresividad](INV-01.01.10.02/Matriz_expresividad.md) · [Complejidad](INV-01.01.10.02/Analisis_complejidad.md) · [Arquitecturas](INV-01.01.10.02/Arquitecturas_candidatas.md) · [Protocolo 10.03](INV-01.01.10.02/Protocolo_prototipado_10_03.md)
+
+Sin requisitos nuevos. Se precisan criterios para v0.1: estado persistente = conjunto de observaciones inmutables; derivaciones y reconciliaciones como vistas recalculables; continuidad entre revisiones registrada como hipótesis.

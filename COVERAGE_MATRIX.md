@@ -283,3 +283,11 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |ID|Cubre|Sin cubrir|
 |---|---|---|
 |10.01|universo, identidad, conocimiento, relaciones, operaciones, propiedades, consultas y criterios (conceptual)|teoremas, análisis de familias candidatas, mediciones, conjunto reservado|
+
+## INV-01.01.10.02 · Axiomatización y análisis comparativo · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.02/Informe.md) · [Bibliografía](INV-01.01.10.02/Revision_bibliografica.md) · [Correcciones](INV-01.01.10.02/Correcciones_formalizacion.md) · [Axiomatización](INV-01.01.10.02/Axiomatizacion_minima.md) · [Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md) · [Expresividad](INV-01.01.10.02/Matriz_expresividad.md) · [Complejidad](INV-01.01.10.02/Analisis_complejidad.md) · [Arquitecturas](INV-01.01.10.02/Arquitecturas_candidatas.md) · [Protocolo 10.03](INV-01.01.10.02/Protocolo_prototipado_10_03.md)
+
+|ID|Cubre|Sin cubrir|
+|---|---|---|
+|10.02|9 correcciones; bibliografía verificada por metadatos; axiomatización; 20 comprobaciones finitas; expresividad; complejidad; 4 candidatas; protocolo|textos completos de las fuentes; hipergrafos, tipos, IR sin fuente; mediciones; prototipos|

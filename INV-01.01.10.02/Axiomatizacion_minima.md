@@ -1,0 +1,27 @@
+# Axiomatización mínima (INV-01.01.10.02)
+Etiquetas: **D** definición · **A** axioma (se asume) · **I** invariante (debe conservarse) · **H** hipótesis (no demostrada) · **T** teorema/propiedad (con prueba en [Propiedades_contraejemplos](Propiedades_contraejemplos.md)). Una D **no** es una propiedad demostrada. Notación: conjuntos finitos; ⊎ unión disjunta.
+## 1. Universo de discurso
+**D1** Alcance 𝔸 = (instalación, revisión, contexto). **D2** Universo 𝕌(𝔸): conjunto finito de **identificadores locales** de entidades del alcance. **D3** Tipos 𝕋: conjunto finito de nombres de tipo; **A1** toda entidad tiene exactamente un tipo en un alcance. **D4** Propiedades 𝕡: nombres con dominio de valores. **I1** (aislamiento) un enunciado se interpreta solo en su alcance 𝔸; ninguna regla lo propaga a otro.
+## 2. Identidad
+**D5** Identidad local: función inyectiva ℓ : Entidades(𝔸) → 𝕌(𝔸), asignada por regla pública sobre atributos **estables** (tipo, esquema, nombre). **A2** ℓ no usa OID ni direcciones de memoria. **D6** Identidad temporal (persistente): relación de continuidad ⤳ ⊆ 𝕌(𝔸) × 𝕌(𝔸′), es **hipótesis** (H-ctn) con evidencia, no función de ℓ. **D7** Igualdad estructural =ₛ : mismas propiedades normalizadas. **T-ID1** =ₛ ⇏ identidad (contraejemplo). **D8** Equivalencia respecto a un fragmento de consultas 𝒬: a ≡𝒬 b si ∀q∈𝒬 q(a)=q(b). **D9** Correspondencia ↔ ⊆ 𝕌(𝔸) × 𝕌′ (dominios distintos), relación general. **T-ID2** ⤳ no se determina por contenido.
+## 3. Observaciones y afirmaciones
+**D10** Captura *k* = (bytes, huella *h*(bytes), herramienta, contexto, ventana). **A3** *h* es resistente a colisiones (hipótesis criptográfica). **D11** Observación *o* = (sujeto, propiedad, polaridad ∈ {+,−}, valor, *k*, localizador, alcance, método, cobertura). **I2** las observaciones son inmutables; una corrección es otra observación. **D12** Afirmación = proposición con **soporte** (conjunto de justificaciones). **D13** Evidencia = par (captura, localizador) verificable por *h*; **T-EV** *h* acredita integridad, no verdad.
+## 4. Proposiciones, soporte y derivación
+**D14** Justificación *j* = (naturaleza ∈ {declaración, observación, inferencia, hipótesis}, premisas, método, validez temporal, cobertura, procedencia). **D15** Soporte de *p* = conjunto Σ(p) de justificaciones; Σ⁺(p) a favor y Σ⁻(p) en contra. **D16** Respaldo ρ(p) ∈ {N,T,F,B}² según (Σ⁺≠∅, Σ⁻≠∅): N ninguno, T solo a favor, F solo en contra, B ambos. **D17** Reglas de derivación: reglas Horn estratificadas sobre proposiciones, con justificación = (regla, premisas). **A4** una derivación no modifica observaciones. **D18** Negación por fallo local (ausencia observada): si la cobertura de un observador cubre el dominio de *p* y no hay observación positiva, se **concluye con justificación defeasible** Σ⁻(p) ∋ (ausencia, cobertura).
+## 5. Relaciones, roles, dependencias
+**D19** Relación *R* de aridad *n*: tipo con roles (r₁…rₙ) y atributos; una **instancia** es una asignación rol→entidad más atributos. **D20** Instancia con identidad propia ι(R,t) derivada del contenido (conjunto) **o** fresca (multiconjunto); la elección es parte de la representación y debe declararse (duplicados). **D21** Dependencia funcional: *y* se calcula como función declarada f(x₁…xₖ) (**argumentos**, lista con roles). **D22** Condición de disparo: predicado τ sobre cambios que provoca recomputación de *y*. **A5** τ y los argumentos son **independientes** (T-DEP). **D23** Alcanzabilidad: cierre de una relación binaria o de proyecciones declaradas; **no** implica dependencia, causalidad ni efecto.
+## 6. Operaciones: cinco máquinas de estados separadas (D24)
+|Máquina|Estados|Cuestión que responde|
+|---|---|---|
+|Autorización|pendiente, concedida, denegada, revocada|¿quién puede?|
+|Ejecución|propuesta, iniciada, terminada, abortada|¿qué se ejecutó?|
+|Transacción|activa, confirmada, revertida, indeterminada|¿qué se confirmó en la base de datos?|
+|Efectos|no observados, observados(Δ), posibles(Δ)|¿qué cambió o podría cambiar?|
+|Recuperación|no necesaria, intentada, completada, fallida, compensada|¿qué se hizo tras el fallo?|
+**I3** `terminada` + `abortada` no implican `revertida`; **I4** `confirmada` exige efectos observados o declaración explícita de efectos no observados; **I5** `revocada` no altera estados pasados. **H-op** las cinco son suficientes (no demostrado).
+## 7. Contextos y comparabilidad
+**D25** Dos observaciones son **comparables** si mismo sujeto y propiedad bajo ℓ, y alcances 𝔸₁, 𝔸₂ con misma revisión **o** relación declarada entre revisiones (evento explicativo). **D26** Contradicción: observaciones comparables con valores incompatibles; **no** invalida otras proposiciones (**T-PARA**).
+## 8. Reglas de derivación admisibles bajo conocimiento parcial (D27)
+Admisibles: conjunción (∧), disyunción (∨) y negación según las tablas de Belnap; propagación de soporte; **modus ponens** solo con **implicación fuerte** (la implicación de derivación, no el condicional material: **T-MP**); instanciación; negación por fallo con cobertura (D18, defeasible). **No admisibles:** silogismo disyuntivo con respaldo B, explosión, extrapolación fuera del alcance, tratamiento de `N` como `F` sin cobertura.
+## 9. Hipótesis explícitas
+H1 la lógica de Belnap basta para v0.1 · H2 Datalog estratificado basta para las derivaciones de v0.1 · H-ctn la continuidad entre revisiones es siempre una hipótesis registrada · H-op véase §6 · H3 una sola instalación de evidencia es representativa.

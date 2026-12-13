@@ -239,3 +239,9 @@ Puerta de control: fase 10 **GO condicionado** a la aprobación de la [rev.2 del
 [Informe](INV-01.01.10.01/Informe.md)
 
 Fase 10 **iniciada y en 10.01 cerrada** (formalización). Siguiente propuesto: [10.02](INV-01.01.10.01/Alcance_10_02.md), pendiente de aprobación. Conjunto reservado: compromiso registrado, sin abrir.
+
+## INV-01.01.10.02 · Axiomatización y análisis comparativo · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.02/Informe.md) · [Bibliografía](INV-01.01.10.02/Revision_bibliografica.md) · [Correcciones](INV-01.01.10.02/Correcciones_formalizacion.md) · [Axiomatización](INV-01.01.10.02/Axiomatizacion_minima.md) · [Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md) · [Expresividad](INV-01.01.10.02/Matriz_expresividad.md) · [Complejidad](INV-01.01.10.02/Analisis_complejidad.md) · [Arquitecturas](INV-01.01.10.02/Arquitecturas_candidatas.md) · [Protocolo 10.03](INV-01.01.10.02/Protocolo_prototipado_10_03.md)
+
+10.02 completada (formalización, bibliografía y cuatro candidatas **sin seleccionar**). Siguiente propuesto: 10.03 (prototipos comparables) según el [protocolo](INV-01.01.10.02/Protocolo_prototipado_10_03.md), a la espera de aprobación.

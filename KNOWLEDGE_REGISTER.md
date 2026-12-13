@@ -423,3 +423,17 @@ Decisión: fase 10 **GO condicionado**; implementar v0.1 **NO-GO** ([Decisión](
 |K153|3 · Formalización|Los estados epistémicos (declaración, observación, afirmación, inferencia, hipótesis, contradicción, ausencia observada, ausencia de observación, autorización) son distintos y no se representan con un nulo; una negación exige cobertura declarada.|[Modelo de conocimiento](INV-01.01.10.01/Modelo_conocimiento.md)|
 |K154|3 · Formalización|Alcanzabilidad, dependencia, causalidad y efecto observado son nociones separadas; ninguna implica la siguiente sin evidencia.|[Relaciones y dependencias](INV-01.01.10.01/Relaciones_dependencias.md)|
 |K155|3 · Gobernanza|Compromiso del conjunto reservado registrado (SHA-256 `9f9694…3f`; 15 problemas, 121 instancias sintéticas), no verificado por el agente.|[Registro](INV-00.04.01/Compromisos_conjunto_reservado.sha256)|
+
+## INV-01.01.10.02 · Axiomatización y análisis comparativo · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.02/Informe.md) · [Bibliografía](INV-01.01.10.02/Revision_bibliografica.md) · [Correcciones](INV-01.01.10.02/Correcciones_formalizacion.md) · [Axiomatización](INV-01.01.10.02/Axiomatizacion_minima.md) · [Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md) · [Expresividad](INV-01.01.10.02/Matriz_expresividad.md) · [Complejidad](INV-01.01.10.02/Analisis_complejidad.md) · [Arquitecturas](INV-01.01.10.02/Arquitecturas_candidatas.md) · [Protocolo 10.03](INV-01.01.10.02/Protocolo_prototipado_10_03.md)
+
+|ID|Nivel|Afirmación|Evidencia|
+|---|---|---|---|
+|K156|3 · Formalización|Las observaciones forman un semirretículo (unión asociativa, conmutativa, idempotente) y el respaldo a favor/en contra es homomorfo a la unión de Belnap; comprobado exhaustivamente en un universo finito de 3 observaciones y por prueba directa.|[Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md), [JSON](INV-01.01.10.02/Verificacion_propiedades.json)|
+|K157|3 · Formalización|La derivación con ausencia observada (negación por fallo con cobertura) es no monótona y no homomorfa a la unión: acumulación, derivación y reconciliación son capas distintas.|T-NAF (contraejemplo ejecutado)|
+|K158|3 · Formalización|La contradicción (valor B de Belnap) no implica cualquier proposición (contraejemplo p=B,q=F); el silogismo disyuntivo y el condicional material no son reglas admisibles con B.|T-PARA, T-DS, T-MP|
+|K159|3 · Formalización|Igualdad estructural no implica identidad, y la continuidad entre revisiones no se determina por contenido (dos biyecciones consistentes); la continuidad es hipótesis registrada.|T-ID1, T-ID2|
+|K160|3 · Formalización|Las proyecciones binarias de una relación ternaria pueden coincidir para relaciones distintas (se pierde información); la reificación con nodo de instancia y roles es inyectiva.|T-PRO, T-REI|
+|K161|3 · Formalización|Los argumentos de cálculo no determinan las condiciones de disparo; una dependencia múltiple no es una conjunción.|T-DEP|
+|K162|3 · Bibliografía|17 referencias verificadas por metadatos (Crossref o segunda fuente); textos completos no releídos; Buneman 2001 y los libros no verificados.|[Bibliografía](INV-01.01.10.02/Revision_bibliografica.md)|
