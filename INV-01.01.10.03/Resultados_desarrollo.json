@@ -1,0 +1,1771 @@
+{
+ "observaciones": 624671,
+ "capturas": [
+  {
+   "id": "cap:93ee10e40478",
+   "fuente": "registro",
+   "orden": 1,
+   "archivo": "INV-01.01.08.02/Extraccion_1_registro.json",
+   "sha256": "7b0f01041ba61db6d4b660246a1174dff1efb5a5b847d6e06981de204d1d4600",
+   "herramienta": {
+    "odoo": "20.0+e-20261202",
+    "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3"
+   },
+   "contexto": {
+    "tipo": "laboratorio",
+    "db": "inv00_lab"
+   },
+   "ventana": null,
+   "revision": "A",
+   "instalacion": "inst:lab20"
+  },
+  {
+   "id": "cap:79bc736d1e22",
+   "fuente": "metadatos",
+   "orden": 1,
+   "archivo": "INV-01.01.08.02/Extraccion_1_metadatos.json",
+   "sha256": "2b00b6dbdba82fe877bffcd9424e6a9471eaf2165c85595268f327fc7cb912d7",
+   "herramienta": {
+    "version": null
+   },
+   "contexto": {
+    "tipo": "laboratorio",
+    "db": "inv00_lab"
+   },
+   "ventana": null,
+   "revision": "A",
+   "instalacion": "inst:lab20"
+  },
+  {
+   "id": "cap:7ee07e75101e",
+   "fuente": "fisico",
+   "orden": 1,
+   "archivo": "INV-01.01.08.02/Extraccion_1_fisico.json",
+   "sha256": "78308ac1754077beff1deafa475b4081c71fb1886ad08a2dbcb1763d8a64aec7",
+   "herramienta": {
+    "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "postgresql": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "psycopg2": "2.9.9 (dt dec pq3 ext lo64)",
+    "python": "3.12.3"
+   },
+   "contexto": {
+    "tipo": "laboratorio",
+    "db": "inv00_lab"
+   },
+   "ventana": null,
+   "revision": "A",
+   "instalacion": "inst:lab20"
+  },
+  {
+   "id": "cap:fb27743e2c3b",
+   "fuente": "relacional",
+   "orden": 1,
+   "archivo": "INV-01.01.07.01/Extraccion_1.json",
+   "sha256": "cd42086cd5ddf1dc822bd161648287531692f3de3ccee2bc5df92425f230bb4a",
+   "herramienta": {
+    "version": "20.0+e-20261202"
+   },
+   "contexto": {
+    "tipo": "laboratorio",
+    "db": "inv00_lab"
+   },
+   "ventana": null,
+   "revision": "A",
+   "instalacion": "inst:lab20"
+  }
+ ],
+ "pruebas": {
+  "A1": {
+   "B01": {
+    "ok": true,
+    "respuesta": {
+     "observados": [
+      "campo:sale.order.line.order_id",
+      "columna:public.sale_order_line.order_id",
+      "fila_campo:sale.order.line.order_id",
+      "modelo:sale.order.line",
+      "restriccion:public.sale_order_line.sale_order_line_order_id_fkey",
+      "tabla:public.sale_order_line"
+     ],
+     "no_observados": {
+      "clase_python": {
+       "estado": "no observado",
+       "motivo": "no extraído (OB04)"
+      },
+      "fuente_declaracion": {
+       "estado": "no observado",
+       "motivo": "no extraído (OB09/OB19)"
+      }
+     }
+    }
+   },
+   "B02": {
+    "ok": true,
+    "respuesta": {
+     "modelos": [
+      "modelo:ir.actions.act_window_close",
+      "modelo:ir.actions.actions"
+     ],
+     "tablas_compartidas": {
+      "ir_actions": [
+       "ir.actions.act_window_close",
+       "ir.actions.actions"
+      ]
+     }
+    }
+   },
+   "B03": {
+    "ok": true,
+    "respuesta": {
+     "discuss_channel_member": {
+      "modelo": "discuss.channel.member",
+      "campos_many2many": [
+       "mail.guest.channel_ids(guest_id,channel_id)",
+       "res.partner.channel_ids(partner_id,channel_id)"
+      ]
+     },
+     "mail_notification": {
+      "modelo": "mail.notification",
+      "campos_many2many": [
+       "mail.message.notified_partner_ids(mail_message_id,res_partner_id)"
+      ]
+     }
+    }
+   },
+   "B04": {
+    "ok": true,
+    "respuesta": [
+     "account_represented_company_ids",
+     "agent_ids",
+     "available_invoice_template_pdf_report_ids",
+     "bank_ids",
+     "buyer_id",
+     "category_id",
+     "channel_ids",
+     "channel_member_ids",
+     "child_ids",
+     "city_id",
+     "commercial_partner_id",
+     "contract_ids",
+     "country_id",
+     "currency_id",
+     "duplicate_bank_partner_ids",
+     "followup_line_id",
+     "followup_responsible_id",
+     "followup_single_currency_id",
+     "incoterm_id",
+     "industry_id",
+     "invoice_ids",
+     "invoice_template_pdf_report_id",
+     "main_user_id",
+     "meeting_ids",
+     "opportunity_ids",
+     "parent_id",
+     "payment_token_ids",
+     "properties_base_definition_id",
+     "property_account_payable_id",
+     "property_account_position_id",
+     "property_account_receivable_id",
+     "property_inbound_payment_method_line_id",
+     "property_outbound_payment_method_line_id",
+     "property_payment_term_id",
+     "property_product_pricelist",
+     "property_purchase_currency_id",
+     "property_stock_customer",
+     "property_stock_supplier",
+     "property_supplier_payment_term_id",
+     "purchase_incoterm_id",
+     "purchase_line_ids",
+     "ref_company_ids",
+     "rtc_session_ids",
+     "sale_order_ids",
+     "same_vat_partner_id",
+     "self",
+     "specific_property_product_pricelist",
+     "state_id",
+     "unreconciled_aml_ids",
+     "user_id",
+     "user_ids"
+    ]
+   },
+   "B05": {
+    "ok": true,
+    "respuesta": [
+     "sale.order.order_line"
+    ]
+   },
+   "B06a": {
+    "ok": true,
+    "respuesta": {
+     "n": 48,
+     "motivos": {
+      "company_dependent": 40,
+      "otro": 8
+     }
+    }
+   },
+   "B06b": {
+    "ok": true,
+    "respuesta": {
+     "n": 32
+    }
+   },
+   "B08": {
+    "ok": true,
+    "respuesta": [
+     {
+      "sujeto": "fila_restriccion:inv00_effect_attempt_capability_id_fkey",
+      "valor": "inv00_effect_attempt_capability_id_fkey",
+      "clase": "discrepancia no explicada (reflejo persistido sin respaldo físico en la captura)",
+      "afirma_existencia_actual": false,
+      "observaciones_conservadas": 2
+     },
+     {
+      "sujeto": "fila_restriccion:inv00_effect_attempt_company_id_fkey",
+      "valor": "inv00_effect_attempt_company_id_fkey",
+      "clase": "discrepancia no explicada (reflejo persistido sin respaldo físico en la captura)",
+      "afirma_existencia_actual": false,
+      "observaciones_conservadas": 2
+     }
+    ]
+   },
+   "B09": {
+    "ok": true,
+    "respuesta": {
+     "estados": {
+      "res_users.password": "no observado",
+      "res_users.totp_secret": "no observado",
+      "auth_passkey_key.public_key": "no observado",
+      "ir_module_module.web": "no observado",
+      "oauth_authorization_code.code_hash": "no observado",
+      "oauth_authorization_code.code_index": "no observado",
+      "product_product.qty_available": "no observado"
+     },
+     "control": "valor",
+     "columnas_sin_correspondencia": 648
+    }
+   },
+   "B12": {
+    "ok": true,
+    "respuesta": {
+     "metodo": "btree",
+     "unico": false,
+     "valido": true,
+     "parcial": false,
+     "columnas": [
+      "account_type"
+     ],
+     "definicion": "CREATE INDEX account_account__account_type_index ON public.account_account USING btree (account_type)"
+    }
+   },
+   "B14": {
+    "ok": true,
+    "respuesta": {
+     "catalogo": [
+      [
+       "c",
+       "INV-01.01.08.02/Extraccion_1_fisico.json",
+       "restricciones[3250]"
+      ]
+     ],
+     "registro": [
+      [
+       "cascade",
+       "registro",
+       "campos[8182]"
+      ],
+      [
+       "cascade",
+       "relacional",
+       "fields[3714]"
+      ]
+     ],
+     "declaracion": {
+      "estado": "no observado",
+      "motivo": "no extraído (OB13)"
+     }
+    }
+   },
+   "B11": {
+    "ok": true,
+    "respuesta": {
+     "fk": 897,
+     "m2o": 324
+    }
+   },
+   "B13": {
+    "ok": true,
+    "respuesta": {
+     "estado": "no observable",
+     "motivo": "sin fuente de autorizacion en el contrato de observación"
+    }
+   }
+  },
+  "A2": {
+   "B01": {
+    "ok": true,
+    "respuesta": {
+     "observados": [
+      "campo:sale.order.line.order_id",
+      "columna:public.sale_order_line.order_id",
+      "fila_campo:sale.order.line.order_id",
+      "modelo:sale.order.line",
+      "restriccion:public.sale_order_line.sale_order_line_order_id_fkey",
+      "tabla:public.sale_order_line"
+     ],
+     "no_observados": {
+      "clase_python": {
+       "estado": "no observado",
+       "motivo": "no extraído (OB04)"
+      },
+      "fuente_declaracion": {
+       "estado": "no observado",
+       "motivo": "no extraído (OB09/OB19)"
+      }
+     }
+    }
+   },
+   "B02": {
+    "ok": true,
+    "respuesta": {
+     "modelos": [
+      "modelo:ir.actions.act_window_close",
+      "modelo:ir.actions.actions"
+     ],
+     "tablas_compartidas": {
+      "ir_actions": [
+       "ir.actions.act_window_close",
+       "ir.actions.actions"
+      ]
+     }
+    }
+   },
+   "B03": {
+    "ok": true,
+    "respuesta": {
+     "discuss_channel_member": {
+      "modelo": "discuss.channel.member",
+      "campos_many2many": [
+       "mail.guest.channel_ids(guest_id,channel_id)",
+       "res.partner.channel_ids(partner_id,channel_id)"
+      ]
+     },
+     "mail_notification": {
+      "modelo": "mail.notification",
+      "campos_many2many": [
+       "mail.message.notified_partner_ids(mail_message_id,res_partner_id)"
+      ]
+     }
+    }
+   },
+   "B04": {
+    "ok": true,
+    "respuesta": [
+     "account_represented_company_ids",
+     "agent_ids",
+     "available_invoice_template_pdf_report_ids",
+     "bank_ids",
+     "buyer_id",
+     "category_id",
+     "channel_ids",
+     "channel_member_ids",
+     "child_ids",
+     "city_id",
+     "commercial_partner_id",
+     "contract_ids",
+     "country_id",
+     "currency_id",
+     "duplicate_bank_partner_ids",
+     "followup_line_id",
+     "followup_responsible_id",
+     "followup_single_currency_id",
+     "incoterm_id",
+     "industry_id",
+     "invoice_ids",
+     "invoice_template_pdf_report_id",
+     "main_user_id",
+     "meeting_ids",
+     "opportunity_ids",
+     "parent_id",
+     "payment_token_ids",
+     "properties_base_definition_id",
+     "property_account_payable_id",
+     "property_account_position_id",
+     "property_account_receivable_id",
+     "property_inbound_payment_method_line_id",
+     "property_outbound_payment_method_line_id",
+     "property_payment_term_id",
+     "property_product_pricelist",
+     "property_purchase_currency_id",
+     "property_stock_customer",
+     "property_stock_supplier",
+     "property_supplier_payment_term_id",
+     "purchase_incoterm_id",
+     "purchase_line_ids",
+     "ref_company_ids",
+     "rtc_session_ids",
+     "sale_order_ids",
+     "same_vat_partner_id",
+     "self",
+     "specific_property_product_pricelist",
+     "state_id",
+     "unreconciled_aml_ids",
+     "user_id",
+     "user_ids"
+    ]
+   },
+   "B05": {
+    "ok": true,
+    "respuesta": [
+     "sale.order.order_line"
+    ]
+   },
+   "B06a": {
+    "ok": true,
+    "respuesta": {
+     "n": 48,
+     "motivos": {
+      "company_dependent": 40,
+      "otro": 8
+     }
+    }
+   },
+   "B06b": {
+    "ok": true,
+    "respuesta": {
+     "n": 32
+    }
+   },
+   "B08": {
+    "ok": true,
+    "respuesta": [
+     {
+      "sujeto": "fila_restriccion:inv00_effect_attempt_capability_id_fkey",
+      "valor": "inv00_effect_attempt_capability_id_fkey",
+      "clase": "discrepancia no explicada (reflejo persistido sin respaldo físico en la captura)",
+      "afirma_existencia_actual": false,
+      "observaciones_conservadas": 2
+     },
+     {
+      "sujeto": "fila_restriccion:inv00_effect_attempt_company_id_fkey",
+      "valor": "inv00_effect_attempt_company_id_fkey",
+      "clase": "discrepancia no explicada (reflejo persistido sin respaldo físico en la captura)",
+      "afirma_existencia_actual": false,
+      "observaciones_conservadas": 2
+     }
+    ]
+   },
+   "B09": {
+    "ok": true,
+    "respuesta": {
+     "estados": {
+      "res_users.password": "no observado",
+      "res_users.totp_secret": "no observado",
+      "auth_passkey_key.public_key": "no observado",
+      "ir_module_module.web": "no observado",
+      "oauth_authorization_code.code_hash": "no observado",
+      "oauth_authorization_code.code_index": "no observado",
+      "product_product.qty_available": "no observado"
+     },
+     "control": "valor",
+     "columnas_sin_correspondencia": 648
+    }
+   },
+   "B12": {
+    "ok": true,
+    "respuesta": {
+     "metodo": "btree",
+     "unico": false,
+     "valido": true,
+     "parcial": false,
+     "columnas": [
+      "account_type"
+     ],
+     "definicion": "CREATE INDEX account_account__account_type_index ON public.account_account USING btree (account_type)"
+    }
+   },
+   "B14": {
+    "ok": true,
+    "respuesta": {
+     "catalogo": [
+      [
+       "c",
+       "INV-01.01.08.02/Extraccion_1_fisico.json",
+       "restricciones[3250]"
+      ]
+     ],
+     "registro": [
+      [
+       "cascade",
+       "registro",
+       "campos[8182]"
+      ],
+      [
+       "cascade",
+       "relacional",
+       "fields[3714]"
+      ]
+     ],
+     "declaracion": {
+      "estado": "no observado",
+      "motivo": "no extraído (OB13)"
+     }
+    }
+   },
+   "B11": {
+    "ok": true,
+    "respuesta": {
+     "fk": 897,
+     "m2o": 324
+    }
+   },
+   "B13": {
+    "ok": true,
+    "respuesta": {
+     "estado": "no observable",
+     "motivo": "sin fuente de autorizacion en el contrato de observación"
+    }
+   }
+  },
+  "A4": {
+   "B01": {
+    "ok": true,
+    "respuesta": {
+     "observados": [
+      "campo:sale.order.line.order_id",
+      "columna:public.sale_order_line.order_id",
+      "fila_campo:sale.order.line.order_id",
+      "modelo:sale.order.line",
+      "restriccion:public.sale_order_line.sale_order_line_order_id_fkey",
+      "tabla:public.sale_order_line"
+     ],
+     "no_observados": {
+      "clase_python": {
+       "estado": "no observado",
+       "motivo": "no extraído (OB04)"
+      },
+      "fuente_declaracion": {
+       "estado": "no observado",
+       "motivo": "no extraído (OB09/OB19)"
+      }
+     }
+    }
+   },
+   "B02": {
+    "ok": true,
+    "respuesta": {
+     "modelos": [
+      "modelo:ir.actions.act_window_close",
+      "modelo:ir.actions.actions"
+     ],
+     "tablas_compartidas": {
+      "ir_actions": [
+       "ir.actions.act_window_close",
+       "ir.actions.actions"
+      ]
+     }
+    }
+   },
+   "B03": {
+    "ok": true,
+    "respuesta": {
+     "discuss_channel_member": {
+      "modelo": "discuss.channel.member",
+      "campos_many2many": [
+       "mail.guest.channel_ids(guest_id,channel_id)",
+       "res.partner.channel_ids(partner_id,channel_id)"
+      ]
+     },
+     "mail_notification": {
+      "modelo": "mail.notification",
+      "campos_many2many": [
+       "mail.message.notified_partner_ids(mail_message_id,res_partner_id)"
+      ]
+     }
+    }
+   },
+   "B04": {
+    "ok": true,
+    "respuesta": [
+     "account_represented_company_ids",
+     "agent_ids",
+     "available_invoice_template_pdf_report_ids",
+     "bank_ids",
+     "buyer_id",
+     "category_id",
+     "channel_ids",
+     "channel_member_ids",
+     "child_ids",
+     "city_id",
+     "commercial_partner_id",
+     "contract_ids",
+     "country_id",
+     "currency_id",
+     "duplicate_bank_partner_ids",
+     "followup_line_id",
+     "followup_responsible_id",
+     "followup_single_currency_id",
+     "incoterm_id",
+     "industry_id",
+     "invoice_ids",
+     "invoice_template_pdf_report_id",
+     "main_user_id",
+     "meeting_ids",
+     "opportunity_ids",
+     "parent_id",
+     "payment_token_ids",
+     "properties_base_definition_id",
+     "property_account_payable_id",
+     "property_account_position_id",
+     "property_account_receivable_id",
+     "property_inbound_payment_method_line_id",
+     "property_outbound_payment_method_line_id",
+     "property_payment_term_id",
+     "property_product_pricelist",
+     "property_purchase_currency_id",
+     "property_stock_customer",
+     "property_stock_supplier",
+     "property_supplier_payment_term_id",
+     "purchase_incoterm_id",
+     "purchase_line_ids",
+     "ref_company_ids",
+     "rtc_session_ids",
+     "sale_order_ids",
+     "same_vat_partner_id",
+     "self",
+     "specific_property_product_pricelist",
+     "state_id",
+     "unreconciled_aml_ids",
+     "user_id",
+     "user_ids"
+    ]
+   },
+   "B05": {
+    "ok": true,
+    "respuesta": [
+     "sale.order.order_line"
+    ]
+   },
+   "B06a": {
+    "ok": true,
+    "respuesta": {
+     "n": 48,
+     "motivos": {
+      "company_dependent": 40,
+      "otro": 8
+     }
+    }
+   },
+   "B06b": {
+    "ok": true,
+    "respuesta": {
+     "n": 32
+    }
+   },
+   "B08": {
+    "ok": true,
+    "respuesta": [
+     {
+      "sujeto": "fila_restriccion:inv00_effect_attempt_capability_id_fkey",
+      "valor": "inv00_effect_attempt_capability_id_fkey",
+      "clase": "discrepancia no explicada (reflejo persistido sin respaldo físico en la captura)",
+      "afirma_existencia_actual": false,
+      "observaciones_conservadas": 2
+     },
+     {
+      "sujeto": "fila_restriccion:inv00_effect_attempt_company_id_fkey",
+      "valor": "inv00_effect_attempt_company_id_fkey",
+      "clase": "discrepancia no explicada (reflejo persistido sin respaldo físico en la captura)",
+      "afirma_existencia_actual": false,
+      "observaciones_conservadas": 2
+     }
+    ]
+   },
+   "B09": {
+    "ok": true,
+    "respuesta": {
+     "estados": {
+      "res_users.password": "no observado",
+      "res_users.totp_secret": "no observado",
+      "auth_passkey_key.public_key": "no observado",
+      "ir_module_module.web": "no observado",
+      "oauth_authorization_code.code_hash": "no observado",
+      "oauth_authorization_code.code_index": "no observado",
+      "product_product.qty_available": "no observado"
+     },
+     "control": "valor",
+     "columnas_sin_correspondencia": 648
+    }
+   },
+   "B12": {
+    "ok": true,
+    "respuesta": {
+     "metodo": "btree",
+     "unico": false,
+     "valido": true,
+     "parcial": false,
+     "columnas": [
+      "account_type"
+     ],
+     "definicion": "CREATE INDEX account_account__account_type_index ON public.account_account USING btree (account_type)"
+    }
+   },
+   "B14": {
+    "ok": true,
+    "respuesta": {
+     "catalogo": [
+      [
+       "c",
+       "INV-01.01.08.02/Extraccion_1_fisico.json",
+       "restricciones[3250]"
+      ]
+     ],
+     "registro": [
+      [
+       "cascade",
+       "registro",
+       "campos[8182]"
+      ],
+      [
+       "cascade",
+       "relacional",
+       "fields[3714]"
+      ]
+     ],
+     "declaracion": {
+      "estado": "no observado",
+      "motivo": "no extraído (OB13)"
+     }
+    }
+   },
+   "B11": {
+    "ok": true,
+    "respuesta": {
+     "fk": 897,
+     "m2o": 324
+    }
+   },
+   "B13": {
+    "ok": true,
+    "respuesta": {
+     "estado": "no observable",
+     "motivo": "sin fuente de autorizacion en el contrato de observación"
+    }
+   }
+  }
+ },
+ "B18": {
+  "A1": true,
+  "A2": true,
+  "A4": true
+ },
+ "fidelidad": {
+  "vista_original_igual_N": true,
+  "A1": {
+   "B19_obs_reconstruidas_iguales": true,
+   "B19_inventario_reconstruido_hash_igual": true,
+   "B20_hashes_distintos_en_3_construcciones": 1,
+   "B23_ida_y_vuelta_respuestas_iguales": true,
+   "B23_reserializacion_estable": true,
+   "acto_de_captura_propio": true,
+   "multiplicidad_soportes_dobles": true,
+   "sin_contradicciones_nuevas": true
+  },
+  "A2": {
+   "B19_obs_reconstruidas_iguales": true,
+   "B19_inventario_reconstruido_hash_igual": true,
+   "B20_hashes_distintos_en_3_construcciones": 1,
+   "B23_ida_y_vuelta_respuestas_iguales": true,
+   "B23_reserializacion_estable": true,
+   "acto_de_captura_propio": true,
+   "multiplicidad_soportes_dobles": true,
+   "sin_contradicciones_nuevas": true
+  },
+  "A4": {
+   "B19_obs_reconstruidas_iguales": true,
+   "B19_inventario_reconstruido_hash_igual": true,
+   "B20_hashes_distintos_en_3_construcciones": 1,
+   "B23_ida_y_vuelta_respuestas_iguales": true,
+   "B23_reserializacion_estable": true,
+   "acto_de_captura_propio": true,
+   "multiplicidad_soportes_dobles": true,
+   "sin_contradicciones_nuevas": true
+  },
+  "equivalencia_observada_entre_candidatas": {
+   "B01": true,
+   "B02": true,
+   "B03": true,
+   "B04": true,
+   "B05": true,
+   "B06a": true,
+   "B06b": true,
+   "B08": true,
+   "B09": true,
+   "B12": true,
+   "B14": true,
+   "B11": true,
+   "B13": true
+  },
+  "traduccion_A1_A2_A4_A1": {
+   "pasos_ok": [
+    true,
+    true,
+    true
+   ],
+   "serializacion_final_igual": true
+  }
+ },
+ "futuras_sinteticas": {
+  "A1": {
+   "B07": true,
+   "B15": true,
+   "B17": true,
+   "B17_detalle": {
+    "a": "contradicción dentro de la misma instantánea",
+    "b": "cambio entre capturas explicado por evento registrado",
+    "c": "indeterminado"
+   }
+  },
+  "A2": {
+   "B07": true,
+   "B15": true,
+   "B17": true,
+   "B17_detalle": {
+    "a": "contradicción dentro de la misma instantánea",
+    "b": "cambio entre capturas explicado por evento registrado",
+    "c": "indeterminado"
+   }
+  },
+  "A4": {
+   "B07": true,
+   "B15": true,
+   "B17": true,
+   "B17_detalle": {
+    "a": "contradicción dentro de la misma instantánea",
+    "b": "cambio entre capturas explicado por evento registrado",
+    "c": "indeterminado"
+   }
+  }
+ },
+ "B10": {
+  "entrada_generada_coherente": true,
+  "A1": {
+   "ok": true,
+   "n": 6,
+   "espurios": [],
+   "omitidos": []
+  },
+  "A2": {
+   "ok": true,
+   "n": 6,
+   "espurios": [],
+   "omitidos": []
+  },
+  "A4": {
+   "ok": true,
+   "n": 6,
+   "espurios": [],
+   "omitidos": []
+  }
+ },
+ "extensibilidad_B16": {
+  "A1": {
+   "consulta_ok": true,
+   "pruebas_previas_rotas": [],
+   "definiciones_de_identidad_o_procedencia_modificadas": 0,
+   "lineas_de_codigo_de_candidata_modificadas": 0,
+   "estructuras_nuevas": {
+    "entidades": 2,
+    "sujetos_con_propiedades": 2,
+    "indice_propiedad_valor": 5,
+    "tablas_de_relacion": 1,
+    "filas_de_relacion": 2,
+    "indices_por_rol": 4
+   },
+   "segundos": 0.0001
+  },
+  "A2": {
+   "consulta_ok": true,
+   "pruebas_previas_rotas": [],
+   "definiciones_de_identidad_o_procedencia_modificadas": 0,
+   "lineas_de_codigo_de_candidata_modificadas": 0,
+   "estructuras_nuevas": {
+    "entidades": 2,
+    "sujetos_con_propiedades": 2,
+    "indice_propiedad_valor": 5,
+    "aristas": 2,
+    "listas_adyacencia": 4
+   },
+   "segundos": 0.0001
+  },
+  "A4": {
+   "consulta_ok": true,
+   "pruebas_previas_rotas": [],
+   "definiciones_de_identidad_o_procedencia_modificadas": 0,
+   "lineas_de_codigo_de_candidata_modificadas": 0,
+   "estructuras_nuevas": {
+    "entidades": 2,
+    "sujetos_con_propiedades": 2,
+    "indice_propiedad_valor": 5,
+    "hiperaristas": 2,
+    "nodos_incidentes": 2,
+    "entradas_de_incidencia": 4
+   },
+   "segundos": 0.0001
+  }
+ },
+ "negativas": [
+  {
+   "id": "A01",
+   "mutacion": "índice de campo: mismo nombre, otra columna (columnas e indexdef)",
+   "analizador_historico": "NO_DETECTADA",
+   "A1": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "columnas"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "columnas"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "columnas"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A02",
+   "mutacion": "índice de campo: mismo nombre, método hash",
+   "analizador_historico": "NO_DETECTADA",
+   "A1": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "metodo"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "metodo"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "metodo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A03",
+   "mutacion": "índice de campo inválido (indisvalid=false)",
+   "analizador_historico": "NO_DETECTADA",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "valido"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "valido"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "valido"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "A04",
+   "mutacion": "índice de campo parcial (WHERE)",
+   "analizador_historico": "NO_DETECTADA",
+   "A1": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "parcial"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "parcial"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "definicion"
+     ],
+     [
+      "modificado",
+      "indice:public.account_account__account_type_index",
+      "parcial"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B01",
+   "mutacion": "FK: ON DELETE cascade→set null",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "al_borrar"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "al_borrar"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "al_borrar"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B02",
+   "mutacion": "FK: apunta a otra tabla destino",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "destino_tabla"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "destino_tabla"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "destino_tabla"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B03",
+   "mutacion": "FK: no validada",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "validada"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "validada"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "validada"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B04",
+   "mutacion": "FK: diferible",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "diferible"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "diferible"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "diferible"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B05",
+   "mutacion": "FK: ON UPDATE cascade",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "al_actualizar"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "al_actualizar"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "al_actualizar"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B06",
+   "mutacion": "FK añadida sin contraparte en el ORM",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "restriccion:public.res_partner.zz_fk_extra",
+      null
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "restriccion:public.res_partner.zz_fk_extra",
+      null
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "restriccion:public.res_partner.zz_fk_extra",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B07",
+   "mutacion": "FK con columna de origen duplicada (compuesta aparente)",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "columnas"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "columnas"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      "columnas"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C01",
+   "mutacion": "UNIQUE declarado: definición física distinta, comentario intacto",
+   "analizador_historico": "NO_DETECTADA",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account_tag.account_account_tag_name_uniq",
+      "definicion"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account_tag.account_account_tag_name_uniq",
+      "definicion"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_account_tag.account_account_tag_name_uniq",
+      "definicion"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "mutacion": "CHECK declarado: definición física distinta, comentario intacto",
+   "analizador_historico": "NO_DETECTADA",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_move.account_move_check_document_tax_mode_set",
+      "definicion"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_move.account_move_check_document_tax_mode_set",
+      "definicion"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "restriccion:public.account_move.account_move_check_document_tax_mode_set",
+      "definicion"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "D01",
+   "mutacion": "columna física renombrada (falta la esperada)",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "columna:public.res_partner.name",
+      null
+     ],
+     [
+      "añadido",
+      "columna:public.res_partner.zz_x",
+      null
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "columna:public.res_partner.name",
+      null
+     ],
+     [
+      "añadido",
+      "columna:public.res_partner.zz_x",
+      null
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "columna:public.res_partner.name",
+      null
+     ],
+     [
+      "añadido",
+      "columna:public.res_partner.zz_x",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "D02",
+   "mutacion": "tipo físico cambiado (varchar→integer)",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "columna:public.account_analytic_line.name",
+      "tipo"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "columna:public.account_analytic_line.name",
+      "tipo"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "columna:public.account_analytic_line.name",
+      "tipo"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "D03",
+   "mutacion": "NOT NULL retirado de una columna `required` almacenada",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "columna:public.sale_order_line.order_id",
+      "not_null"
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "columna:public.sale_order_line.order_id",
+      "not_null"
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "modificado",
+      "columna:public.sale_order_line.order_id",
+      "not_null"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E01",
+   "mutacion": "tabla homónima en otro esquema (colisión de nombre)",
+   "analizador_historico": "NO_DETECTADA",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "tabla:otro.res_partner",
+      null
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "tabla:otro.res_partner",
+      null
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "tabla:otro.res_partner",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E02",
+   "mutacion": "tabla física sin modelo (debe clasificarse en F11)",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "tabla:public.zz_tabla_sin_modelo",
+      null
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "tabla:public.zz_tabla_sin_modelo",
+      null
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 1,
+    "muestra": [
+     [
+      "añadido",
+      "tabla:public.zz_tabla_sin_modelo",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "F01",
+   "mutacion": "F9: FK reflejada ausente en su tabla pero con el mismo nombre en otra tabla",
+   "analizador_historico": "detectada",
+   "A1": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      null
+     ],
+     [
+      "añadido",
+      "restriccion:public.zz_otra.account_account_account_stock_expense_id_fkey",
+      null
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      null
+     ],
+     [
+      "añadido",
+      "restriccion:public.zz_otra.account_account_account_stock_expense_id_fkey",
+      null
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "restriccion:public.account_account.account_account_account_stock_expense_id_fkey",
+      null
+     ],
+     [
+      "añadido",
+      "restriccion:public.zz_otra.account_account_account_stock_expense_id_fkey",
+      null
+     ]
+    ]
+   }
+  },
+  {
+   "id": "G01",
+   "mutacion": "dos registros que difieren en un nombre con forma hexadecimal",
+   "analizador_historico": "OCULTADA por la normalización post hoc",
+   "A1": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "campo:_unknown.campo_0xa1",
+      null
+     ],
+     [
+      "añadido",
+      "campo:_unknown.campo_0xb2",
+      null
+     ]
+    ]
+   },
+   "A2": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "campo:_unknown.campo_0xa1",
+      null
+     ],
+     [
+      "añadido",
+      "campo:_unknown.campo_0xb2",
+      null
+     ]
+    ]
+   },
+   "A4": {
+    "detectada": true,
+    "cambios": 2,
+    "muestra": [
+     [
+      "eliminado",
+      "campo:_unknown.campo_0xa1",
+      null
+     ],
+     [
+      "añadido",
+      "campo:_unknown.campo_0xb2",
+      null
+     ]
+    ]
+   }
+  }
+ ],
+ "segundos": 406
+}

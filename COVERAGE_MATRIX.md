@@ -291,3 +291,11 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |ID|Cubre|Sin cubrir|
 |---|---|---|
 |10.02|9 correcciones; bibliografía verificada por metadatos; axiomatización; 20 comprobaciones finitas; expresividad; complejidad; 4 candidatas; protocolo|textos completos de las fuentes; hipergrafos, tipos, IR sin fuente; mediciones; prototipos|
+
+## INV-01.01.10.03 · Prototipos comparables de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03/Informe.md) · [Addendum 10.02](INV-01.01.10.03/Addendum_10_02.md) · [Contrato común](INV-01.01.10.03/Contrato_comun.md) · [Candidatas](INV-01.01.10.03/Especificacion_candidatas.md) · [Resultados](INV-01.01.10.03/Resultados_desarrollo.md) · [Estructuras](INV-01.01.10.03/Inventario_estructuras.md) · [Protocolo 10.04](INV-01.01.10.03/Protocolo_10_04_propuesto.md)
+
+|ID|Cubre|Sin cubrir|
+|---|---|---|
+|10.03|contrato común; 3 prototipos; 15 pruebas V y 7 futuras; fidelidad; 20 mutaciones; mediciones piloto (5 repeticiones, 3 tamaños)|evaluación reservada; A1 relacional clásica; Linux; volúmenes mayores; inferencia estadística; re-medición de v2|

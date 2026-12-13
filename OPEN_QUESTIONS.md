@@ -257,3 +257,16 @@ Abiertas: copia cifrada, aislamiento efectivo y licencia (titular). Q-S15 abiert
 |Q108|¿Son suficientes las cinco máquinas de estados de operación (H-op)?|
 
 Q102–Q104 (10.01) se refinan: Q102 → H-ctn (continuidad como hipótesis), Q103 y Q104 siguen abiertas. Pendientes del titular: copia cifrada, aislamiento y licencia. Q-S15 abierta y confidencial; Q44 no evaluada.
+
+## INV-01.01.10.03 · Prototipos comparables de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03/Informe.md) · [Addendum 10.02](INV-01.01.10.03/Addendum_10_02.md) · [Contrato común](INV-01.01.10.03/Contrato_comun.md) · [Candidatas](INV-01.01.10.03/Especificacion_candidatas.md) · [Resultados](INV-01.01.10.03/Resultados_desarrollo.md) · [Estructuras](INV-01.01.10.03/Inventario_estructuras.md) · [Protocolo 10.04](INV-01.01.10.03/Protocolo_10_04_propuesto.md)
+
+|ID|Pregunta|
+|---|---|
+|Q109|¿Cambia el panorama con una A1 relacional clásica (tablas tipadas, claves y restricciones declarativas) en lugar de EAV para las propiedades?|
+|Q110|¿Aparecen diferencias de escalado con volúmenes mayores o con datos de otra instalación (el reservado es sintético)?|
+|Q111|¿Cómo se enlazan las columnas de tablas de relación con los campos Many2many sin reglas implícitas (648 columnas sin correspondencia)?|
+|Q112|¿Debe el contrato admitir observaciones negativas explícitas (polaridad) además de la ausencia por cobertura?|
+
+Q105–Q108 (10.02) siguen abiertas. Pendientes del titular: copia cifrada, aislamiento, licencia y verificación del hash del conjunto reservado. Q-S15 abierta y confidencial; Q44 no evaluada.

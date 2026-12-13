@@ -437,3 +437,16 @@ Decisión: fase 10 **GO condicionado**; implementar v0.1 **NO-GO** ([Decisión](
 |K160|3 · Formalización|Las proyecciones binarias de una relación ternaria pueden coincidir para relaciones distintas (se pierde información); la reificación con nodo de instancia y roles es inyectiva.|T-PRO, T-REI|
 |K161|3 · Formalización|Los argumentos de cálculo no determinan las condiciones de disparo; una dependencia múltiple no es una conjunción.|T-DEP|
 |K162|3 · Bibliografía|17 referencias verificadas por metadatos (Crossref o segunda fuente); textos completos no releídos; Buneman 2001 y los libros no verificados.|[Bibliografía](INV-01.01.10.02/Revision_bibliografica.md)|
+
+## INV-01.01.10.03 · Prototipos comparables de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03/Informe.md) · [Addendum 10.02](INV-01.01.10.03/Addendum_10_02.md) · [Contrato común](INV-01.01.10.03/Contrato_comun.md) · [Candidatas](INV-01.01.10.03/Especificacion_candidatas.md) · [Resultados](INV-01.01.10.03/Resultados_desarrollo.md) · [Estructuras](INV-01.01.10.03/Inventario_estructuras.md) · [Protocolo 10.04](INV-01.01.10.03/Protocolo_10_04_propuesto.md)
+
+|ID|Nivel|Afirmación|Evidencia|
+|---|---|---|---|
+|K163|3 · Experimento de desarrollo|Tres prototipos en memoria (A1 relacional con anotaciones, A2 multigrafo con instancias reificadas, A4 hipergrafo) sobre una capa común de observaciones superan las 15 pruebas obligatorias de v0.1 y las 7 futuras del benchmark rev.2 con respuestas idénticas (equivalencia observada, no demostrada); piloto no ciego.|[Resultados](INV-01.01.10.03/Resultados_desarrollo.md)|
+|K164|3 · Experimento de desarrollo|El inventario físico normalizado se reconstruye con hash idéntico desde las observaciones en las tres candidatas y la serialización es estable ante permutaciones e ida y vuelta.|B19, B20, B23 en [Resultados](INV-01.01.10.03/Resultados_desarrollo.json)|
+|K165|3 · Experimento de desarrollo|Las diferencias de tiempo entre candidatas quedan dentro del ruido de 5 repeticiones; la memoria separa +29/+41/+57 MB sobre una base común de 222 MB (una ejecución); la reificación afecta a 359 de 60 275 aristas.|[Mediciones](INV-01.01.10.03/Mediciones_desarrollo.json)|
+|K166|3 · Experimento de desarrollo|Un sobrecoste de 3–5× en dos consultas de A2/A4 fue un defecto de implementación (sin índice por tipo), no del formalismo; corregido en v2 conservando el resultado original.|Resultados §5 y §7|
+|K167|3 · Experimento de desarrollo|Las 20 mutaciones de INV-00.04 se detectan en las tres candidatas porque la representación conserva las definiciones; el fallo histórico del analizador era de reconciliación (comparaba nombres).|Resultados §3|
+|K168|3 · Formalización|La acumulación de observaciones (ρ homomorfa a ⊕) vale solo con criterios de admisibilidad elemento a elemento; con un criterio dependiente del conjunto («la más reciente») falla; y la reificación exige atributos dentro de la identidad.|[Addendum](INV-01.01.10.03/Addendum_10_02.md), [JSON](INV-01.01.10.03/Verificacion_addendum.json)|

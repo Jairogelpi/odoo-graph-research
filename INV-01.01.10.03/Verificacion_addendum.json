@@ -1,0 +1,26 @@
+{
+ "D16_valor_unico_en_NTFB": {
+  "cumple": true,
+  "detalle": "f:{0,1}²→{N,T,F,B} es biyección: un valor, no un par de valores"
+ },
+ "ACU_con_kappa_elemento_a_elemento": {
+  "cumple": true,
+  "detalle": "ρ_κ homomorfa a ⊕ para κ elemento a elemento (8 subconjuntos)"
+ },
+ "ACU_falla_con_kappa_dependiente_del_conjunto": {
+  "cumple": true,
+  "detalle": "20 pares (A,B) rompen el homomorfismo con κ = «más reciente»"
+ },
+ "reificacion_exige_atributos_en_identidad": {
+  "cumple": true,
+  "detalle": "dos FK entre las mismas tablas: sin atributos en la identidad se funden en una instancia (pérdida)"
+ },
+ "orden_explicito": {
+  "cumple": true,
+  "detalle": "el orden de columnas de una FK compuesta debe codificarse (pos), no depender del orden de llegada"
+ },
+ "observaciones_no_comparables_no_se_agregan": {
+  "cumple": true,
+  "detalle": "mismo (sujeto, propiedad) con valores distintos en revisiones/ventanas distintas no constituye contradicción (B17 c: indeterminado)"
+ }
+}

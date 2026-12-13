@@ -1,0 +1,7 @@
+{
+ "observaciones": 624671,
+ "sha256_observaciones_ordenadas": "49db12e99c21ba817cc7213a3d01788197231529b572e6f4bab8bab635fec93d",
+ "sha256_capturas": "36947aa710a539222305a743af00b002ecee0061bf7b418b4e2de356096f2084",
+ "fraccion": 1.0,
+ "nota": "hash de la lista can\u00f3nica (ordenada por str) de observaciones del contrato; no incluye datos sint\u00e9ticos"
+}

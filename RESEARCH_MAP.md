@@ -245,3 +245,9 @@ Fase 10 **iniciada y en 10.01 cerrada** (formalización). Siguiente propuesto: [
 [Informe](INV-01.01.10.02/Informe.md) · [Bibliografía](INV-01.01.10.02/Revision_bibliografica.md) · [Correcciones](INV-01.01.10.02/Correcciones_formalizacion.md) · [Axiomatización](INV-01.01.10.02/Axiomatizacion_minima.md) · [Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md) · [Expresividad](INV-01.01.10.02/Matriz_expresividad.md) · [Complejidad](INV-01.01.10.02/Analisis_complejidad.md) · [Arquitecturas](INV-01.01.10.02/Arquitecturas_candidatas.md) · [Protocolo 10.03](INV-01.01.10.02/Protocolo_prototipado_10_03.md)
 
 10.02 completada (formalización, bibliografía y cuatro candidatas **sin seleccionar**). Siguiente propuesto: 10.03 (prototipos comparables) según el [protocolo](INV-01.01.10.02/Protocolo_prototipado_10_03.md), a la espera de aprobación.
+
+## INV-01.01.10.03 · Prototipos comparables de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03/Informe.md) · [Addendum 10.02](INV-01.01.10.03/Addendum_10_02.md) · [Contrato común](INV-01.01.10.03/Contrato_comun.md) · [Candidatas](INV-01.01.10.03/Especificacion_candidatas.md) · [Resultados](INV-01.01.10.03/Resultados_desarrollo.md) · [Estructuras](INV-01.01.10.03/Inventario_estructuras.md) · [Protocolo 10.04](INV-01.01.10.03/Protocolo_10_04_propuesto.md)
+
+10.03 completada como **piloto de desarrollo**. Siguiente propuesto: 10.04 (evaluación formal con código v2 y protocolo congelados, y conjunto reservado), pendiente de aprobación del [protocolo](INV-01.01.10.03/Protocolo_10_04_propuesto.md). Sin arquitectura seleccionada.

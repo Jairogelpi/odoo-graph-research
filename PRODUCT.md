@@ -175,3 +175,9 @@ Sin nuevos requisitos. Se añaden **criterios de aceptación candidatos** para v
 [Informe](INV-01.01.10.02/Informe.md) · [Bibliografía](INV-01.01.10.02/Revision_bibliografica.md) · [Correcciones](INV-01.01.10.02/Correcciones_formalizacion.md) · [Axiomatización](INV-01.01.10.02/Axiomatizacion_minima.md) · [Propiedades](INV-01.01.10.02/Propiedades_contraejemplos.md) · [Expresividad](INV-01.01.10.02/Matriz_expresividad.md) · [Complejidad](INV-01.01.10.02/Analisis_complejidad.md) · [Arquitecturas](INV-01.01.10.02/Arquitecturas_candidatas.md) · [Protocolo 10.03](INV-01.01.10.02/Protocolo_prototipado_10_03.md)
 
 Sin requisitos nuevos. Se precisan criterios para v0.1: estado persistente = conjunto de observaciones inmutables; derivaciones y reconciliaciones como vistas recalculables; continuidad entre revisiones registrada como hipótesis.
+
+## INV-01.01.10.03 · Prototipos comparables de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03/Informe.md) · [Addendum 10.02](INV-01.01.10.03/Addendum_10_02.md) · [Contrato común](INV-01.01.10.03/Contrato_comun.md) · [Candidatas](INV-01.01.10.03/Especificacion_candidatas.md) · [Resultados](INV-01.01.10.03/Resultados_desarrollo.md) · [Estructuras](INV-01.01.10.03/Inventario_estructuras.md) · [Protocolo 10.04](INV-01.01.10.03/Protocolo_10_04_propuesto.md)
+
+Sin requisitos nuevos. Criterios candidatos para v0.1 reforzados por el piloto: estado persistente = observaciones inmutables con soportes; reconstrucción exacta del inventario; serialización canónica estable; abstención explícita; comparabilidad por revisión; incorporación de un tipo nuevo sin tocar el almacén.
