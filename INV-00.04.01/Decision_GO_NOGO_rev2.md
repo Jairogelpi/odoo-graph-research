@@ -15,3 +15,6 @@ Resultado: 3 sí, 3 parciales, 1 no. Ninguna condición se declara cumplida por 
 - **Implementar v0.1: NO-GO** (BL-03 a BL-09).
 - **Operaciones empresariales: NO-GO** (BL-10, BL-11).
 **Justificación:** los pendientes ya no son de conocimiento sobre el ORM sino de **evaluación independiente** (conjunto reservado) y de **obligaciones del titular** (recuperación, aislamiento, licencia). El benchmark rev.2 es medible y no favorece a ninguna representación.
+
+## Registro de aprobación (13 de diciembre de 2026)
+El titular **aprobó la rev.2 del benchmark** (hash en `Benchmark_rev2.sha256`). Queda pendiente la segunda condición: compromiso SHA-256 del conjunto reservado, o renuncia escrita a la evaluación independiente. La fase 10 no se ha iniciado.
