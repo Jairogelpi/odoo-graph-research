@@ -1,0 +1,142 @@
+{
+ "D01": {
+  "A1": {
+   "ok": true,
+   "detalle": "[('amistad', (('a', 'n:a'), ('b', 'n:b')), '{}', [('cap:1', 'l')])]"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "[('amistad', (('a', 'n:a'), ('b', 'n:b')), '{}', [('cap:1', 'l')])]"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "[('amistad', (('a', 'n:a'), ('b', 'n:b')), '{}', [('cap:1', 'l')])]"
+  }
+ },
+ "D02": {
+  "A1": {
+   "ok": true,
+   "detalle": "(['n:y'], ['n:w'])"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "(['n:y'], ['n:w'])"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "(['n:y'], ['n:w'])"
+  }
+ },
+ "D03": {
+  "A1": {
+   "ok": true,
+   "detalle": "(['n:2', 'n:3'], ['n:2', 'n:3'])"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "(['n:2', 'n:3'], ['n:2', 'n:3'])"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "(['n:2', 'n:3'], ['n:2', 'n:3'])"
+  }
+ },
+ "D04": {
+  "A1": {
+   "ok": true,
+   "detalle": "(\"[((('r', 'n:x'), ('r', 'n:y'), ('s', 'n:x')), '{}', [('cap:1', 'l')]), ((('r', 'n:y'), ('r', 'n:x'), ('s', 'n:x')), '{}', [('cap:1', 'l')])]\", \"[((('r', 'n:x'), ('r', 'n:x')), '{}', [('cap:1', 'l')])]\", ['n:x', 'n:x'])"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "(\"[((('r', 'n:x'), ('r', 'n:y'), ('s', 'n:x')), '{}', [('cap:1', 'l')]), ((('r', 'n:y'), ('r', 'n:x'), ('s', 'n:x')), '{}', [('cap:1', 'l')])]\", \"[((('r', 'n:x'), ('r', 'n:x')), '{}', [('cap:1', 'l')])]\", ['n:x', 'n:x'])"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "(\"[((('r', 'n:x'), ('r', 'n:y'), ('s', 'n:x')), '{}', [('cap:1', 'l')]), ((('r', 'n:y'), ('r', 'n:x'), ('s', 'n:x')), '{}', [('cap:1', 'l')])]\", \"[((('r', 'n:x'), ('r', 'n:x')), '{}', [('cap:1', 'l')])]\", ['n:x', 'n:x'])"
+  }
+ },
+ "D05": {
+  "A1": {
+   "ok": true,
+   "detalle": "(2, \"{'estado': 'valor', 'respaldo': 'T', 'incompatibles': False, 'valores': [{'valor': 1, 'respaldo': 'T', 'n_fuentes': 1, 'soportes': [('cap:1', 'l')], 'soportes_negativos': []}], 'hipotesis': []}\")"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "(2, \"{'estado': 'valor', 'respaldo': 'T', 'incompatibles': False, 'valores': [{'valor': 1, 'respaldo': 'T', 'n_fuentes': 1, 'soportes': [('cap:1', 'l')], 'soportes_negativos': []}], 'hipotesis': []}\")"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "(2, \"{'estado': 'valor', 'respaldo': 'T', 'incompatibles': False, 'valores': [{'valor': 1, 'respaldo': 'T', 'n_fuentes': 1, 'soportes': [('cap:1', 'l')], 'soportes_negativos': []}], 'hipotesis': []}\")"
+  }
+ },
+ "D06": {
+  "A1": {
+   "ok": true,
+   "detalle": "('completa', 'parcial', {'estado': 'ausencia observada', 'motivo': 'cobertura completa de x sin correspondencia'}, {'estado': 'no observado', 'motivo': 'cobertura parcial de x'})"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "('completa', 'parcial', {'estado': 'ausencia observada', 'motivo': 'cobertura completa de x sin correspondencia'}, {'estado': 'no observado', 'motivo': 'cobertura parcial de x'})"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "('completa', 'parcial', {'estado': 'ausencia observada', 'motivo': 'cobertura completa de x sin correspondencia'}, {'estado': 'no observado', 'motivo': 'cobertura parcial de x'})"
+  }
+ },
+ "D07": {
+  "A1": {
+   "ok": true,
+   "detalle": "(\"{'estado': 'valor', 'respaldo': 'I', 'incompatibles': True, 'valores': [{'valor': 1, 'respaldo': 'T', 'n_fuentes': 1, 'soportes': [('cap:1', 'l')], 's\", 'B', 'hipótesis', 'F')"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "(\"{'estado': 'valor', 'respaldo': 'I', 'incompatibles': True, 'valores': [{'valor': 1, 'respaldo': 'T', 'n_fuentes': 1, 'soportes': [('cap:1', 'l')], 's\", 'B', 'hipótesis', 'F')"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "(\"{'estado': 'valor', 'respaldo': 'I', 'incompatibles': True, 'valores': [{'valor': 1, 'respaldo': 'T', 'n_fuentes': 1, 'soportes': [('cap:1', 'l')], 's\", 'B', 'hipótesis', 'F')"
+  }
+ },
+ "D08": {
+  "A1": {
+   "ok": true,
+   "detalle": "[('eliminado', 'rel:t|[[\"destino\",\"n:b\"],[\"origen\",\"n:a\"]]|{}', None), ('añadido', 'rel:t|[[\"destino\",\"n:c\"],[\"origen\",\"n:a\"]]|{}', None)]"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "[('eliminado', 'rel:t|[[\"destino\",\"n:b\"],[\"origen\",\"n:a\"]]|{}', None), ('añadido', 'rel:t|[[\"destino\",\"n:c\"],[\"origen\",\"n:a\"]]|{}', None)]"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "[('eliminado', 'rel:t|[[\"destino\",\"n:b\"],[\"origen\",\"n:a\"]]|{}', None), ('añadido', 'rel:t|[[\"destino\",\"n:c\"],[\"origen\",\"n:a\"]]|{}', None)]"
+  }
+ },
+ "D09": {
+  "A1": {
+   "ok": true,
+   "detalle": "{'columna:public.t.f': {'regla': 'CORR-1', 'version': '3.0', 'premisas': [{'desde': 'campo:m.f', 'relacion': 'almacena_columna', 'soportes': [('cap:1', 'l')]}]}}"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "{'columna:public.t.f': {'regla': 'CORR-1', 'version': '3.0', 'premisas': [{'desde': 'campo:m.f', 'relacion': 'almacena_columna', 'soportes': [('cap:1', 'l')]}]}}"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "{'columna:public.t.f': {'regla': 'CORR-1', 'version': '3.0', 'premisas': [{'desde': 'campo:m.f', 'relacion': 'almacena_columna', 'soportes': [('cap:1', 'l')]}]}}"
+  }
+ },
+ "D10": {
+  "A1": {
+   "ok": true,
+   "detalle": "[{'sujeto': 'fila_restriccion:c1', 'valor': 'c1', 'tablas_previstas': [('public', 't1')], 'clase': \"identidad física distinta (el nombre existe en [('public', 't2')])\", 'afirma_existencia_actual': False}]"
+  },
+  "A2": {
+   "ok": true,
+   "detalle": "[{'sujeto': 'fila_restriccion:c1', 'valor': 'c1', 'tablas_previstas': [('public', 't1')], 'clase': \"identidad física distinta (el nombre existe en [('public', 't2')])\", 'afirma_existencia_actual': False}]"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "[{'sujeto': 'fila_restriccion:c1', 'valor': 'c1', 'tablas_previstas': [('public', 't1')], 'clase': \"identidad física distinta (el nombre existe en [('public', 't2')])\", 'afirma_existencia_actual': False}]"
+  }
+ }
+}

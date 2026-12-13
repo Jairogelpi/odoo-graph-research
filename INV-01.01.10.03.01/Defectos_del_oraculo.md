@@ -1,0 +1,9 @@
+# Defectos y limitaciones del oráculo congelado · INV-01.01.10.03.01
+El oráculo ([Benchmark_esperados.json](../INV-00.04.01/Benchmark_esperados.json), rev.2) **no se modificó**. Se registran aparte las limitaciones que impiden una verificación completa; ningún prototipo fue ajustado para satisfacerlas.
+|ID|Prueba|Observación|Efecto en la evaluación|
+|---|---|---|---|
+|O1|B06a|el oráculo JSON guarda el recuento (48) y **5 campos de muestra**; el recuento por motivo (8 + 40) figura solo en la tabla de rev.2; no hay lista de los 48 ni motivo por campo|el evaluador comprueba 48, muestra ⊂ resultado, recuentos exactos 40 + 8 y disyunción con B06b; **no puede rechazar** una permutación de motivos entre campos que conserve los recuentos ([prueba negativa que lo demuestra](Evaluador_negativas.json))|
+|O2|B09|el oráculo enumera **7** columnas sin campo ORM; la captura de registro (cobertura de `campo` **parcial**) deja **12** columnas de tablas de modelos sin campo: las 7 más `auth_totp_device.index/key`, `res_users_apikeys.index/key` y `vendor_delay_report.purchase_line_id`|el criterio (estado «no observado» para las 7) se verifica; las otras 5 se **informan** sin juzgarlas: no se sabe si faltan por la extracción parcial o por un defecto del oráculo|
+|O3|B18|el oráculo guarda «4 entidades» (2 tablas + 2 restricciones) sin lista|el evaluador exige las 4 identidades concretas derivadas del dato sintético de entrada (esquema incluido)|
+|O4|B01|nombra una entidad no observada «fichero_y_linea_fuente»; el contrato la llama `fuente_declaracion`|se verifica mediante un alias explícito en el evaluador|
+|O5|B08|el oráculo no distingue «sin objeto físico» de «el nombre existe en otra tabla»|con identidad física completa (D10) el resultado coincide: 2 discrepancias, ambas «sin objeto físico»|

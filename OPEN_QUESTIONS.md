@@ -270,3 +270,16 @@ Q102–Q104 (10.01) se refinan: Q102 → H-ctn (continuidad como hipótesis), Q1
 |Q112|¿Debe el contrato admitir observaciones negativas explícitas (polaridad) además de la ausencia por cobertura?|
 
 Q105–Q108 (10.02) siguen abiertas. Pendientes del titular: copia cifrada, aislamiento, licencia y verificación del hash del conjunto reservado. Q-S15 abierta y confidencial; Q44 no evaluada.
+
+## INV-01.01.10.03.01 · Revisión técnica v3 y preparación de la evaluación formal · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03.01/Informe.md) · [Defectos](INV-01.01.10.03.01/Registro_defectos.md) · [Especificación v3](INV-01.01.10.03.01/Especificacion_v3.md) · [Resultados](INV-01.01.10.03.01/Resultados_desarrollo_v3.md) · [Oráculo](INV-01.01.10.03.01/Defectos_del_oraculo.md) · [Protocolo 10.04 v2](INV-01.01.10.03.01/Protocolo_formal_v2_10_04.md) · [Diferencias](INV-01.01.10.03.01/Informe_diferencias_v1_v2_v3.md)
+
+|ID|Pregunta|
+|---|---|
+|Q113|¿Contiene el oráculo B09 todas las columnas sin campo? La captura deja 12 frente a 7 enumeradas (O2).|
+|Q114|¿Debe el oráculo B06a guardar la lista de 48 y el motivo de cada campo? Sin ello no se detectan permutaciones de motivos (O1).|
+|Q115|¿Cómo se modela la ventana temporal en la comparabilidad (hoy solo revisión e instalación)?|
+|Q116|¿Qué esquema tienen las filas de metadatos de restricción (hoy se asume `public`)?|
+
+Q109–Q112 (10.03) siguen abiertas. Pendientes del titular: copia cifrada, aislamiento efectivo, licencia y verificación del hash del conjunto reservado. Q-S15 abierta y confidencial; Q44 no evaluada.

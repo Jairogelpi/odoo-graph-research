@@ -299,3 +299,11 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |ID|Cubre|Sin cubrir|
 |---|---|---|
 |10.03|contrato común; 3 prototipos; 15 pruebas V y 7 futuras; fidelidad; 20 mutaciones; mediciones piloto (5 repeticiones, 3 tamaños)|evaluación reservada; A1 relacional clásica; Linux; volúmenes mayores; inferencia estadística; re-medición de v2|
+
+## INV-01.01.10.03.01 · Revisión técnica v3 y preparación de la evaluación formal · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03.01/Informe.md) · [Defectos](INV-01.01.10.03.01/Registro_defectos.md) · [Especificación v3](INV-01.01.10.03.01/Especificacion_v3.md) · [Resultados](INV-01.01.10.03.01/Resultados_desarrollo_v3.md) · [Oráculo](INV-01.01.10.03.01/Defectos_del_oraculo.md) · [Protocolo 10.04 v2](INV-01.01.10.03.01/Protocolo_formal_v2_10_04.md) · [Diferencias](INV-01.01.10.03.01/Informe_diferencias_v1_v2_v3.md)
+
+|ID|Cubre|Sin cubrir|
+|---|---|---|
+|10.03.01|D01–D10; diferencial contra referencia (60 semillas); evaluador estricto; reconciliación en 4 criterios; arnés de mediciones y piloto de 2 repeticiones|evaluación reservada; formal de mediciones; ventana temporal; A1 relacional clásica|

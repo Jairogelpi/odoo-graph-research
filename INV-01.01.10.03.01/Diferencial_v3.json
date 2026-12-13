@@ -1,0 +1,10 @@
+{
+ "semillas": 60,
+ "casos": 60,
+ "fallos": {
+  "A1": {},
+  "A2": {},
+  "A4": {}
+ },
+ "excepciones": []
+}

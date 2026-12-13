@@ -1,0 +1,142 @@
+{
+ "D01": {
+  "A1": {
+   "ok": false,
+   "detalle": "EXCEPCIÓN ValueError: tuple.index(x): x not in tuple"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "[('amistad', (('origen', 'n:a'), ('destino', 'n:b')), '{}', [('cap:1', 'l')])]"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "[('amistad', (('a', 'n:a'), ('b', 'n:b')), '{}', [('cap:1', 'l')])]"
+  }
+ },
+ "D02": {
+  "A1": {
+   "ok": true,
+   "detalle": "(['n:y'], ['n:w'])"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "(['n:w', 'n:y'], ['n:w', 'n:y'])"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "(['n:y'], ['n:w'])"
+  }
+ },
+ "D03": {
+  "A1": {
+   "ok": true,
+   "detalle": "(['n:2', 'n:3'], ['n:2', 'n:3'])"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "([], [])"
+  },
+  "A4": {
+   "ok": true,
+   "detalle": "(['n:2', 'n:3'], ['n:2', 'n:3'])"
+  }
+ },
+ "D04": {
+  "A1": {
+   "ok": false,
+   "detalle": "(\"[((('r', 'n:x'), ('r', 'n:y'), ('s', 'n:x')), '{}', [('cap:1', 'l')]), ((('r', 'n:y'), ('r', 'n:x'), ('s', 'n:x')), '{}', [('cap:1', 'l')])]\", \"[((('r', 'n:x'), ('r', 'n:x')), '{}', [('cap:1', 'l')])]\", ['n:x'])"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "(\"[((('r', 'n:x'), ('r', 'n:y'), ('s', 'n:x')), '{}', [('cap:1', 'l')]), ((('r', 'n:y'), ('r', 'n:x'), ('s', 'n:x')), '{}', [('cap:1', 'l')])]\", \"[((('origen', 'n:x'), ('destino', 'n:x')), '{}', [('cap:1', 'l')])]\", ['n:x'])"
+  },
+  "A4": {
+   "ok": false,
+   "detalle": "(\"[((('r', 'n:y'), ('s', 'n:x')), '{}', [('cap:1', 'l')]), ((('r', 'n:x'), ('s', 'n:x')), '{}', [('cap:1', 'l')])]\", \"[((('r', 'n:x'),), '{}', [('cap:1', 'l')])]\", ['n:x'])"
+  }
+ },
+ "D05": {
+  "A1": {
+   "ok": false,
+   "detalle": "(1, \"{'estado': 'valor', 'respaldo': 'B', 'valores': [{'valor': 1, 'n_fuentes': 1, 'soportes': [('cap:1', 'l')]}, {'valor': 2, 'n_fuentes': 1, 'soportes': [('cap:2', 'l')]}]}\")"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "(1, \"{'estado': 'valor', 'respaldo': 'B', 'valores': [{'valor': 1, 'n_fuentes': 1, 'soportes': [('cap:1', 'l')]}, {'valor': 2, 'n_fuentes': 1, 'soportes': [('cap:2', 'l')]}]}\")"
+  },
+  "A4": {
+   "ok": false,
+   "detalle": "(1, \"{'estado': 'valor', 'respaldo': 'B', 'valores': [{'valor': 1, 'n_fuentes': 1, 'soportes': [('cap:1', 'l')]}, {'valor': 2, 'n_fuentes': 1, 'soportes': [('cap:2', 'l')]}]}\")"
+  }
+ },
+ "D06": {
+  "A1": {
+   "ok": false,
+   "detalle": "TypeError(\"cobertura() got an unexpected keyword argument 'rev'\")"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "TypeError(\"cobertura() got an unexpected keyword argument 'rev'\")"
+  },
+  "A4": {
+   "ok": false,
+   "detalle": "TypeError(\"cobertura() got an unexpected keyword argument 'rev'\")"
+  }
+ },
+ "D07": {
+  "A1": {
+   "ok": false,
+   "detalle": "EXCEPCIÓN ValueError: not enough values to unpack (expected 2, got 1)"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "EXCEPCIÓN ValueError: not enough values to unpack (expected 2, got 1)"
+  },
+  "A4": {
+   "ok": false,
+   "detalle": "EXCEPCIÓN ValueError: dictionary update sequence element #0 has length 1; 2 is required"
+  }
+ },
+ "D08": {
+  "A1": {
+   "ok": false,
+   "detalle": "[]"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "[]"
+  },
+  "A4": {
+   "ok": false,
+   "detalle": "[]"
+  }
+ },
+ "D09": {
+  "A1": {
+   "ok": false,
+   "detalle": "None"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "None"
+  },
+  "A4": {
+   "ok": false,
+   "detalle": "None"
+  }
+ },
+ "D10": {
+  "A1": {
+   "ok": false,
+   "detalle": "[]"
+  },
+  "A2": {
+   "ok": false,
+   "detalle": "[]"
+  },
+  "A4": {
+   "ok": false,
+   "detalle": "[]"
+  }
+ }
+}

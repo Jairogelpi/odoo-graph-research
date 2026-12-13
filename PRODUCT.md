@@ -181,3 +181,9 @@ Sin requisitos nuevos. Se precisan criterios para v0.1: estado persistente = con
 [Informe](INV-01.01.10.03/Informe.md) · [Addendum 10.02](INV-01.01.10.03/Addendum_10_02.md) · [Contrato común](INV-01.01.10.03/Contrato_comun.md) · [Candidatas](INV-01.01.10.03/Especificacion_candidatas.md) · [Resultados](INV-01.01.10.03/Resultados_desarrollo.md) · [Estructuras](INV-01.01.10.03/Inventario_estructuras.md) · [Protocolo 10.04](INV-01.01.10.03/Protocolo_10_04_propuesto.md)
 
 Sin requisitos nuevos. Criterios candidatos para v0.1 reforzados por el piloto: estado persistente = observaciones inmutables con soportes; reconstrucción exacta del inventario; serialización canónica estable; abstención explícita; comparabilidad por revisión; incorporación de un tipo nuevo sin tocar el almacén.
+
+## INV-01.01.10.03.01 · Revisión técnica v3 y preparación de la evaluación formal · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03.01/Informe.md) · [Defectos](INV-01.01.10.03.01/Registro_defectos.md) · [Especificación v3](INV-01.01.10.03.01/Especificacion_v3.md) · [Resultados](INV-01.01.10.03.01/Resultados_desarrollo_v3.md) · [Oráculo](INV-01.01.10.03.01/Defectos_del_oraculo.md) · [Protocolo 10.04 v2](INV-01.01.10.03.01/Protocolo_formal_v2_10_04.md) · [Diferencias](INV-01.01.10.03.01/Informe_diferencias_v1_v2_v3.md)
+
+Criterios candidatos reforzados (sin requisitos nuevos): identidad = (instalación, esquema, nombre); observaciones negativas explícitas distintas de la incompatibilidad de valores; comparabilidad por revisión y cobertura; toda correspondencia derivada con regla, premisas y versión; operaciones no soportadas = abstención o `NoSoportado`, nunca vacío.

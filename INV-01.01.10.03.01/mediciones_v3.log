@@ -1,0 +1,19 @@
+tiempo 0.25 1 A1
+tiempo 0.25 1 A2
+tiempo 0.25 1 A4
+tiempo 0.25 2 A4
+tiempo 0.25 2 A2
+tiempo 0.25 2 A1
+alloc 0.25 A1
+alloc 0.25 A2
+alloc 0.25 A4
+tiempo 1.0 1 A1
+tiempo 1.0 1 A2
+tiempo 1.0 1 A4
+tiempo 1.0 2 A4
+tiempo 1.0 2 A2
+tiempo 1.0 2 A1
+alloc 1.0 A1
+alloc 1.0 A2
+alloc 1.0 A4
+fin 0

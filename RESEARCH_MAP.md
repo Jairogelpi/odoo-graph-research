@@ -251,3 +251,9 @@ Fase 10 **iniciada y en 10.01 cerrada** (formalización). Siguiente propuesto: [
 [Informe](INV-01.01.10.03/Informe.md) · [Addendum 10.02](INV-01.01.10.03/Addendum_10_02.md) · [Contrato común](INV-01.01.10.03/Contrato_comun.md) · [Candidatas](INV-01.01.10.03/Especificacion_candidatas.md) · [Resultados](INV-01.01.10.03/Resultados_desarrollo.md) · [Estructuras](INV-01.01.10.03/Inventario_estructuras.md) · [Protocolo 10.04](INV-01.01.10.03/Protocolo_10_04_propuesto.md)
 
 10.03 completada como **piloto de desarrollo**. Siguiente propuesto: 10.04 (evaluación formal con código v2 y protocolo congelados, y conjunto reservado), pendiente de aprobación del [protocolo](INV-01.01.10.03/Protocolo_10_04_propuesto.md). Sin arquitectura seleccionada.
+
+## INV-01.01.10.03.01 · Revisión técnica v3 y preparación de la evaluación formal · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.03.01/Informe.md) · [Defectos](INV-01.01.10.03.01/Registro_defectos.md) · [Especificación v3](INV-01.01.10.03.01/Especificacion_v3.md) · [Resultados](INV-01.01.10.03.01/Resultados_desarrollo_v3.md) · [Oráculo](INV-01.01.10.03.01/Defectos_del_oraculo.md) · [Protocolo 10.04 v2](INV-01.01.10.03.01/Protocolo_formal_v2_10_04.md) · [Diferencias](INV-01.01.10.03.01/Informe_diferencias_v1_v2_v3.md)
+
+Revisión técnica de 10.03 completada (v3). Siguiente propuesto: 10.04 con el [protocolo formal v2](INV-01.01.10.03.01/Protocolo_formal_v2_10_04.md), pendiente de aprobación. Sin arquitectura seleccionada; el experimento compara implementaciones de relaciones sobre una infraestructura común.
