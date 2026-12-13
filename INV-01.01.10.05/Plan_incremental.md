@@ -1,0 +1,15 @@
+# Plan incremental de implementación de Core v0.1 (no autorizado todavía)
+Cada incremento: entregables concretos, pruebas automatizadas, criterio objetivo de cierre y congelación antes de pasar al siguiente. Pruebas existentes reutilizadas desde el repositorio público.
+|Inc.|Entregable|Depende de|Pruebas de cierre|Criterio de cierre|
+|---|---|---|---|---|
+|**1 · Esquema + ingesta determinista** (primera pieza ejecutable)|DDL de [Modelo_de_datos](Modelo_de_datos.md); Identity y Observation Engine; ingesta idempotente de las capturas públicas existentes (08.02, 07.01); `exportar` y `huella`|—|E01, E02, B19, B20 (permutación de observaciones y capturas), idempotencia, validación de entradas, `REVOKE` de `UPDATE/DELETE`|exportación con **hash igual** al inventario; huellas iguales en 3 construcciones; 0 duplicados al reingestar|
+|2 · Almacén de conocimiento y consultas básicas|Knowledge Store: respaldo, incompatibilidad, cobertura con alcance; consultas `existe/valores/buscar/seleccion/cobertura`|1|B01, B02, B04, B09, B12, E03, E04, pruebas de Belnap, 8 estados|0 discrepancias con oráculos públicos y referencia|
+|3 · Evidencia y procedencia|Evidence Engine; `procedencia`, `integridad` (separada de consultas)|1, 2|B14, `HUELLA_NO_COINCIDE` provocada|verificación fuera de la latencia; fallos informados|
+|4 · Relaciones n-arias|Relationship Engine; tabla genérica de participantes; estados epistémicos|2|B03, B05, B06a/b (con oráculo suplementario), roles repetidos, n-arias|exactitud 100 %; sin `EsquemaIncompatible`|
+|5 · Proyección de multigrafo|Graph Projection Engine; `vecinos/alcanzables`; serialización; actualización incremental|2, 4|Diferencial (60 semillas × 3 instalaciones), actualización ≡ reconstrucción, ida y vuelta|0 discrepancias; huella reconstruida igual|
+|6 · Reconciliación|Reconciliation Engine: correspondencias CORR-n, `diff`, comparabilidad|2, 4, 5|B08, B10 (alcance v0.1), 20 mutaciones, derivaciones invalidables|19/19 + 1 post hoc; `NO_COMPARABLE` correcto|
+|7 · Interfaz pública y CLI|Query Engine y API ([Especificación](Especificacion_API.md)); documentación y ejemplos mínimos|2–6|Pruebas negativas del evaluador, 8 estados, regresiones D01–D10/E01–E04|aceptación completa del [protocolo](Protocolo_aceptacion.md) salvo rendimiento|
+|8 · Validación y medición|Medición controlada; paquete para validación independiente en instalaciones nuevas|7|Protocolo de rendimiento; script de aceptación desde clon limpio|resultados registrados; paquete entregado|
+**Primera pieza ejecutable (Inc. 1):** produce valor verificable sin el producto completo: un almacén append-only que ingiere las capturas existentes y las reexporta bit a bit con la misma huella, con identidad cualificada y determinismo probados.
+**Orden y razón:** identidad y observaciones primero (los defectos reales de 10.03 estaban ahí); consultas sobre almacén antes de proyecciones; proyecciones y reconciliación después, cuando hay verdad sobre la que reconstruir.
+**Fuera del plan:** ejecución, autorización, composición de vistas, lenguaje natural.

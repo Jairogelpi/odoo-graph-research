@@ -259,3 +259,9 @@ Fase 10 **iniciada y en 10.01 cerrada** (formalización). Siguiente propuesto: [
 Revisión técnica de 10.03 completada (v3). Siguiente propuesto: 10.04 con el [protocolo formal v2](INV-01.01.10.03.01/Protocolo_formal_v2_10_04.md), pendiente de aprobación. Sin arquitectura seleccionada; el experimento compara implementaciones de relaciones sobre una infraestructura común.
 
 **INV-01.01.10.04 · Bloque A (evaluación formal pública)** completado: [Informe](INV-01.01.10.04/Informe_evaluacion_funcional_publica.md) · [Limitaciones](INV-01.01.10.04/Registro_limitaciones.md) · [Protocolo v3](INV-01.01.10.04/Protocolo_formal_v3.md) · [Resultados](INV-01.01.10.04/resultados/Analisis_comparativo.md) · [Paquete evaluador](INV-01.01.10.04/Paquete_evaluador_reservado/README.md). Detenido antes del bloque B (reservado) y de 10.05; sin arquitectura seleccionada.
+
+## INV-01.01.10.05 · Selección arquitectónica y especificación definitiva · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.05/Informe.md) · [ADR](INV-01.01.10.05/ADR_0001_Arquitectura.md) · [Síntesis](INV-01.01.10.05/Sintesis_cientifica_fase10.md) · [Especificación](INV-01.01.10.05/Especificacion_formal_definitiva.md) · [Contratos](INV-01.01.10.05/Contratos_de_componentes.md) · [API](INV-01.01.10.05/Especificacion_API.md) · [Plan](INV-01.01.10.05/Plan_incremental.md) · [Cierre](INV-01.01.10.05/Propuesta_cierre_fase_fundacional.md)
+
+Arquitectura híbrida seleccionada **por razones de ingeniería, sin superioridad experimental demostrada**; Core v0.1 **especificado, no implementado**. Siguiente propuesto: Incremento 1 del [plan](INV-01.01.10.05/Plan_incremental.md), pendiente de autorización.

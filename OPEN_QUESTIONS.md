@@ -284,5 +284,8 @@ Q105–Q108 (10.02) siguen abiertas. Pendientes del titular: copia cifrada, aisl
 |Q117|¿Qué produce la deriva por bloques de los tiempos (frecuencia/energía/carga ajena)? Repetir las mediciones de tiempo en un equipo controlado antes de concluir nada sobre latencia o construcción.|
 |Q118|¿Se mantiene la equivalencia observada entre candidatas ante el conjunto reservado (bloque B, evaluador independiente)? Sin abrir; pendiente de autorización.|
 |Q119|¿Un oráculo de B06a con motivo por campo, congelado desde la fuente, sustituye al suplementario calculado por mí? (L4)|
+|Q120|¿Escala la proyección en memoria y PostgreSQL a una instalación de producción? (H4, H5; requiere medición controlada)|
+|Q121|¿Qué resultado da una validación independiente real (instalaciones y casos nuevos, adaptadores sin lógica de las semánticas) sobre Core v0.1?|
+|Q122|¿Cómo se modelan el borrado y renombrado incrementales y el emparejamiento de renombrados (continuidad) sin alterar la inmutabilidad? (extensión)|
 
 Q109–Q112 (10.03) siguen abiertas. Pendientes del titular: copia cifrada, aislamiento efectivo, licencia y verificación del hash del conjunto reservado. Q-S15 abierta y confidencial; Q44 no evaluada.

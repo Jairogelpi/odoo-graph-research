@@ -308,3 +308,4 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |---|---|---|
 |10.03.01|D01–D10; diferencial contra referencia (60 semillas); evaluador estricto; reconciliación en 4 criterios; arnés de mediciones y piloto de 2 repeticiones|evaluación reservada; formal de mediciones; ventana temporal; A1 relacional clásica|
 |10.04 A|Identidad/ámbito/orden de capturas; diferencial 3 instalaciones; oráculo B06a suplementario; benchmark rev.2 y fidelidad desde clon limpio; 270 mediciones de tiempo y 45 de memoria en un equipo; análisis predeclarado|conjunto reservado (bloque B); segundo equipo; tiempos sin deriva; ventana temporal|
+|10.05|Síntesis de 01–10.04; ADR; especificación formal; 8 componentes; modelo de datos; API; estrategia de incorporación; protocolo de aceptación; plan incremental; matriz de trazabilidad|implementación; validación independiente; escala de producción; conteo/longitud de recorridos, puntos fijos, renombrados, borrado incremental|
