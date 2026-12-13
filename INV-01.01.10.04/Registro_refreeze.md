@@ -1,0 +1,3 @@
+# Registro de recongelación previa a la medición
+- Congelación 1: commit `6da2e26`. Su ensayo rápido en clon limpio (sin mediciones) mostró **B10 = falso en A1/A2/A4**: el arnés `fid_neg.b10` comparaba los resultados de `diff` (identificadores completos con instalación) con los esperados (`tipo:clave`); los «espurios» y «omitidos» diferían solo en el sufijo de instalación. **Defecto del arnés de evaluación, no de las candidatas** (clasificación: evaluador). Corregido con `ext()` en `fid_neg.py` (una línea).
+- No se había ejecutado ninguna medición formal. Se recongela (Congelación 2) y el bloque A completo se ejecuta desde un clon limpio de esa congelación; los resultados de la Congelación 1 se descartan.

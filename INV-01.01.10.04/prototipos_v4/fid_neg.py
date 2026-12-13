@@ -102,7 +102,7 @@ def b10():
                  'indice_añadido': ('añadido', 'indice:' + o, None), 'tipo_modificado': ('modificado', 'columna:' + o, 'tipo'), 'extension_añadida': ('añadido', 'extension:' + o, None)}[t])
     out = dict(entrada_generada_coherente=normalizar(C0) == N and normalizar(CB) != N)
     for C in EV.CAND:
-        r = EV.construir(C, [KA, KB], OA + OB); d = {x for x in Q.diff(r, 'A', 'B', 'fisico') if not x[1].startswith('rel:')}; out[C.nombre] = dict(ok=d == exp, n=len(d), espurios=sorted(map(str, d - exp)), omitidos=sorted(map(str, exp - d)))
+        r = EV.construir(C, [KA, KB], OA + OB); d = {(x[0], ext(x[1]), x[2]) for x in Q.diff(r, 'A', 'B', 'fisico') if not x[1].startswith('rel:')}; out[C.nombre] = dict(ok=d == exp, n=len(d), espurios=sorted(map(str, d - exp)), omitidos=sorted(map(str, exp - d)))
     return out
 def fuente_mutaciones():
     src = (RAIZ / 'INV-00.04/pruebas_negativas_analizador.py').read_text(encoding='utf8').splitlines()
