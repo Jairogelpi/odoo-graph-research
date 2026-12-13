@@ -275,3 +275,11 @@ Solo lectura de código. Ninguna cobertura es de ejecución.
 |ID|Cubre|Sin cubrir|
 |---|---|---|
 |00.04.01|clon remoto verificado; benchmark rev.2 con esperados calculados; búsqueda acotada de los 122 requisitos; revisión de licencia; procedimientos del titular|conjunto reservado, copia cifrada, aislamiento, licencia definitiva, pruebas en Linux|
+
+## INV-01.01.10.01 · Formalización del problema de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.01/Informe.md)
+
+|ID|Cubre|Sin cubrir|
+|---|---|---|
+|10.01|universo, identidad, conocimiento, relaciones, operaciones, propiedades, consultas y criterios (conceptual)|teoremas, análisis de familias candidatas, mediciones, conjunto reservado|

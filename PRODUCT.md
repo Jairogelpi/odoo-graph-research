@@ -163,3 +163,9 @@ REQ-OBS-01..09 ([Requisitos](INV-01.01.09.01/Requisitos_candidatos.md)): contrat
 ## INV-00.04 · Requisitos propuestos por la auditoría
 
 REQ-AUD-01..06 ([Catálogo](INV-00.04/Catalogo_requisitos.md)): consistencia temporal de capturas, revisión como tupla, comparación de definiciones efectivas, verificaciones con tipo y estado «no comprobado», propiedad efectiva frente a declarada, extensibilidad hacia vistas, automatizaciones y agentes. Clasificación provisional de los 80 REQ por familia: 28 obligatorios v0.1, 35 de extensibilidad, 9 posteriores, 8 pendientes de validación.
+
+## INV-01.01.10.01 · Formalización del problema de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.01/Informe.md)
+
+Sin nuevos requisitos. Se añaden **criterios de aceptación candidatos** para v0.1 derivados de las 15 pruebas V del benchmark rev.2 y de las [propiedades exigibles](INV-01.01.10.01/Propiedades_exigibles.md); no alteran el catálogo de 80 REQ.

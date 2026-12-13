@@ -233,3 +233,9 @@ Puerta de control entre la fase 09 y la 10: **GO condicionado** a (a) aprobació
 [Informe](INV-00.04.01/Informe.md) · [Reproducción remota](INV-00.04.01/Reproduccion_remoto.md) · [Benchmark rev.2](INV-00.04.01/Benchmark_representacion_rev2.md) · [Cambios](INV-00.04.01/Registro_cambios_benchmark.md) · [Criterios](INV-00.04.01/Criterios_evaluacion.md) · [Requisitos históricos](INV-00.04.01/Requisitos_historicos_estado.md) · [Licencia](INV-00.04.01/Revision_licencia.md) · [Bloqueos](INV-00.04.01/Matriz_bloqueos_rev2.md) · [Decisión](INV-00.04.01/Decision_GO_NOGO_rev2.md)
 
 Puerta de control: fase 10 **GO condicionado** a la aprobación de la [rev.2 del benchmark](INV-00.04.01/Benchmark_representacion_rev2.md) y al compromiso (o renuncia) del conjunto reservado. La fase 10 **no se ha iniciado**.
+
+## INV-01.01.10.01 · Formalización del problema de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.01/Informe.md)
+
+Fase 10 **iniciada y en 10.01 cerrada** (formalización). Siguiente propuesto: [10.02](INV-01.01.10.01/Alcance_10_02.md), pendiente de aprobación. Conjunto reservado: compromiso registrado, sin abrir.

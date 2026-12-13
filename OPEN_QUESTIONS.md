@@ -232,3 +232,15 @@ Se abren **Q98–Q101**: Q98 ¿qué modos de consistencia temporal de captura ba
 [Informe](INV-00.04.01/Informe.md) · [Reproducción remota](INV-00.04.01/Reproduccion_remoto.md) · [Benchmark rev.2](INV-00.04.01/Benchmark_representacion_rev2.md) · [Cambios](INV-00.04.01/Registro_cambios_benchmark.md) · [Criterios](INV-00.04.01/Criterios_evaluacion.md) · [Requisitos históricos](INV-00.04.01/Requisitos_historicos_estado.md) · [Licencia](INV-00.04.01/Revision_licencia.md) · [Bloqueos](INV-00.04.01/Matriz_bloqueos_rev2.md) · [Decisión](INV-00.04.01/Decision_GO_NOGO_rev2.md)
 
 Sin preguntas nuevas. Q100 (fuente de los 122 requisitos) queda **sin fuente conocida**; Q101 (licencia) provisional. Obligaciones del titular sin ejecutar: copia cifrada y prueba de aislamiento ([procedimiento](INV-00.04.01/Procedimiento_pendientes_titular.md)). Q-S15 abierta y confidencial; Q44 no evaluada.
+
+## INV-01.01.10.01 · Formalización del problema de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.01/Informe.md)
+
+|ID|Pregunta|
+|---|---|
+|Q102|¿Es suficiente la clave local para la continuidad de identidad entre revisiones?|
+|Q103|¿Qué formas de condición (módulos, contexto, revisión) requieren cálculo propio y cuáles basta tratar como alcance?|
+|Q104|¿Qué consultas de inferencia y de impacto son estructurales y cuáles requieren validez de premisas?|
+
+Abiertas: copia cifrada, aislamiento efectivo y licencia (titular). Q-S15 abierta y confidencial; Q44 no evaluada.

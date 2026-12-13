@@ -411,3 +411,15 @@ Decisión: fase 10 **GO condicionado**; implementar v0.1 **NO-GO** ([Decisión](
 |K148|3 · Auditoría|Los resultados esperados del benchmark rev.2 se calculan de las capturas (no a mano); 15 pruebas son obligatorias para v0.1, 2 solo se miden y 7 son de extensibilidad futura.|[Benchmark](INV-00.04.01/Benchmark_representacion_rev2.md), [esperados](INV-00.04.01/Benchmark_esperados.json)|
 |K149|3 · Auditoría|Los 122 requisitos históricos no están disponibles en ninguna fuente conocida (el número solo figura como comunicado); su indisponibilidad queda registrada y no bloquea la fase 10.|[Estado](INV-00.04.01/Requisitos_historicos_estado.md)|
 |K150|3 · Auditoría|Tres informes contienen fragmentos verbatim del ORM de Odoo cuya edición de origen no está registrada; la licencia del proyecto queda provisionalmente como todos los derechos reservados.|[Revisión](INV-00.04.01/Revision_licencia.md)|
+
+## INV-01.01.10.01 · Formalización del problema de representación · 13 de diciembre de 2026
+
+[Informe](INV-01.01.10.01/Informe.md)
+
+|ID|Nivel|Afirmación|Evidencia|
+|---|---|---|---|
+|K151|3 · Formalización|La correspondencia entre dominios (lógico–físico) no es función ni inyectiva, y la continuidad de identidad entre revisiones no se decide solo con la estructura: son hipótesis con evidencia.|[Modelo de identidad](INV-01.01.10.01/Modelo_identidad.md)|
+|K152|3 · Formalización|La expresividad no se compara por «se puede codificar» (trivial por reificación): se exige conservación de consultas y se mide el coste de reificar.|[Relaciones y dependencias](INV-01.01.10.01/Relaciones_dependencias.md)|
+|K153|3 · Formalización|Los estados epistémicos (declaración, observación, afirmación, inferencia, hipótesis, contradicción, ausencia observada, ausencia de observación, autorización) son distintos y no se representan con un nulo; una negación exige cobertura declarada.|[Modelo de conocimiento](INV-01.01.10.01/Modelo_conocimiento.md)|
+|K154|3 · Formalización|Alcanzabilidad, dependencia, causalidad y efecto observado son nociones separadas; ninguna implica la siguiente sin evidencia.|[Relaciones y dependencias](INV-01.01.10.01/Relaciones_dependencias.md)|
+|K155|3 · Gobernanza|Compromiso del conjunto reservado registrado (SHA-256 `9f9694…3f`; 15 problemas, 121 instancias sintéticas), no verificado por el agente.|[Registro](INV-00.04.01/Compromisos_conjunto_reservado.sha256)|
