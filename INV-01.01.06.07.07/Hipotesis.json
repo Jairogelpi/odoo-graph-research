@@ -1,0 +1,763 @@
+{
+ "hipotesis": {
+  "H01a": {
+   "celdas": [
+    "A1:campos"
+   ],
+   "estado": {
+    "A1:campos": "cumple"
+   },
+   "detalle": {
+    "A1:campos": {
+     "campos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "A1": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H01b": {
+   "celdas": [
+    "A1:global"
+   ],
+   "estado": {
+    "A1:global": "cumple"
+   },
+   "detalle": {
+    "A1:global": {
+     "global": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "A1": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H01c": {
+   "celdas": [
+    "A1:m2m_rel"
+   ],
+   "estado": {
+    "A1:m2m_rel": "cumple"
+   },
+   "detalle": {
+    "A1:m2m_rel": {
+     "m2m_rel": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "A1": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H01d": {
+   "celdas": [
+    "A1:m2m_pk"
+   ],
+   "estado": {
+    "A1:m2m_pk": "cumple"
+   },
+   "detalle": {
+    "A1:m2m_pk": {
+     "m2m_pk": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "A1": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H02": {
+   "celdas": [
+    "D1",
+    "D2"
+   ],
+   "estado": {
+    "D1": "cumple",
+    "D2": "cumple"
+   },
+   "detalle": {
+    "D1": {
+     "err": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple",
+     "ret": "cumple"
+    },
+    "D2": {
+     "err": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple",
+     "ret": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "D2": true,
+    "D1": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H03": {
+   "celdas": [
+    "D3a",
+    "D3b",
+    "D4a",
+    "D4b",
+    "D4c",
+    "D4d"
+   ],
+   "estado": {
+    "D3a": "cumple",
+    "D3b": "cumple",
+    "D4a": "cumple",
+    "D4b": "cumple",
+    "D4c": "cumple",
+    "D4d": "cumple"
+   },
+   "detalle": {
+    "D3a": {
+     "err": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "D3b": {
+     "despues": "cumple",
+     "testigos": "cumple",
+     "vista": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    },
+    "D4a": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "D4b": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "D4c": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "D4d": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "D3b": true,
+    "D4d": true,
+    "D4c": true,
+    "D4b": true,
+    "D4a": true,
+    "D3a": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H04": {
+   "celdas": [
+    "C1",
+    "C2"
+   ],
+   "estado": {
+    "C1": "cumple",
+    "C2": "cumple"
+   },
+   "detalle": {
+    "C1": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    },
+    "C2": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "C2": true,
+    "C1": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H05": {
+   "celdas": [
+    "C3a",
+    "C3b",
+    "C4",
+    "C5"
+   ],
+   "estado": {
+    "C3a": "cumple",
+    "C3b": "cumple",
+    "C4": "cumple",
+    "C5": "cumple"
+   },
+   "detalle": {
+    "C3a": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C3b": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C4": {
+     "err": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C5": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "C5": true,
+    "C3b": true,
+    "C4": true,
+    "C3a": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H06": {
+   "celdas": [
+    "C6a",
+    "C6b",
+    "C6c",
+    "C10"
+   ],
+   "estado": {
+    "C6a": "cumple",
+    "C6b": "cumple",
+    "C6c": "cumple",
+    "C10": "cumple"
+   },
+   "detalle": {
+    "C6a": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C6b": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C6c": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C10": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "C6b": true,
+    "C10": true,
+    "C6a": true,
+    "C6c": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H07": {
+   "celdas": [
+    "C7a",
+    "C7b"
+   ],
+   "estado": {
+    "C7a": "cumple",
+    "C7b": "cumple"
+   },
+   "detalle": {
+    "C7a": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C7b": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "C7a": true,
+    "C7b": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H08": {
+   "celdas": [
+    "C8a",
+    "C8b",
+    "C8c"
+   ],
+   "estado": {
+    "C8a": "cumple",
+    "C8b": "cumple",
+    "C8c": "cumple"
+   },
+   "detalle": {
+    "C8a": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C8b": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C8c": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "C8c": true,
+    "C8b": true,
+    "C8a": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H09": {
+   "celdas": [
+    "C9a",
+    "C9b",
+    "C9c",
+    "C9d",
+    "C9e",
+    "C9f"
+   ],
+   "estado": {
+    "C9a": "cumple",
+    "C9b": "cumple",
+    "C9c": "cumple",
+    "C9d": "cumple",
+    "C9e": "cumple",
+    "C9f": "cumple"
+   },
+   "detalle": {
+    "C9a": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C9b": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C9c": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C9d": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C9e": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "C9f": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "C9c": true,
+    "C9e": true,
+    "C9a": true,
+    "C9b": true,
+    "C9f": true,
+    "C9d": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H10": {
+   "celdas": [
+    "C11"
+   ],
+   "estado": {
+    "C11": "cumple"
+   },
+   "detalle": {
+    "C11": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "C11": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H11": {
+   "celdas": [
+    "I1",
+    "I2"
+   ],
+   "estado": {
+    "I1": "cumple",
+    "I2": "cumple"
+   },
+   "detalle": {
+    "I1": {
+     "despues": "cumple",
+     "testigos": "cumple",
+     "vista": "cumple",
+     "err": "cumple",
+     "ret": "cumple",
+     "igual_antes": "cumple"
+    },
+    "I2": {
+     "despues": "cumple",
+     "testigos": "cumple",
+     "vista": "cumple",
+     "err": "cumple",
+     "ret": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "I1": true,
+    "I2": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H12": {
+   "celdas": [
+    "E1",
+    "E1b",
+    "E3",
+    "E3b",
+    "E5"
+   ],
+   "estado": {
+    "E1": "cumple",
+    "E1b": "cumple",
+    "E3": "cumple",
+    "E3b": "cumple",
+    "E5": "cumple"
+   },
+   "detalle": {
+    "E1": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "ret": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    },
+    "E1b": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    },
+    "E3": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    },
+    "E3b": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "E5": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "E3b": true,
+    "E5": true,
+    "E1b": true,
+    "E3": true,
+    "E1": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H13": {
+   "celdas": [
+    "E2"
+   ],
+   "estado": {
+    "E2": "cumple"
+   },
+   "detalle": {
+    "E2": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "E2": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H14": {
+   "celdas": [
+    "E4"
+   ],
+   "estado": {
+    "E4": "cumple"
+   },
+   "detalle": {
+    "E4": {
+     "err": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "E4": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H15": {
+   "celdas": [
+    "P1",
+    "P2"
+   ],
+   "estado": {
+    "P1": "cumple",
+    "P2": "cumple"
+   },
+   "detalle": {
+    "P1": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "pend": "cumple",
+     "igual_antes": "cumple"
+    },
+    "P2": {
+     "despues": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "pend": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "P1": true,
+    "P2": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H16": {
+   "celdas": [
+    "P3"
+   ],
+   "estado": {
+    "P3": "cumple"
+   },
+   "detalle": {
+    "P3": {
+     "despues": "cumple",
+     "testigos": "cumple",
+     "vista": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "P3": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H17a": {
+   "celdas": [
+    "Co1"
+   ],
+   "estado": {
+    "Co1": "falla"
+   },
+   "detalle": {
+    "Co1": {
+     "err": "cumple",
+     "ev": "falla",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "Co1": true
+   },
+   "clasificacion": "refutada"
+  },
+  "H17b": {
+   "celdas": [
+    "Co2",
+    "Co3"
+   ],
+   "estado": {
+    "Co2": "cumple",
+    "Co3": "cumple"
+   },
+   "detalle": {
+    "Co2": {
+     "err": "cumple",
+     "despues": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "Co3": {
+     "despues": "cumple",
+     "ev": "cumple",
+     "testigos": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "Co3": true,
+    "Co2": true
+   },
+   "clasificacion": "respaldada"
+  },
+  "H18": {
+   "celdas": [
+    "G1",
+    "G2"
+   ],
+   "estado": {
+    "G1": "cumple",
+    "G2": "cumple"
+   },
+   "detalle": {
+    "G1": {
+     "err": "cumple",
+     "ev": "cumple",
+     "igual_antes": "cumple",
+     "testigos": "cumple"
+    },
+    "G2": {
+     "despues": "cumple",
+     "testigos": "cumple",
+     "ret": "cumple",
+     "err": "cumple",
+     "igual_antes": "cumple"
+    }
+   },
+   "min_igual_det": {
+    "G1": true,
+    "G2": true
+   },
+   "clasificacion": "respaldada"
+  }
+ },
+ "generales": {
+  "H19_transaccion": true,
+  "H20_min_igual_det": true
+ },
+ "celdas": {
+  "A1": "cumple",
+  "D1": "cumple",
+  "D2": "cumple",
+  "D3a": "cumple",
+  "D3b": "cumple",
+  "D4a": "cumple",
+  "D4b": "cumple",
+  "D4c": "cumple",
+  "D4d": "cumple",
+  "C1": "cumple",
+  "C2": "cumple",
+  "C3a": "cumple",
+  "C3b": "cumple",
+  "C4": "cumple",
+  "C5": "cumple",
+  "C6a": "cumple",
+  "C6b": "cumple",
+  "C6c": "cumple",
+  "C7a": "cumple",
+  "C7b": "cumple",
+  "C8a": "cumple",
+  "C8b": "cumple",
+  "C8c": "cumple",
+  "C9a": "cumple",
+  "C9b": "cumple",
+  "C9c": "cumple",
+  "C9d": "cumple",
+  "C9e": "cumple",
+  "C9f": "cumple",
+  "C10": "cumple",
+  "C11": "cumple",
+  "I1": "cumple",
+  "I2": "cumple",
+  "E1": "cumple",
+  "E1b": "cumple",
+  "E2": "cumple",
+  "E3": "cumple",
+  "E3b": "cumple",
+  "E4": "cumple",
+  "E5": "cumple",
+  "P1": "cumple",
+  "P2": "cumple",
+  "P3": "cumple",
+  "Co1": "falla",
+  "Co2": "cumple",
+  "Co3": "cumple",
+  "G1": "cumple",
+  "G2": "cumple"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "name": {
+    "string": "Order Reference",
+    "required": true,
+    "readonly": false,
+    "copy": false,
+    "index": "trigram",
+    "default": "función lambda de sale/models/sale_order.py:70, misma que en la declaración"
+  },
+  "expected_date": {
+    "string": "Expected Date",
+    "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines in case of Service products. In case of shipping, the shipping policy of the order will be taken into account to either use the minimum or maximum lead time of the order lines.",
+    "compute": "_compute_expected_date",
+    "store": false,
+    "readonly": true
+  },
+  "show_sol_numbers": {
+    "related": "company_id.show_sol_numbers",
+    "related_field": "res.company.show_sol_numbers",
+    "string": "Line Numbers",
+    "help": "Display line numbers on Sales Orders.",
+    "readonly": true,
+    "store": false
+  }
+}

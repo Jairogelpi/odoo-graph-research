@@ -1,0 +1,9 @@
+# Repositorio confidencial: nunca publicar ni empaquetar
+INV-*/Confidencial/
+**/Confidencial/
+__pycache__/
+**/Fuentes/
+**/Pilotos/
+**/Piloto/
+rebind/
+.claude/

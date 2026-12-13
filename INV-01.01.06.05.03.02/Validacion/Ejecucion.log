@@ -1,0 +1,59 @@
+2026-12-12T17:25:28+00:00 Predicciones previas SHA256 6c4f9b828963500612f7991920ed085143ed7b57d80e146c1b7eb7b68f2f127b
+2026-12-12T17:25:28+00:00 Inicio inv5302-2dcc0cdb34d4 PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d
+2026-12-12T17:25:33+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv5302
+2026-12-12T17:25:51+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T17:25:52+00:00 Módulos iguales respecto al laboratorio revisado
+2026-12-12T17:25:54+00:00 Estados pendientes 0 SHA256 listado módulos d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545 contadores I/U/D antes {'inv5302': '174753|5223|37'}
+2026-12-12T17:25:55+00:00 Cliente sin red exterior, sistema de archivos RO, tmpfs, sin configuración ni volúmenes de datos de referencia
+2026-12-12T17:25:55+00:00 Huella del código 5735491cd16876fbda24b7dbdd4aaec57e75985bec755466381b215961ab9829 80f90c9d0fc7a8993d6ee71999d0289f38925ede8222feb431d6157905661735
+2026-12-12T17:26:53+00:00 CONTROL Sesiones [('inv5302', 'ensayo', 'off', 'off'), ('inv5302', 'lector', 'off', 'on')]
+2026-12-12T17:26:53+00:00 CONTROL Registro listo 20.0+e-20261202 3.12.3 1
+2026-12-12T17:26:53+00:00 CONTROL Plantilla verificada {'normal': 136, 'testigo': 137, 'coste': 138, 'impuesto': 139}
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 1
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 11
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 21
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 31
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 41
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 51
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 61
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 71
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 81
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 91
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 101
+2026-12-12T17:26:53+00:00 CONTROL Réplicas completadas 111
+2026-12-12T17:26:53+00:00 CONTROL Serie completa 120
+2026-12-12T17:26:54+00:00 UPDATE de ventas registrados por PostgreSQL 264
+2026-12-12T17:26:55+00:00 Módulos iguales al cierre True
+2026-12-12T17:26:55+00:00 Eliminado contenedor temporal inv5302-2dcc0cdb34d4-python
+2026-12-12T17:26:56+00:00 Eliminado contenedor temporal inv5302-2dcc0cdb34d4
+2026-12-12T17:27:32+00:00 Predicciones previas SHA256 6c4f9b828963500612f7991920ed085143ed7b57d80e146c1b7eb7b68f2f127b
+2026-12-12T17:27:32+00:00 Inicio inv5302-af4ed4394dcd PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d
+2026-12-12T17:27:35+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv5302
+2026-12-12T17:27:52+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T17:27:53+00:00 Módulos iguales respecto al laboratorio revisado
+2026-12-12T17:27:55+00:00 Estados pendientes 0 SHA256 listado módulos d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545 contadores I/U/D antes {'inv5302': '174753|5223|37'}
+2026-12-12T17:27:56+00:00 Cliente sin red exterior, sistema de archivos RO, tmpfs, sin configuración ni volúmenes de datos de referencia
+2026-12-12T17:27:56+00:00 Huella del código 5735491cd16876fbda24b7dbdd4aaec57e75985bec755466381b215961ab9829 84e65ee70ff2424ceae2810fae15fd9024f1174f6fbe197630eb8f0cfaac694d
+2026-12-12T17:28:58+00:00 CONTROL Sesiones [('inv5302', 'ensayo', 'off', 'off'), ('inv5302', 'lector', 'off', 'on')]
+2026-12-12T17:28:58+00:00 CONTROL Registro listo 20.0+e-20261202 3.12.3 1
+2026-12-12T17:28:58+00:00 CONTROL Plantilla verificada {'normal': 136, 'testigo': 137, 'coste': 138, 'impuesto': 139}
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 1
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 11
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 21
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 31
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 41
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 51
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 61
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 71
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 81
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 91
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 101
+2026-12-12T17:28:58+00:00 CONTROL Réplicas completadas 111
+2026-12-12T17:28:58+00:00 CONTROL Serie completa 120
+2026-12-12T17:29:00+00:00 UPDATE de ventas registrados por PostgreSQL 264
+2026-12-12T17:29:00+00:00 Módulos iguales al cierre True
+2026-12-12T17:29:01+00:00 Observaciones.jsonl 44bca493693fb038cd65d3c69c5dbe5514adf00a6cba2c018543b85efd83fd9d
+2026-12-12T17:29:01+00:00 Preparacion.json 7f8812eec6fa7bd1dff3ce798d8c9c2a61272913555207498b3a560062075304
+2026-12-12T17:29:01+00:00 Servidor.json 191c21c9e99dbddbd8afb89cf1b334044790ebe5add896a5b4c9577a18b119be
+2026-12-12T17:29:01+00:00 Eliminado contenedor temporal inv5302-af4ed4394dcd-python
+2026-12-12T17:29:02+00:00 Eliminado contenedor temporal inv5302-af4ed4394dcd

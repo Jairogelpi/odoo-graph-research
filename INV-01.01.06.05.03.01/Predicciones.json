@@ -1,0 +1,62 @@
+{
+  "A": {
+    "hipotesis": "H1",
+    "inicio": "Misma línea sintética en borrador, cantidad 2, precio 100, descuento 0, sin impuestos. Moneda del pedido verificada. Subtotal y total 200, impuesto 0, confirmados. Cursor nuevo y precarga antes de medir. Sin pendientes de la línea.",
+    "intervencion": "Leer price_subtotal disponible.",
+    "valor": "200",
+    "estructuras": "Sin entrada a _compute_amount ni variación de marcas.",
+    "SQL": "Sin UPDATE de línea ni SELECT necesario para el subtotal.",
+    "desenlace": "Rollback de control. Sigue 200.",
+    "refutacion": "Entrada al cálculo durante la lectura con valor disponible y sin pendiente."
+  },
+  "B": {
+    "hipotesis": "H2",
+    "inicio": "Misma línea sintética en borrador, cantidad 2, precio 100, descuento 0, sin impuestos. Moneda del pedido verificada. Subtotal y total 200, impuesto 0, confirmados. Cursor nuevo y precarga antes de medir. Sin pendientes de la línea.",
+    "intervencion": "Escribir discount=10 por ORM y leer price_subtotal.",
+    "valor": "180, total 180 e impuesto 0",
+    "estructuras": "discount marcado al cambiar. Espero pendiente de cálculo del subtotal tras write y antes de la lectura, salvo cálculo anticipado. Tras calcular, subtotal y total dirty, impuesto igual sin marca nueva si estaba presente, grupo sin tocompute.",
+    "SQL": "No se requiere UPDATE del subtotal antes de la sincronización explícita. Registrar cualquiera anticipado.",
+    "desenlace": "Rollback sin flush solicitado, vuelve a 200.",
+    "refutacion": "Cálculo que cambia el valor sobre la línea real sin marca de pendiente de actualización en ningún punto observado bajo esas condiciones."
+  },
+  "C": {
+    "hipotesis": "H3",
+    "inicio": "Misma línea sintética en borrador, cantidad 2, precio 100, descuento 0, sin impuestos. Moneda del pedido verificada. Subtotal y total 200, impuesto 0, confirmados. Cursor nuevo y precarga antes de medir. Sin pendientes de la línea.",
+    "intervencion": "Escribir discount=10 por ORM y leer price_subtotal. Volver a discount=0 y leer otra vez, sin flush solicitado.",
+    "valor": "180 y después 200",
+    "estructuras": "discount marcado al cambiar. Espero pendiente de cálculo del subtotal tras write y antes de la lectura, salvo cálculo anticipado. Tras calcular, subtotal y total dirty, impuesto igual sin marca nueva si estaba presente, grupo sin tocompute. Si no hay sincronización ni invalidación intermedia espero que las marcas de subtotal y total sigan presentes al recuperar 200.",
+    "SQL": "Sin UPDATE de línea esperado antes de rollback si no hay sincronización implícita.",
+    "desenlace": "Rollback. Sigue 200.",
+    "refutacion": "Marca presente a 180 y ausente al volver a 200 sin extracción, limpieza ni sincronización entre ambos."
+  },
+  "D": {
+    "hipotesis": "H4",
+    "inicio": "Misma línea sintética en borrador, cantidad 2, precio 100, descuento 0, sin impuestos. Moneda del pedido verificada. Subtotal y total 200, impuesto 0, confirmados. Cursor nuevo y precarga antes de medir. Sin pendientes de la línea.",
+    "intervencion": "Escribir discount=10 por ORM y leer price_subtotal. Solicitar flush_recordset del subtotal. Consultar misma conexión y otra nueva antes del cierre. No confirmar, después limpiar.",
+    "valor": "180 interno, 200 externo antes del cierre",
+    "estructuras": "discount marcado al cambiar. Espero pendiente de cálculo del subtotal tras write y antes de la lectura, salvo cálculo anticipado. Tras calcular, subtotal y total dirty, impuesto igual sin marca nueva si estaba presente, grupo sin tocompute. Después del flush sin marcas del grupo, valores 180 en memoria. Tras cierre se limpian mapas.",
+    "SQL": "UPDATE de la línea para entrada y resultados, juntos o por separado, con una fila afectada. Antes del cierre escritor 180 y observador 200.",
+    "desenlace": "Transacción abierta en la comparación. Rollback de limpieza, queda 200.",
+    "refutacion": "UPDATE correcto pero sin diferencia de visibilidad en transacciones aisladas antes de confirmar."
+  },
+  "E": {
+    "hipotesis": "H5",
+    "inicio": "Misma línea sintética en borrador, cantidad 2, precio 100, descuento 0, sin impuestos. Moneda del pedido verificada. Subtotal y total 200, impuesto 0, confirmados. Cursor nuevo y precarga antes de medir. Sin pendientes de la línea.",
+    "intervencion": "Escribir discount=10 por ORM y leer price_subtotal. Solicitar flush_recordset del subtotal. Consultar misma conexión y otra nueva antes del cierre. Revertir y observar de nuevo.",
+    "valor": "180 interno, 200 externo antes del cierre",
+    "estructuras": "discount marcado al cambiar. Espero pendiente de cálculo del subtotal tras write y antes de la lectura, salvo cálculo anticipado. Tras calcular, subtotal y total dirty, impuesto igual sin marca nueva si estaba presente, grupo sin tocompute. Después del flush sin marcas del grupo, valores 180 en memoria. Tras cierre se limpian mapas.",
+    "SQL": "UPDATE de la línea para entrada y resultados, juntos o por separado, con una fila afectada. Antes del cierre escritor 180 y observador 200.",
+    "desenlace": "Rollback, nueva conexión ve 200 y descuento 0.",
+    "refutacion": "Tras rollback correcto la modificación permanece visible en otra conexión sin otros escritores."
+  },
+  "F": {
+    "hipotesis": "H6",
+    "inicio": "Misma línea sintética en borrador, cantidad 2, precio 100, descuento 0, sin impuestos. Moneda del pedido verificada. Subtotal y total 200, impuesto 0, confirmados. Cursor nuevo y precarga antes de medir. Sin pendientes de la línea.",
+    "intervencion": "Escribir discount=10 por ORM y leer price_subtotal. Solicitar flush_recordset del subtotal. Consultar misma conexión y otra nueva antes del cierre. Confirmar y observar de nuevo.",
+    "valor": "180 interno, 200 externo antes del cierre",
+    "estructuras": "discount marcado al cambiar. Espero pendiente de cálculo del subtotal tras write y antes de la lectura, salvo cálculo anticipado. Tras calcular, subtotal y total dirty, impuesto igual sin marca nueva si estaba presente, grupo sin tocompute. Después del flush sin marcas del grupo, valores 180 en memoria. Tras cierre se limpian mapas.",
+    "SQL": "UPDATE de la línea para entrada y resultados, juntos o por separado, con una fila afectada. Antes del cierre escritor 180 y observador 200.",
+    "desenlace": "Commit, nueva conexión ve 180 y descuento 10.",
+    "refutacion": "Tras commit correcto el cambio vigente no se observa en una conexión nueva sin otros escritores."
+  }
+}

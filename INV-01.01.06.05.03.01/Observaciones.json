@@ -1,0 +1,5031 @@
+{
+  "version": "20.0+e-20261202",
+  "python": "3.12.3",
+  "sesiones": [
+    [
+      "inv65301",
+      "ensayo",
+      "off",
+      "off"
+    ],
+    [
+      "inv65301",
+      "lector",
+      "off",
+      "on"
+    ]
+  ],
+  "casos": {
+    "A": [
+      {
+        "n": 1,
+        "fase": "control",
+        "tipo": "lector",
+        "ns": 10861463,
+        "fila": {
+          "pid": 159,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 2,
+        "fase": "control",
+        "tipo": "escritor",
+        "ns": 16322682,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 3,
+        "fase": "control",
+        "tipo": "muestra",
+        "ns": 16352882,
+        "punto": "precarga",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 4,
+        "fase": "leer",
+        "tipo": "retorno",
+        "ns": 16710016,
+        "valor": 200.0
+      },
+      {
+        "n": 5,
+        "fase": "leer",
+        "tipo": "muestra",
+        "ns": 16751046,
+        "punto": "tras lectura",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 6,
+        "fase": "rollback",
+        "tipo": "inicio_cierre",
+        "ns": 16769157,
+        "callbacks": false
+      },
+      {
+        "n": 7,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 16796831,
+        "evento": "call",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 8,
+        "fase": "rollback",
+        "tipo": "conexion.rollback",
+        "ns": 17339462,
+        "evento": "c_return",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 9,
+        "fase": "rollback",
+        "tipo": "sql",
+        "ns": 19351128,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 10,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 19509875,
+        "evento": "return",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 11,
+        "fase": "rollback",
+        "tipo": "muestra",
+        "ns": 19543404,
+        "punto": "tras cierre transaccional",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 12,
+        "fase": "posterior",
+        "tipo": "lector",
+        "ns": 28318756,
+        "fila": {
+          "pid": 160,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      }
+    ],
+    "B": [
+      {
+        "n": 1,
+        "fase": "control",
+        "tipo": "lector",
+        "ns": 9919391,
+        "fila": {
+          "pid": 161,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 2,
+        "fase": "control",
+        "tipo": "escritor",
+        "ns": 14832762,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 3,
+        "fase": "control",
+        "tipo": "muestra",
+        "ns": 14862912,
+        "punto": "precarga",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 4,
+        "fase": "write_10",
+        "tipo": "sql",
+        "ns": 20287237,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 5,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 21189672,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 6,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 21231640,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 7,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 21269226,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 8,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 21279743,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 9,
+        "fase": "write_10",
+        "tipo": "muestra",
+        "ns": 22033350,
+        "punto": "tras write",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {
+          "price_subtotal": [
+            136
+          ],
+          "price_tax": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        },
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 10,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 22155599,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 11,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 24189960,
+        "verbo": "SELECT",
+        "estado": "SELECT 0",
+        "filas": 0,
+        "linea": true
+      },
+      {
+        "n": 12,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 33089264,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 13,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 34365396,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 14,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 34621200,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 15,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 34651689,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 16,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 34661111,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 17,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 34681036,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 18,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 34768405,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 19,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 34786291,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 20,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 34795138,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 21,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 34821919,
+        "evento": "call",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 22,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 34846843,
+        "evento": "return",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 23,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 34865720,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 24,
+        "fase": "leer",
+        "tipo": "retorno",
+        "ns": 34934810,
+        "valor": 180.0
+      },
+      {
+        "n": 25,
+        "fase": "leer",
+        "tipo": "muestra",
+        "ns": 34969524,
+        "punto": "tras lectura",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 26,
+        "fase": "rollback",
+        "tipo": "inicio_cierre",
+        "ns": 34981780,
+        "callbacks": false
+      },
+      {
+        "n": 27,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 34995641,
+        "evento": "call",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 28,
+        "fase": "rollback",
+        "tipo": "conexion.rollback",
+        "ns": 35417804,
+        "evento": "c_return",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 29,
+        "fase": "rollback",
+        "tipo": "sql",
+        "ns": 37040340,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 30,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 37167805,
+        "evento": "return",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 31,
+        "fase": "rollback",
+        "tipo": "muestra",
+        "ns": 37191485,
+        "punto": "tras cierre transaccional",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 32,
+        "fase": "posterior",
+        "tipo": "lector",
+        "ns": 44597881,
+        "fila": {
+          "pid": 162,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      }
+    ],
+    "C": [
+      {
+        "n": 1,
+        "fase": "control",
+        "tipo": "lector",
+        "ns": 6965147,
+        "fila": {
+          "pid": 163,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 2,
+        "fase": "control",
+        "tipo": "escritor",
+        "ns": 11057146,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 3,
+        "fase": "control",
+        "tipo": "muestra",
+        "ns": 11091421,
+        "punto": "precarga",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 4,
+        "fase": "write_10",
+        "tipo": "sql",
+        "ns": 14558166,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 5,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 15056568,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 6,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 15088468,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 7,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 15118709,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 8,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 15127092,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 9,
+        "fase": "write_10",
+        "tipo": "muestra",
+        "ns": 15680621,
+        "punto": "tras write",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {
+          "price_subtotal": [
+            136
+          ],
+          "price_tax": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        },
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 10,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 15775001,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 11,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 17038837,
+        "verbo": "SELECT",
+        "estado": "SELECT 0",
+        "filas": 0,
+        "linea": true
+      },
+      {
+        "n": 12,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 25499752,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 13,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 26938088,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 14,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 27092784,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 15,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 27117935,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 16,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 27127566,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 17,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 27144712,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 18,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 27221115,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 19,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 27239024,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 20,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 27247806,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 21,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 27270463,
+        "evento": "call",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 22,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 27291896,
+        "evento": "return",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 23,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 27305714,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 24,
+        "fase": "leer",
+        "tipo": "retorno",
+        "ns": 27364311,
+        "valor": 180.0
+      },
+      {
+        "n": 25,
+        "fase": "leer",
+        "tipo": "muestra",
+        "ns": 27398129,
+        "punto": "tras lectura",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 26,
+        "fase": "write_0",
+        "tipo": "Field.write",
+        "ns": 27574717,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 27,
+        "fase": "write_0",
+        "tipo": "Field._update_cache",
+        "ns": 27599385,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 28,
+        "fase": "write_0",
+        "tipo": "Field._update_cache",
+        "ns": 27616853,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 29,
+        "fase": "write_0",
+        "tipo": "Field.write",
+        "ns": 27625397,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 30,
+        "fase": "write_0",
+        "tipo": "muestra",
+        "ns": 28075369,
+        "punto": "tras write",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {
+          "price_subtotal": [
+            136
+          ],
+          "price_tax": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        },
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 31,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 28158202,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 32,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28701304,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 33,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 28787896,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 34,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 28806387,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 35,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28814613,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 36,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28854843,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 37,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 28941967,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 38,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 28958331,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 39,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28967124,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 40,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28988418,
+        "evento": "call",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 41,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 29008402,
+        "evento": "return",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 42,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 29021048,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 43,
+        "fase": "leer",
+        "tipo": "retorno",
+        "ns": 29063447,
+        "valor": 200.0
+      },
+      {
+        "n": 44,
+        "fase": "leer",
+        "tipo": "muestra",
+        "ns": 29096346,
+        "punto": "tras lectura",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 45,
+        "fase": "rollback",
+        "tipo": "inicio_cierre",
+        "ns": 29105940,
+        "callbacks": false
+      },
+      {
+        "n": 46,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 29120534,
+        "evento": "call",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 47,
+        "fase": "rollback",
+        "tipo": "conexion.rollback",
+        "ns": 29568381,
+        "evento": "c_return",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 48,
+        "fase": "rollback",
+        "tipo": "sql",
+        "ns": 30895083,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 49,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 31112689,
+        "evento": "return",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 50,
+        "fase": "rollback",
+        "tipo": "muestra",
+        "ns": 31185826,
+        "punto": "tras cierre transaccional",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 51,
+        "fase": "posterior",
+        "tipo": "lector",
+        "ns": 38559817,
+        "fila": {
+          "pid": 164,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      }
+    ],
+    "D": [
+      {
+        "n": 1,
+        "fase": "control",
+        "tipo": "lector",
+        "ns": 7052359,
+        "fila": {
+          "pid": 165,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 2,
+        "fase": "control",
+        "tipo": "escritor",
+        "ns": 10789320,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 3,
+        "fase": "control",
+        "tipo": "muestra",
+        "ns": 10807935,
+        "punto": "precarga",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 4,
+        "fase": "write_10",
+        "tipo": "sql",
+        "ns": 14536810,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 5,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 15305583,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 6,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 15340315,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 7,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 15371586,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 8,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 15381070,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 9,
+        "fase": "write_10",
+        "tipo": "muestra",
+        "ns": 16131446,
+        "punto": "tras write",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {
+          "price_subtotal": [
+            136
+          ],
+          "price_tax": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        },
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 10,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 16238116,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 11,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 17582462,
+        "verbo": "SELECT",
+        "estado": "SELECT 0",
+        "filas": 0,
+        "linea": true
+      },
+      {
+        "n": 12,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 26338338,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 13,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 27668574,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 14,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 27964384,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 15,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 27991782,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 16,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28001402,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 17,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28019567,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 18,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 28102393,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 19,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 28120136,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 20,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28128235,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 21,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28151484,
+        "evento": "call",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 22,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 28172345,
+        "evento": "return",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 23,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 28186847,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 24,
+        "fase": "leer",
+        "tipo": "retorno",
+        "ns": 28247729,
+        "valor": 180.0
+      },
+      {
+        "n": 25,
+        "fase": "leer",
+        "tipo": "muestra",
+        "ns": 28281812,
+        "punto": "tras lectura",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 26,
+        "fase": "flush",
+        "tipo": "_flush",
+        "ns": 28465927,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 27,
+        "fase": "flush",
+        "tipo": "_write_multi",
+        "ns": 28775559,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 28,
+        "fase": "flush",
+        "tipo": "sql",
+        "ns": 30194724,
+        "verbo": "UPDATE",
+        "estado": "UPDATE 1",
+        "filas": 1,
+        "sql": "UPDATE \"sale_order_line\" SET \"discount\" = \"__tmp\".\"discount\"::\"numeric\", \"price_subtotal\" = \"__tmp\".\"price_subtotal\"::\"numeric\", \"price_total\" = \"__tmp\".\"price_total\"::\"numeric\", \"write_date\" = \"__tmp\".\"write_date\"::\"timestamp\", \"write_uid\" = \"__tmp\".\"write_uid\"::\"int4\" FROM (VALUES (136, 10.0, '180.00', '180.00', '2026-12-12T10:58:10.410266'::timestamp, 1)) AS \"__tmp\"(\"id\", \"discount\", \"price_subtotal\", \"price_total\", \"write_date\", \"write_uid\") WHERE \"sale_order_line\".\"id\" = \"__tmp\".\"id\"",
+        "estado_orm": {
+          "valores": {
+            "discount": 10.0,
+            "price_unit": 100.0,
+            "product_uom_qty": 2.0,
+            "price_subtotal": 180.0,
+            "price_tax": 0.0,
+            "price_total": 180.0
+          },
+          "pendientes": {},
+          "sucios": {}
+        }
+      },
+      {
+        "n": 29,
+        "fase": "flush",
+        "tipo": "_write_multi",
+        "ns": 30223139,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 30,
+        "fase": "flush",
+        "tipo": "_flush",
+        "ns": 30244769,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 31,
+        "fase": "flush",
+        "tipo": "muestra",
+        "ns": 30274077,
+        "punto": "tras flush",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 32,
+        "fase": "contraste",
+        "tipo": "sql",
+        "ns": 31245994,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": true
+      },
+      {
+        "n": 33,
+        "fase": "contraste",
+        "tipo": "escritor",
+        "ns": 31277496,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16593:16593:",
+          "xid": "16593",
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 10.0,
+          "subtotal": 180.0,
+          "impuesto": 0.0,
+          "total": 180.0,
+          "estado": "draft",
+          "xmin": "16593"
+        }
+      },
+      {
+        "n": 34,
+        "fase": "contraste",
+        "tipo": "lector",
+        "ns": 38358714,
+        "fila": {
+          "pid": 166,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16593:16593:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 35,
+        "fase": "rollback",
+        "tipo": "inicio_cierre",
+        "ns": 38377490,
+        "callbacks": false
+      },
+      {
+        "n": 36,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 38400617,
+        "evento": "call",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 37,
+        "fase": "rollback",
+        "tipo": "conexion.rollback",
+        "ns": 38791061,
+        "evento": "c_return",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 38,
+        "fase": "rollback",
+        "tipo": "sql",
+        "ns": 40110533,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 39,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 40163973,
+        "evento": "return",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 40,
+        "fase": "rollback",
+        "tipo": "muestra",
+        "ns": 40192453,
+        "punto": "tras cierre transaccional",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 41,
+        "fase": "posterior",
+        "tipo": "lector",
+        "ns": 47413808,
+        "fila": {
+          "pid": 167,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16594:16594:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      }
+    ],
+    "E": [
+      {
+        "n": 1,
+        "fase": "control",
+        "tipo": "lector",
+        "ns": 7663951,
+        "fila": {
+          "pid": 168,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16594:16594:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 2,
+        "fase": "control",
+        "tipo": "escritor",
+        "ns": 11369534,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16594:16594:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 3,
+        "fase": "control",
+        "tipo": "muestra",
+        "ns": 11390785,
+        "punto": "precarga",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 4,
+        "fase": "write_10",
+        "tipo": "sql",
+        "ns": 15534477,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 5,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 16191761,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 6,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 16229157,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 7,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 16265677,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 8,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 16276437,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 9,
+        "fase": "write_10",
+        "tipo": "muestra",
+        "ns": 16931159,
+        "punto": "tras write",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {
+          "price_subtotal": [
+            136
+          ],
+          "price_tax": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        },
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 10,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 17118947,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 11,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 18632495,
+        "verbo": "SELECT",
+        "estado": "SELECT 0",
+        "filas": 0,
+        "linea": true
+      },
+      {
+        "n": 12,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 28016022,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 13,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 29301902,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 14,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 29492729,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 15,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 29518286,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 16,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 29526831,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 17,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 29544784,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 18,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 29626562,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 19,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 29643939,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 20,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 29668064,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 21,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 29698813,
+        "evento": "call",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 22,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 29721283,
+        "evento": "return",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 23,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 29735368,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 24,
+        "fase": "leer",
+        "tipo": "retorno",
+        "ns": 29801279,
+        "valor": 180.0
+      },
+      {
+        "n": 25,
+        "fase": "leer",
+        "tipo": "muestra",
+        "ns": 29835853,
+        "punto": "tras lectura",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 26,
+        "fase": "flush",
+        "tipo": "_flush",
+        "ns": 30002658,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 27,
+        "fase": "flush",
+        "tipo": "_write_multi",
+        "ns": 30603253,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 28,
+        "fase": "flush",
+        "tipo": "sql",
+        "ns": 32374166,
+        "verbo": "UPDATE",
+        "estado": "UPDATE 1",
+        "filas": 1,
+        "sql": "UPDATE \"sale_order_line\" SET \"discount\" = \"__tmp\".\"discount\"::\"numeric\", \"price_subtotal\" = \"__tmp\".\"price_subtotal\"::\"numeric\", \"price_total\" = \"__tmp\".\"price_total\"::\"numeric\", \"write_date\" = \"__tmp\".\"write_date\"::\"timestamp\", \"write_uid\" = \"__tmp\".\"write_uid\"::\"int4\" FROM (VALUES (136, 10.0, '180.00', '180.00', '2026-12-12T10:58:10.459185'::timestamp, 1)) AS \"__tmp\"(\"id\", \"discount\", \"price_subtotal\", \"price_total\", \"write_date\", \"write_uid\") WHERE \"sale_order_line\".\"id\" = \"__tmp\".\"id\"",
+        "estado_orm": {
+          "valores": {
+            "discount": 10.0,
+            "price_unit": 100.0,
+            "product_uom_qty": 2.0,
+            "price_subtotal": 180.0,
+            "price_tax": 0.0,
+            "price_total": 180.0
+          },
+          "pendientes": {},
+          "sucios": {}
+        }
+      },
+      {
+        "n": 29,
+        "fase": "flush",
+        "tipo": "_write_multi",
+        "ns": 32402357,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 30,
+        "fase": "flush",
+        "tipo": "_flush",
+        "ns": 32425032,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 31,
+        "fase": "flush",
+        "tipo": "muestra",
+        "ns": 32472851,
+        "punto": "tras flush",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 32,
+        "fase": "contraste",
+        "tipo": "sql",
+        "ns": 33183120,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": true
+      },
+      {
+        "n": 33,
+        "fase": "contraste",
+        "tipo": "escritor",
+        "ns": 33218504,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16594:16594:",
+          "xid": "16594",
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 10.0,
+          "subtotal": 180.0,
+          "impuesto": 0.0,
+          "total": 180.0,
+          "estado": "draft",
+          "xmin": "16594"
+        }
+      },
+      {
+        "n": 34,
+        "fase": "contraste",
+        "tipo": "lector",
+        "ns": 40958813,
+        "fila": {
+          "pid": 169,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16594:16594:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 35,
+        "fase": "rollback",
+        "tipo": "inicio_cierre",
+        "ns": 40979959,
+        "callbacks": false
+      },
+      {
+        "n": 36,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 41008508,
+        "evento": "call",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 37,
+        "fase": "rollback",
+        "tipo": "conexion.rollback",
+        "ns": 41462888,
+        "evento": "c_return",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 38,
+        "fase": "rollback",
+        "tipo": "sql",
+        "ns": 43544672,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 39,
+        "fase": "rollback",
+        "tipo": "cursor.rollback",
+        "ns": 43627934,
+        "evento": "return",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 40,
+        "fase": "rollback",
+        "tipo": "muestra",
+        "ns": 43669631,
+        "punto": "tras cierre transaccional",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 41,
+        "fase": "posterior",
+        "tipo": "lector",
+        "ns": 51512200,
+        "fila": {
+          "pid": 170,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16595:16595:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      }
+    ],
+    "F": [
+      {
+        "n": 1,
+        "fase": "control",
+        "tipo": "lector",
+        "ns": 10312435,
+        "fila": {
+          "pid": 171,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16595:16595:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 2,
+        "fase": "control",
+        "tipo": "escritor",
+        "ns": 17201001,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16595:16595:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 3,
+        "fase": "control",
+        "tipo": "muestra",
+        "ns": 17236168,
+        "punto": "precarga",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 4,
+        "fase": "write_10",
+        "tipo": "sql",
+        "ns": 22648947,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 5,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 23282896,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 6,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 23320200,
+        "evento": "call",
+        "campo": "discount",
+        "valores": {
+          "discount": 0.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 7,
+        "fase": "write_10",
+        "tipo": "Field._update_cache",
+        "ns": 23354530,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 8,
+        "fase": "write_10",
+        "tipo": "Field.write",
+        "ns": 23364764,
+        "evento": "return",
+        "campo": "discount",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 9,
+        "fase": "write_10",
+        "tipo": "muestra",
+        "ns": 24035189,
+        "punto": "tras write",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {
+          "price_subtotal": [
+            136
+          ],
+          "price_tax": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        },
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 10,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 24200471,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 11,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 25803345,
+        "verbo": "SELECT",
+        "estado": "SELECT 0",
+        "filas": 0,
+        "linea": true
+      },
+      {
+        "n": 12,
+        "fase": "leer",
+        "tipo": "sql",
+        "ns": 36097262,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 13,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 37476532,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 14,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 37640453,
+        "evento": "call",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 200.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 15,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 37667271,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 16,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 37676145,
+        "evento": "return",
+        "campo": "price_subtotal",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 17,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 37723882,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 18,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 37815659,
+        "evento": "call",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 200.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 19,
+        "fase": "leer",
+        "tipo": "Field._update_cache",
+        "ns": 37834679,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 20,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 37843285,
+        "evento": "return",
+        "campo": "price_total",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 21,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 37942073,
+        "evento": "call",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 22,
+        "fase": "leer",
+        "tipo": "Field.write",
+        "ns": 38000537,
+        "evento": "return",
+        "campo": "price_tax",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 23,
+        "fase": "leer",
+        "tipo": "_compute_amount",
+        "ns": 38020140,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order_line.py",
+        "linea": 1079,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 24,
+        "fase": "leer",
+        "tipo": "retorno",
+        "ns": 38101666,
+        "valor": 180.0
+      },
+      {
+        "n": 25,
+        "fase": "leer",
+        "tipo": "muestra",
+        "ns": 38136426,
+        "punto": "tras lectura",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 26,
+        "fase": "flush",
+        "tipo": "_flush",
+        "ns": 38303950,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {
+          "discount": [
+            136
+          ],
+          "price_subtotal": [
+            136
+          ],
+          "price_total": [
+            136
+          ]
+        }
+      },
+      {
+        "n": 27,
+        "fase": "flush",
+        "tipo": "_write_multi",
+        "ns": 38626587,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 28,
+        "fase": "flush",
+        "tipo": "sql",
+        "ns": 39956681,
+        "verbo": "UPDATE",
+        "estado": "UPDATE 1",
+        "filas": 1,
+        "sql": "UPDATE \"sale_order_line\" SET \"discount\" = \"__tmp\".\"discount\"::\"numeric\", \"price_subtotal\" = \"__tmp\".\"price_subtotal\"::\"numeric\", \"price_total\" = \"__tmp\".\"price_total\"::\"numeric\", \"write_date\" = \"__tmp\".\"write_date\"::\"timestamp\", \"write_uid\" = \"__tmp\".\"write_uid\"::\"int4\" FROM (VALUES (136, 10.0, '180.00', '180.00', '2026-12-12T10:58:10.514517'::timestamp, 1)) AS \"__tmp\"(\"id\", \"discount\", \"price_subtotal\", \"price_total\", \"write_date\", \"write_uid\") WHERE \"sale_order_line\".\"id\" = \"__tmp\".\"id\"",
+        "estado_orm": {
+          "valores": {
+            "discount": 10.0,
+            "price_unit": 100.0,
+            "product_uom_qty": 2.0,
+            "price_subtotal": 180.0,
+            "price_tax": 0.0,
+            "price_total": 180.0
+          },
+          "pendientes": {},
+          "sucios": {}
+        }
+      },
+      {
+        "n": 29,
+        "fase": "flush",
+        "tipo": "_write_multi",
+        "ns": 39987783,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 30,
+        "fase": "flush",
+        "tipo": "_flush",
+        "ns": 40013517,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 31,
+        "fase": "flush",
+        "tipo": "muestra",
+        "ns": 40046055,
+        "punto": "tras flush",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 32,
+        "fase": "contraste",
+        "tipo": "sql",
+        "ns": 40846746,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": true
+      },
+      {
+        "n": 33,
+        "fase": "contraste",
+        "tipo": "escritor",
+        "ns": 40886859,
+        "fila": {
+          "pid": 157,
+          "aislamiento": "repeatable read",
+          "solo_lectura": "off",
+          "snapshot": "16595:16595:",
+          "xid": "16595",
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 10.0,
+          "subtotal": 180.0,
+          "impuesto": 0.0,
+          "total": 180.0,
+          "estado": "draft",
+          "xmin": "16595"
+        }
+      },
+      {
+        "n": 34,
+        "fase": "contraste",
+        "tipo": "lector",
+        "ns": 51365900,
+        "fila": {
+          "pid": 172,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16595:16595:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 0.0,
+          "subtotal": 200.0,
+          "impuesto": 0.0,
+          "total": 200.0,
+          "estado": "draft",
+          "xmin": "16592"
+        }
+      },
+      {
+        "n": 35,
+        "fase": "commit",
+        "tipo": "inicio_cierre",
+        "ns": 51388985,
+        "callbacks": false
+      },
+      {
+        "n": 36,
+        "fase": "commit",
+        "tipo": "cursor.commit",
+        "ns": 51421213,
+        "evento": "call",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 37,
+        "fase": "commit",
+        "tipo": "cursor.flush",
+        "ns": 51432252,
+        "evento": "call",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 38,
+        "fase": "commit",
+        "tipo": "sql",
+        "ns": 55014851,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": true
+      },
+      {
+        "n": 39,
+        "fase": "commit",
+        "tipo": "_flush",
+        "ns": 57833115,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 40,
+        "fase": "commit",
+        "tipo": "_write_multi",
+        "ns": 58433566,
+        "evento": "call",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 41,
+        "fase": "commit",
+        "tipo": "sql",
+        "ns": 60777903,
+        "verbo": "UPDATE",
+        "estado": "UPDATE 1",
+        "filas": 1,
+        "sql": "UPDATE \"sale_order_line\" SET \"margin\" = \"__tmp\".\"margin\"::\"numeric\", \"price_reduce_taxexcl\" = \"__tmp\".\"price_reduce_taxexcl\"::\"numeric\", \"price_reduce_taxinc\" = \"__tmp\".\"price_reduce_taxinc\"::\"numeric\", \"write_date\" = \"__tmp\".\"write_date\"::\"timestamp\", \"write_uid\" = \"__tmp\".\"write_uid\"::\"int4\" FROM (VALUES (136, 180.0, '90.00', '90.00', '2026-12-12T10:58:10.514517'::timestamp, 1)) AS \"__tmp\"(\"id\", \"margin\", \"price_reduce_taxexcl\", \"price_reduce_taxinc\", \"write_date\", \"write_uid\") WHERE \"sale_order_line\".\"id\" = \"__tmp\".\"id\"",
+        "estado_orm": {
+          "valores": {
+            "discount": 10.0,
+            "price_unit": 100.0,
+            "product_uom_qty": 2.0,
+            "price_subtotal": 180.0,
+            "price_tax": 0.0,
+            "price_total": 180.0
+          },
+          "pendientes": {},
+          "sucios": {}
+        }
+      },
+      {
+        "n": 42,
+        "fase": "commit",
+        "tipo": "_write_multi",
+        "ns": 60810461,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 3997,
+        "ids": [
+          136
+        ],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 43,
+        "fase": "commit",
+        "tipo": "_flush",
+        "ns": 60836167,
+        "evento": "return",
+        "archivo": "/opt/odoo/odoo/orm/models.py",
+        "linea": 5868,
+        "ids": [],
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 44,
+        "fase": "commit",
+        "tipo": "sql",
+        "ns": 61443826,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": true
+      },
+      {
+        "n": 45,
+        "fase": "commit",
+        "tipo": "sql",
+        "ns": 64083468,
+        "verbo": "SELECT",
+        "estado": "SELECT 0",
+        "filas": 0,
+        "linea": false
+      },
+      {
+        "n": 46,
+        "fase": "commit",
+        "tipo": "sql",
+        "ns": 66385928,
+        "verbo": "SELECT",
+        "estado": "SELECT 0",
+        "filas": 0,
+        "linea": true
+      },
+      {
+        "n": 47,
+        "fase": "commit",
+        "tipo": "sql",
+        "ns": 68776124,
+        "verbo": "UPDATE",
+        "estado": "UPDATE 1",
+        "filas": 1,
+        "plantilla": " UPDATE \"sale_order\"\n                    SET \"amount_total\" = \"__tmp\".\"amount_total\"::\"numeric\", \"amount_unpaid\" = \"__tmp\".\"amount_unpaid\"::\"numeric\", \"amount_untaxed\" = \"__tmp\".\"a",
+        "estado_orm": {
+          "valores": {
+            "discount": 10.0,
+            "price_unit": 100.0,
+            "product_uom_qty": 2.0,
+            "price_subtotal": 180.0,
+            "price_tax": 0.0,
+            "price_total": 180.0
+          },
+          "pendientes": {},
+          "sucios": {}
+        }
+      },
+      {
+        "n": 48,
+        "fase": "commit",
+        "tipo": "cursor.flush",
+        "ns": 68852395,
+        "evento": "return",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 49,
+        "fase": "commit",
+        "tipo": "cursor.flush",
+        "ns": 68884195,
+        "evento": "call",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 50,
+        "fase": "commit",
+        "tipo": "cursor.flush",
+        "ns": 68902252,
+        "evento": "return",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 51,
+        "fase": "commit",
+        "tipo": "conexion.commit",
+        "ns": 69259283,
+        "evento": "c_return",
+        "valores": {
+          "discount": 10.0,
+          "price_unit": 100.0,
+          "product_uom_qty": 2.0,
+          "price_subtotal": 180.0,
+          "price_tax": 0.0,
+          "price_total": 180.0
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 52,
+        "fase": "commit",
+        "tipo": "sql",
+        "ns": 70961460,
+        "verbo": "SELECT",
+        "estado": "SELECT 1",
+        "filas": 1,
+        "linea": false
+      },
+      {
+        "n": 53,
+        "fase": "commit",
+        "tipo": "cursor.commit",
+        "ns": 71032974,
+        "evento": "return",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 54,
+        "fase": "commit",
+        "tipo": "muestra",
+        "ns": 71058189,
+        "punto": "tras cierre transaccional",
+        "valores": {
+          "discount": "ausente",
+          "price_unit": "ausente",
+          "product_uom_qty": "ausente",
+          "price_subtotal": "ausente",
+          "price_tax": "ausente",
+          "price_total": "ausente"
+        },
+        "pendientes": {},
+        "sucios": {}
+      },
+      {
+        "n": 55,
+        "fase": "posterior",
+        "tipo": "lector",
+        "ns": 78947270,
+        "fila": {
+          "pid": 173,
+          "aislamiento": "read committed",
+          "solo_lectura": "on",
+          "snapshot": "16596:16596:",
+          "xid": null,
+          "id": 136,
+          "cantidad": 2.0,
+          "precio": 100.0,
+          "descuento": 10.0,
+          "subtotal": 180.0,
+          "impuesto": 0.0,
+          "total": 180.0,
+          "estado": "draft",
+          "xmin": "16595"
+        }
+      }
+    ]
+  },
+  "preparacion": {
+    "id": 136,
+    "pedido": 230,
+    "cliente": 209,
+    "producto": 2,
+    "moneda": "USD",
+    "redondeo": 0.01,
+    "impuestos": [],
+    "modo": "tax_excluded",
+    "estado": "draft",
+    "uid": 1,
+    "su": true,
+    "grupo": [
+      "price_subtotal",
+      "price_tax",
+      "price_total"
+    ],
+    "configuracion": {
+      "discount": {
+        "tipo": "float",
+        "compute": "_compute_discount",
+        "store": true,
+        "readonly": false,
+        "precompute": true,
+        "compute_sudo": true,
+        "columna": [
+          "numeric",
+          "numeric"
+        ],
+        "contexto": [],
+        "modulos": [
+          "sale"
+        ]
+      },
+      "price_unit": {
+        "tipo": "float",
+        "compute": "_compute_price_unit",
+        "store": true,
+        "readonly": false,
+        "precompute": true,
+        "compute_sudo": true,
+        "columna": [
+          "numeric",
+          "numeric"
+        ],
+        "contexto": [],
+        "modulos": [
+          "sale"
+        ]
+      },
+      "product_uom_qty": {
+        "tipo": "float",
+        "compute": "_compute_product_uom_qty",
+        "store": true,
+        "readonly": false,
+        "precompute": true,
+        "compute_sudo": true,
+        "columna": [
+          "numeric",
+          "numeric"
+        ],
+        "contexto": [],
+        "modulos": [
+          "sale"
+        ]
+      },
+      "price_subtotal": {
+        "tipo": "monetary",
+        "compute": "_compute_amount",
+        "store": true,
+        "readonly": true,
+        "precompute": true,
+        "compute_sudo": true,
+        "columna": [
+          "numeric",
+          "numeric"
+        ],
+        "contexto": [],
+        "modulos": [
+          "sale"
+        ]
+      },
+      "price_tax": {
+        "tipo": "float",
+        "compute": "_compute_amount",
+        "store": true,
+        "readonly": true,
+        "precompute": true,
+        "compute_sudo": true,
+        "columna": [
+          "float8",
+          "double precision"
+        ],
+        "contexto": [],
+        "modulos": [
+          "sale"
+        ]
+      },
+      "price_total": {
+        "tipo": "monetary",
+        "compute": "_compute_amount",
+        "store": true,
+        "readonly": true,
+        "precompute": true,
+        "compute_sudo": true,
+        "columna": [
+          "numeric",
+          "numeric"
+        ],
+        "contexto": [],
+        "modulos": [
+          "sale"
+        ]
+      }
+    }
+  },
+  "inicial": {
+    "pid": 158,
+    "aislamiento": "read committed",
+    "solo_lectura": "on",
+    "snapshot": "16593:16593:",
+    "xid": null,
+    "id": 136,
+    "cantidad": 2.0,
+    "precio": 100.0,
+    "descuento": 0.0,
+    "subtotal": 200.0,
+    "impuesto": 0.0,
+    "total": 200.0,
+    "estado": "draft",
+    "xmin": "16592"
+  },
+  "predicciones_sha256": "be6f7413d89073148f8f099e73207765ff52379b36b80f833b5546f08754ba09",
+  "control": {
+    "id": "inv65301-b51b2c40d674",
+    "imagen_app": "sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d",
+    "imagen_pg": "sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd",
+    "modulos_sha256": "d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545",
+    "antes": {
+      "inv65301": "174738|5223|37"
+    },
+    "despues": {
+      "inv65301": "174746|5233|37"
+    },
+    "modulos_sin_cambios": true
+  }
+}

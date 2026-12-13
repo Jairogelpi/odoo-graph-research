@@ -1,0 +1,13 @@
+2026-12-12T01:08:19+00:00 Inicio inv0501-506607a2d523 PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d
+2026-12-12T01:08:24+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv0501
+2026-12-12T01:08:42+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T01:08:45+00:00 Estados pendientes 0 SHA256 listado módulos d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545 contadores I/U/D antes 174730|3839|37
+2026-12-12T01:08:45+00:00 Cliente sin red exterior, sistema de archivos RO, tmpfs, sin configuración ni volúmenes de datos de referencia
+2026-12-12T01:08:57+00:00 CONTROL Conexión comprobada ('inv0501', 'lector', 'on', 'off')
+2026-12-12T01:08:57+00:00 CONTROL Antes de Registry 20.0+e-20261202 3.12.3 cron HTTP workers desactivados
+2026-12-12T01:08:57+00:00 CONTROL Registro inv0501 True True hilos 1
+2026-12-12T01:08:57+00:00 CONTROL Bases 20 MRO 66 implementaciones 3
+2026-12-12T01:08:59+00:00 Salida 0 contadores I/U/D después 174730|3839|37 módulos idénticos True
+2026-12-12T01:08:59+00:00 Observaciones guardadas 763f279ea413af3faf30ffad3c9523f7aaa9a9dae11bb9b0b752e8713140215c
+2026-12-12T01:08:59+00:00 Eliminado contenedor temporal inv0501-506607a2d523-python
+2026-12-12T01:09:00+00:00 Eliminado contenedor temporal inv0501-506607a2d523

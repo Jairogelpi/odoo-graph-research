@@ -1,0 +1,18 @@
+2026-12-12T01:53:44+00:00 Predicciones previas SHA256 0e2f82a6bd04861db481898919c99ec96a7334b2d21327c495b896ae965bc918
+2026-12-12T01:53:44+00:00 Inicio inv604a-5a566df1065d PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d
+2026-12-12T01:53:49+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv604a
+2026-12-12T01:54:09+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T01:54:11+00:00 Segunda base desde plantilla de la primera inv604b
+2026-12-12T01:54:11+00:00 Módulos iguales en las dos copias y respecto al laboratorio revisado
+2026-12-12T01:54:14+00:00 Estados pendientes 0 SHA256 listado módulos d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545 contadores I/U/D antes {'inv604a': '174730|3839|37', 'inv604b': '0|0|0'}
+2026-12-12T01:54:14+00:00 Cliente sin red exterior, sistema de archivos RO, tmpfs, sin configuración ni volúmenes de datos de referencia
+2026-12-12T01:54:27+00:00 CONTROL Sesión ('inv604a', 'lector', 'on', 'off')
+2026-12-12T01:54:27+00:00 CONTROL Sesión ('inv604b', 'lector', 'on', 'off')
+2026-12-12T01:54:27+00:00 CONTROL Inicio 20.0+e-20261202 3.12.3 sin HTTP, workers, cron, instalación o actualización
+2026-12-12T01:54:27+00:00 CONTROL Caché antes de A 0
+2026-12-12T01:54:27+00:00 CONTROL A lista, caché 2958 hilos 1
+2026-12-12T01:54:27+00:00 CONTROL B lista, caché 2958 hilos 1
+2026-12-12T01:54:30+00:00 Salida 0 contadores I/U/D después {'inv604a': '174730|3839|37', 'inv604b': '0|0|0'} módulos idénticos True
+2026-12-12T01:54:30+00:00 Observaciones guardadas 297f688e40b150b68faff878f4459f874b2974606bb133c28ca2b4f344827102
+2026-12-12T01:54:30+00:00 Eliminado contenedor temporal inv604a-5a566df1065d-python
+2026-12-12T01:54:31+00:00 Eliminado contenedor temporal inv604a-5a566df1065d

@@ -1,0 +1,41 @@
+{
+ "F12_registro": {
+  "campo_afectado": [
+   "ondelete"
+  ],
+  "campos_distintos": 3,
+  "nota": "la diferencia son direcciones de memoria de funciones Python en `ondelete` de campos Selection (identificadores efímeros que el análisis congelado no normalizaba)",
+  "tras_normalizar_direcciones_de_memoria_igual": true
+ },
+ "F1_abstractos": {
+  "hr.employee.skill.history.report": "hr_employee_skill_history_report",
+  "hr.employee.skill.report": "hr_employee_skill_report",
+  "stock.avco.report": "stock_avco_report"
+ },
+ "F1_default_id": {
+  "ir.actions.act_url": null,
+  "ir.actions.act_window": null,
+  "ir.actions.client": null,
+  "ir.actions.report": null,
+  "ir.actions.server": null
+ },
+ "F6_tablas": [
+  "discuss_channel_member",
+  "discuss_channel_member",
+  "mail_notification"
+ ],
+ "F8_inesperados": [
+  "payment_data__errored_index",
+  "product_product__qty_available_index"
+ ],
+ "F9_filas_obsoletas": {
+  "modulo": "inv00_lab",
+  "nota": "dos filas de ir_model_constraint (FK de capability_id y company_id de inv00.effect.attempt) reflejan campos que el modelo actual ya no declara; la tabla física solo tiene las FK de create_uid y write_uid"
+ },
+ "F9_modelo_en_ir_model": {
+  "inv00.effect.attempt": true
+ },
+ "F9_modelo_presente_en_registro": {
+  "inv00.effect.attempt": true
+ }
+}

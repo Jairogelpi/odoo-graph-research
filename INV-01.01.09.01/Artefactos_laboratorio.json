@@ -1,0 +1,61 @@
+{
+ "campos": {
+  "ajenos_ejemplos": [],
+  "con": 9655,
+  "de_ellos_en_modelos_ajenos": 0,
+  "solo_aportados_por_laboratorio": 63
+ },
+ "campos_relacionales": {
+  "con": 4432,
+  "laboratorio": 25
+ },
+ "fk": {
+  "con": 2889,
+  "sin": 2865,
+  "tocan_laboratorio": 24
+ },
+ "ir_model_constraint_laboratorio": 29,
+ "modelos": {
+  "con": 690,
+  "laboratorio": 10,
+  "lista": [
+   "inv00.approval",
+   "inv00.capability",
+   "inv00.capability.revision",
+   "inv00.effect.attempt",
+   "inv00.effect.log",
+   "inv00.router",
+   "odoograph.capture.store",
+   "odoograph.causal.fixture",
+   "odoograph.causal.store",
+   "odoograph.explorer"
+  ],
+  "sin": 680
+ },
+ "modulos_instalados": 176,
+ "modulos_instalados_sin_laboratorio": 172,
+ "modulos_laboratorio": {
+  "inv00_lab": "installed",
+  "odoograph_capture_lab": "installed",
+  "odoograph_causal_lab": "installed",
+  "odoograph_explorer": "installed"
+ },
+ "nota": "Heurística: modelo del laboratorio = nombre con prefijo inv00. u odoograph.; campo del laboratorio = todos sus módulos son del laboratorio. No se modificaron las capturas ni los resultados de 08.02.",
+ "objetos_de_tabla_declarados_laboratorio": 3,
+ "tablas_fisicas": {
+  "laboratorio": [
+   "inv00_approval",
+   "inv00_capability",
+   "inv00_capability_revision",
+   "inv00_effect_attempt",
+   "inv00_effect_log",
+   "odoograph_causal_event",
+   "odoograph_causal_fixture",
+   "odoograph_causal_loss",
+   "odoograph_causal_marker",
+   "odoograph_lab_event",
+   "odoograph_lab_marker"
+  ],
+  "n": 11
+ }
+}

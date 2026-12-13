@@ -1,0 +1,12 @@
+cpython 3.12.3
+__set_name__ Pedido name
+metaclase: type
+jerarquia: Referencia Texto Descriptor Generic object
+__get__ clase
+__set__ P-01
+__set__ P-02
+__get__ instancia
+__get__ instancia
+valor a: P-01 valor b: P-02
+entrada homonima: sombra
+OK

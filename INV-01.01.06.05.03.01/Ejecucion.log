@@ -1,0 +1,21 @@
+2026-12-12T10:57:36+00:00 Predicciones previas SHA256 be6f7413d89073148f8f099e73207765ff52379b36b80f833b5546f08754ba09
+2026-12-12T10:57:36+00:00 Inicio inv65301-b51b2c40d674 PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d
+2026-12-12T10:57:41+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv65301
+2026-12-12T10:57:57+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T10:57:58+00:00 Módulos iguales respecto al laboratorio revisado
+2026-12-12T10:58:00+00:00 Estados pendientes 0 SHA256 listado módulos d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545 contadores I/U/D antes {'inv65301': '174738|5223|37'}
+2026-12-12T10:58:00+00:00 Cliente sin red exterior, sistema de archivos RO, tmpfs, sin configuración ni volúmenes de datos de referencia
+2026-12-12T10:58:11+00:00 CONTROL Sesiones [('inv65301', 'ensayo', 'off', 'off'), ('inv65301', 'lector', 'off', 'on')]
+2026-12-12T10:58:11+00:00 CONTROL Registro listo 20.0+e-20261202 3.12.3 1
+2026-12-12T10:58:11+00:00 CONTROL Preparación terminada, cursor cerrado 136
+2026-12-12T10:58:11+00:00 CONTROL Inicial confirmado por lector 200.0 draft
+2026-12-12T10:58:11+00:00 CONTROL Caso A eventos 12 subtotal externo final 200.0
+2026-12-12T10:58:11+00:00 CONTROL Caso B eventos 32 subtotal externo final 200.0
+2026-12-12T10:58:11+00:00 CONTROL Caso C eventos 51 subtotal externo final 200.0
+2026-12-12T10:58:11+00:00 CONTROL Caso D eventos 41 subtotal externo final 200.0
+2026-12-12T10:58:11+00:00 CONTROL Caso E eventos 41 subtotal externo final 200.0
+2026-12-12T10:58:11+00:00 CONTROL Caso F eventos 55 subtotal externo final 180.0
+2026-12-12T10:58:13+00:00 Salida 0 contadores I/U/D después {'inv65301': '174746|5233|37'} módulos idénticos True
+2026-12-12T10:58:13+00:00 Observaciones guardadas a9c5359d171e11250285b00e3b3e6cee66c3a15bf9db1136e27c4048a6b23306
+2026-12-12T10:58:13+00:00 Eliminado contenedor temporal inv65301-b51b2c40d674-python
+2026-12-12T10:58:14+00:00 Eliminado contenedor temporal inv65301-b51b2c40d674

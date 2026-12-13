@@ -1,0 +1,68 @@
+[
+  {
+    "n": 41,
+    "fase": "commit",
+    "tipo": "sql",
+    "ns": 60777903,
+    "verbo": "UPDATE",
+    "estado": "UPDATE 1",
+    "filas": 1,
+    "sql": "UPDATE \"sale_order_line\" SET \"margin\" = \"__tmp\".\"margin\"::\"numeric\", \"price_reduce_taxexcl\" = \"__tmp\".\"price_reduce_taxexcl\"::\"numeric\", \"price_reduce_taxinc\" = \"__tmp\".\"price_reduce_taxinc\"::\"numeric\", \"write_date\" = \"__tmp\".\"write_date\"::\"timestamp\", \"write_uid\" = \"__tmp\".\"write_uid\"::\"int4\" FROM (VALUES (136, 180.0, '90.00', '90.00', '2026-12-12T10:58:10.514517'::timestamp, 1)) AS \"__tmp\"(\"id\", \"margin\", \"price_reduce_taxexcl\", \"price_reduce_taxinc\", \"write_date\", \"write_uid\") WHERE \"sale_order_line\".\"id\" = \"__tmp\".\"id\"",
+    "estado_orm": {
+      "valores": {
+        "discount": 10.0,
+        "price_unit": 100.0,
+        "product_uom_qty": 2.0,
+        "price_subtotal": 180.0,
+        "price_tax": 0.0,
+        "price_total": 180.0
+      },
+      "pendientes": {},
+      "sucios": {}
+    }
+  },
+  {
+    "n": 47,
+    "fase": "commit",
+    "tipo": "sql",
+    "ns": 68776124,
+    "verbo": "UPDATE",
+    "estado": "UPDATE 1",
+    "filas": 1,
+    "plantilla": " UPDATE \"sale_order\"\n                    SET \"amount_total\" = \"__tmp\".\"amount_total\"::\"numeric\", \"amount_unpaid\" = \"__tmp\".\"amount_unpaid\"::\"numeric\", \"amount_untaxed\" = \"__tmp\".\"a",
+    "estado_orm": {
+      "valores": {
+        "discount": 10.0,
+        "price_unit": 100.0,
+        "product_uom_qty": 2.0,
+        "price_subtotal": 180.0,
+        "price_tax": 0.0,
+        "price_total": 180.0
+      },
+      "pendientes": {},
+      "sucios": {}
+    }
+  },
+  {
+    "n": 55,
+    "fase": "posterior",
+    "tipo": "lector",
+    "ns": 78947270,
+    "fila": {
+      "pid": 173,
+      "aislamiento": "read committed",
+      "solo_lectura": "on",
+      "snapshot": "16596:16596:",
+      "xid": null,
+      "id": 136,
+      "cantidad": 2.0,
+      "precio": 100.0,
+      "descuento": 10.0,
+      "subtotal": 180.0,
+      "impuesto": 0.0,
+      "total": 180.0,
+      "estado": "draft",
+      "xmin": "16595"
+    }
+  }
+]

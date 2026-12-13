@@ -1,0 +1,724 @@
+{
+ "A_frente_a_B": {
+  "comparados": 9655
+ },
+ "F11": {
+  "columnas_eliminadas_tablas": 0,
+  "esquemas": [
+   "public"
+  ],
+  "extensiones": [
+   [
+    "pg_trgm",
+    "1.6"
+   ],
+   [
+    "plpgsql",
+    "1.0"
+   ],
+   [
+    "vector",
+    "0.8.7"
+   ]
+  ],
+  "otras_secuencias": [
+   [
+    "orm_signaling_assets_id_seq",
+    "orm_signaling_assets.id"
+   ],
+   [
+    "orm_signaling_default_id_seq",
+    "orm_signaling_default.id"
+   ],
+   [
+    "orm_signaling_groups_id_seq",
+    "orm_signaling_groups.id"
+   ],
+   [
+    "orm_signaling_registry_id_seq",
+    "orm_signaling_registry.id"
+   ],
+   [
+    "orm_signaling_routing_id_seq",
+    "orm_signaling_routing.id"
+   ],
+   [
+    "orm_signaling_stable_id_seq",
+    "orm_signaling_stable.id"
+   ],
+   [
+    "orm_signaling_templates_id_seq",
+    "orm_signaling_templates.id"
+   ]
+  ],
+  "otras_tablas": [
+   "odoograph_causal_event",
+   "odoograph_causal_loss",
+   "odoograph_causal_marker",
+   "odoograph_lab_event",
+   "odoograph_lab_marker",
+   "orm_signaling_assets",
+   "orm_signaling_default",
+   "orm_signaling_groups",
+   "orm_signaling_registry",
+   "orm_signaling_routing",
+   "orm_signaling_stable",
+   "orm_signaling_templates"
+  ],
+  "relaciones": {
+   "otra": 12,
+   "tabla_de_modelo": 513,
+   "tabla_many2many": 301,
+   "tabla_modelo_auto_false": 2,
+   "vista_v": 10
+  },
+  "secuencias": {
+   "id_de_modelo": 510,
+   "ir_sequence": 28,
+   "otra": 7
+  }
+ },
+ "conteos": {
+  "F1": {
+   "coincidencia": 509,
+   "no_explicada": 5
+  },
+  "F10": {
+   "coincidencia": 291
+  },
+  "F1_abstractos": {
+   "coincidencia": 155,
+   "no_explicada": 3
+  },
+  "F1_auto_false": {
+   "no_comparable": 18
+  },
+  "F2": {
+   "coincidencia": 7188,
+   "no_comparable": 10
+  },
+  "F2_tamano_varchar": {
+   "no_comparable": 1
+  },
+  "F3": {
+   "coincidencia": 1099
+  },
+  "F4": {
+   "coincidencia": 2889
+  },
+  "F5": {
+   "coincidencia": 2887,
+   "diferencia_esperada": 2
+  },
+  "F6": {
+   "coincidencia": 354,
+   "diferencia_esperada": 1,
+   "no_explicada": 3
+  },
+  "F7": {
+   "coincidencia": 291
+  },
+  "F8": {
+   "coincidencia": 762
+  },
+  "F8_inesperados": {
+   "no_explicada": 2
+  },
+  "F9_constraint": {
+   "coincidencia": 3173,
+   "no_explicada": 2
+  },
+  "F9_relation": {
+   "coincidencia": 307
+  },
+  "X04_m2o_sin_fk": {
+   "diferencia_esperada": 48
+  },
+  "X06_jsonb": {
+   "coincidencia": 241
+  },
+  "X10_nombre_largo": {
+   "coincidencia": 2
+  },
+  "X11_fk_duplicada_misma_columna": {},
+  "X12_columna_sin_campo": {
+   "no_comparable": 7
+  },
+  "X13_vistas": {
+   "no_comparable": 10
+  }
+ },
+ "determinismo": {
+  "fisico_crudo_igual": true,
+  "fisico_normalizado_igual": true,
+  "huella1": "4de11bc057e5fe743e8924c1ba8d56bbcc7bb12839b2582f070b55fe86329b16",
+  "huella2": "4de11bc057e5fe743e8924c1ba8d56bbcc7bb12839b2582f070b55fe86329b16",
+  "metadatos_iguales": true,
+  "registro_igual": false
+ },
+ "ejemplos": {
+  "F1": {
+   "coincidencia": [
+    "account.account",
+    "account.account.fiscal.rate",
+    "account.account.tag",
+    "account.accrued.orders.wizard",
+    "account.analytic.account",
+    "account.analytic.applicability",
+    "account.analytic.distribution.model",
+    "account.analytic.line"
+   ],
+   "no_explicada": [
+    [
+     "ir.actions.act_url",
+     "PK True secuencia False"
+    ],
+    [
+     "ir.actions.act_window",
+     "PK True secuencia False"
+    ],
+    [
+     "ir.actions.client",
+     "PK True secuencia False"
+    ],
+    [
+     "ir.actions.report",
+     "PK True secuencia False"
+    ],
+    [
+     "ir.actions.server",
+     "PK True secuencia False"
+    ]
+   ]
+  },
+  "F10": {
+   "coincidencia": [
+    "account.account.tag:account_account_tag_name_uniq",
+    "account.bank.statement:account_bank_statement_first_line_index_idx",
+    "account.bank.statement:account_bank_statement_journal_id_date_desc_id_desc_idx",
+    "account.bank.statement.line:account_bank_statement_line_main_idx",
+    "account.bank.statement.line:account_bank_statement_line_orphan_idx",
+    "account.bank.statement.line:account_bank_statement_line_unique_import_id",
+    "account.bank.statement.line:account_bank_statement_line_unreconciled_idx",
+    "account.fiscal.category:account_fiscal_category_unique_code"
+   ]
+  },
+  "F1_abstractos": {
+   "coincidencia": [
+    "_unknown",
+    "account.aged.partner.balance.report.handler",
+    "account.aged.payable.report.handler",
+    "account.aged.receivable.report.handler",
+    "account.asset.report.handler",
+    "account.balance.sheet.report.handler",
+    "account.bank.reconciliation.report.handler",
+    "account.cash.flow.indirect.report.handler"
+   ],
+   "no_explicada": [
+    [
+     "hr.employee.skill.history.report",
+     "abstracto con relación física v"
+    ],
+    [
+     "hr.employee.skill.report",
+     "abstracto con relación física v"
+    ],
+    [
+     "stock.avco.report",
+     "abstracto con relación física v"
+    ]
+   ]
+  },
+  "F1_auto_false": {
+   "no_comparable": [
+    [
+     "account.code.mapping",
+     "sin relación"
+    ],
+    [
+     "account.invoice.report",
+     "sin relación"
+    ],
+    [
+     "account.root",
+     "sin relación"
+    ],
+    [
+     "auth_totp.device",
+     "r"
+    ],
+    [
+     "crm.activity.report",
+     "v"
+    ],
+    [
+     "hr.employee.public",
+     "v"
+    ],
+    [
+     "mrp.report",
+     "sin relación"
+    ],
+    [
+     "purchase.bill.line.match",
+     "sin relación"
+    ]
+   ]
+  },
+  "F2": {
+   "coincidencia": [
+    "account.account.id",
+    "account.account.name",
+    "account.account.description",
+    "account.account.currency_id",
+    "account.account.code_store",
+    "account.account.active",
+    "account.account.account_type",
+    "account.account.reconcile"
+   ],
+   "no_comparable": [
+    [
+     "ai.embedding.embedding_vector",
+     "vector"
+    ],
+    [
+     "auth_totp.wizard.qrcode",
+     "bytea"
+    ],
+    [
+     "base.import.module.module_file",
+     "bytea"
+    ],
+    [
+     "base.language.export.data",
+     "bytea"
+    ],
+    [
+     "base.language.import.data",
+     "bytea"
+    ],
+    [
+     "base_import.import.file",
+     "bytea"
+    ],
+    [
+     "html_editor.converter.test.binary",
+     "bytea"
+    ],
+    [
+     "ir.attachment.db_datas",
+     "bytea"
+    ]
+   ]
+  },
+  "F2_tamano_varchar": {
+   "no_comparable": [
+    [
+     "res.currency.name",
+     "character varying"
+    ]
+   ]
+  },
+  "F3": {
+   "coincidencia": [
+    "account.account.name",
+    "account.account.account_type",
+    "account.account.fiscal.rate.rate",
+    "account.account.fiscal.rate.date_from",
+    "account.account.fiscal.rate.related_account_id",
+    "account.account.fiscal.rate.company_id",
+    "account.account.tag.name",
+    "account.account.tag.applicability"
+   ]
+  },
+  "F4": {
+   "coincidencia": [
+    "account_account.account_account_account_stock_expense_id_fkey",
+    "account_account.account_account_account_stock_variation_id_fkey",
+    "account_account.account_account_asset_depreciation_account_id_fkey",
+    "account_account.account_account_asset_expense_account_id_fkey",
+    "account_account.account_account_create_uid_fkey",
+    "account_account.account_account_currency_id_fkey",
+    "account_account.account_account_deferred_account_id_fkey",
+    "account_account.account_account_depreciation_model_id_fkey"
+   ]
+  },
+  "F5": {
+   "coincidencia": [
+    [
+     "account_account",
+     "account_stock_expense_id",
+     "account_account",
+     "n"
+    ],
+    [
+     "account_account",
+     "account_stock_variation_id",
+     "account_account",
+     "n"
+    ],
+    [
+     "account_account",
+     "asset_depreciation_account_id",
+     "account_account",
+     "n"
+    ],
+    [
+     "account_account",
+     "asset_expense_account_id",
+     "account_account",
+     "n"
+    ],
+    [
+     "account_account",
+     "create_uid",
+     "res_users",
+     "n"
+    ],
+    [
+     "account_account",
+     "currency_id",
+     "res_currency",
+     "n"
+    ],
+    [
+     "account_account",
+     "deferred_account_id",
+     "account_account",
+     "n"
+    ],
+    [
+     "account_account",
+     "depreciation_model_id",
+     "account_depreciation_model",
+     "n"
+    ]
+   ],
+   "diferencia_esperada": [
+    [
+     [
+      "auth_totp_device",
+      "user_id",
+      "res_users",
+      "c"
+     ],
+     "X05 modelo _auto=False con tabla propia"
+    ],
+    [
+     [
+      "res_users_apikeys",
+      "user_id",
+      "res_users",
+      "c"
+     ],
+     "X05 modelo _auto=False con tabla propia"
+    ]
+   ]
+  },
+  "F6": {
+   "coincidencia": [
+    "account_account_account_auto_reconcile_wizard_rel",
+    "account_account_account_depreciation_model_rel",
+    "account_account_account_import_summary_rel",
+    "account_account_account_merge_wizard_rel",
+    "account_account_account_tag",
+    "account_account_exclude_res_currency_provision",
+    "account_account_res_company_rel",
+    "account_account_tag_account_move_line_rel"
+   ],
+   "diferencia_esperada": [
+    [
+     "ir_attachment_spreadsheet_mixin_rel",
+     "tabla ausente (X02)"
+    ]
+   ],
+   "no_explicada": [
+    [
+     "discuss_channel_member",
+     "PK ['id'] índices [['guest_id'], ['last_interest_dt'], ['partner_id'], ['seen_message_id'], ['unpin_dt'], ['channel_id', 'id'], ['channel_id', 'guest_id'], ['channel_id', 'partner_id'], ['channel_id', 'partner_id', 'seen_message_id']]"
+    ],
+    [
+     "discuss_channel_member",
+     "PK ['id'] índices [['guest_id'], ['last_interest_dt'], ['partner_id'], ['seen_message_id'], ['unpin_dt'], ['channel_id', 'id'], ['channel_id', 'guest_id'], ['channel_id', 'partner_id'], ['channel_id', 'partner_id', 'seen_message_id']]"
+    ],
+    [
+     "mail_notification",
+     "PK ['id'] índices [['is_read'], ['mail_mail_id'], ['mail_message_id'], ['notification_status'], ['notification_type'], ['res_partner_id'], ['sms_id_int'], ['author_id', 'notification_status'], ['res_partner_id', 'is_read', 'notification_status', 'mail_message_id'], ['mail_message_id', 'res_partner_id']]"
+    ]
+   ]
+  },
+  "F7": {
+   "coincidencia": [
+    "account.account.tag:account_account_tag_name_uniq",
+    "account.bank.statement:account_bank_statement_first_line_index_idx",
+    "account.bank.statement:account_bank_statement_journal_id_date_desc_id_desc_idx",
+    "account.bank.statement.line:account_bank_statement_line_main_idx",
+    "account.bank.statement.line:account_bank_statement_line_orphan_idx",
+    "account.bank.statement.line:account_bank_statement_line_unique_import_id",
+    "account.bank.statement.line:account_bank_statement_line_unreconciled_idx",
+    "account.fiscal.category:account_fiscal_category_unique_code"
+   ]
+  },
+  "F8": {
+   "coincidencia": [
+    "account.account.account_type",
+    "account.account.code_store",
+    "account.account.fiscal_category_id",
+    "account.account.name",
+    "account.account.parent_path",
+    "account.account.fiscal.rate.related_account_id",
+    "account.analytic.account.code",
+    "account.analytic.account.company_id"
+   ]
+  },
+  "F8_inesperados": {
+   "no_explicada": [
+    [
+     "payment_data__errored_index",
+     "índice con patrón de campo no esperado"
+    ],
+    [
+     "product_product__qty_available_index",
+     "índice con patrón de campo no esperado"
+    ]
+   ]
+  },
+  "F9_constraint": {
+   "coincidencia": [
+    "account.auto.reconcile.wizard:account_account_account_auto__account_auto_reconcile_wizar_fkey",
+    "account.auto.reconcile.wizard:account_account_account_auto_reconcile__account_account_id_fkey",
+    "account.account:account_account_account_depre_account_depreciation_model_i_fkey",
+    "account.account:account_account_account_depreciation_mo_account_account_id_fkey",
+    "account.import.summary:account_account_account_import_s_account_import_summary_id_fkey",
+    "account.import.summary:account_account_account_import_summary__account_account_id_fkey",
+    "account.merge.wizard:account_account_account_merge_wiza_account_merge_wizard_id_fkey",
+    "account.merge.wizard:account_account_account_merge_wizard_re_account_account_id_fkey"
+   ],
+   "no_explicada": [
+    [
+     "inv00.effect.attempt:inv00_effect_attempt_capability_id_fkey",
+     "ausente en catálogo (tipo f)"
+    ],
+    [
+     "inv00.effect.attempt:inv00_effect_attempt_company_id_fkey",
+     "ausente en catálogo (tipo f)"
+    ]
+   ]
+  },
+  "F9_relation": {
+   "coincidencia": [
+    "account_account_account_auto_reconcile_wizard_rel",
+    "account_account_account_depreciation_model_rel",
+    "account_account_account_import_summary_rel",
+    "account_account_account_merge_wizard_rel",
+    "account_account_account_tag",
+    "account_account_exclude_res_currency_provision",
+    "account_account_res_company_rel",
+    "account_account_tag_account_move_line_rel"
+   ]
+  },
+  "X04_m2o_sin_fk": {
+   "diferencia_esperada": [
+    [
+     "account.cash.rounding.profit_account_id",
+     "company_dependent"
+    ],
+    [
+     "account.cash.rounding.loss_account_id",
+     "company_dependent"
+    ],
+    [
+     "account.depreciation.model.journal_id",
+     "company_dependent"
+    ],
+    [
+     "account.depreciation.model.ledger_depreciation_account_id",
+     "company_dependent"
+    ],
+    [
+     "account.depreciation.model.ledger_expense_account_id",
+     "company_dependent"
+    ],
+    [
+     "account.depreciation.model.ledger_recovery_account_id",
+     "company_dependent"
+    ],
+    [
+     "account.report.line.action_id",
+     "comodelo ir_actions"
+    ],
+    [
+     "account.return.check.template.action_id",
+     "comodelo ir_actions"
+    ]
+   ]
+  },
+  "X06_jsonb": {
+   "coincidencia": [
+    "account.account.name",
+    "account.account.description",
+    "account.account.code_store",
+    "account.account.tag.name",
+    "account.analytic.account.name",
+    "account.analytic.plan.name",
+    "account.analytic.plan.default_applicability",
+    "account.asset.name"
+   ]
+  },
+  "X10_nombre_largo": {
+   "coincidencia": [
+    "mail.notification:mail_notification_res_partner_id_is_read_notification__e5e0b7fb",
+    "res.users.settings.embedded.action:res_users_settings_embedded_action_res_user_settings_e_91890fa3"
+   ]
+  },
+  "X12_columna_sin_campo": {
+   "no_comparable": [
+    "auth_passkey_key.public_key",
+    "ir_module_module.web",
+    "oauth_authorization_code.code_hash",
+    "oauth_authorization_code.code_index",
+    "product_product.qty_available",
+    "res_users.password",
+    "res_users.totp_secret"
+   ]
+  },
+  "X13_vistas": {
+   "no_comparable": [
+    [
+     "crm_activity_report",
+     "v"
+    ],
+    [
+     "hr_employee_public",
+     "v"
+    ],
+    [
+     "hr_employee_skill_history_report",
+     "v"
+    ],
+    [
+     "hr_employee_skill_report",
+     "v"
+    ],
+    [
+     "report_stock_quantity",
+     "v"
+    ],
+    [
+     "res_device",
+     "v"
+    ],
+    [
+     "res_session",
+     "v"
+    ],
+    [
+     "stock_avco_report",
+     "v"
+    ]
+   ]
+  }
+ },
+ "excepciones": {
+  "X01_abstractos": 158,
+  "X02_ternas_sin_tabla": [
+   "ir_attachment_spreadsheet_mixin_rel"
+  ],
+  "X03_tablas_compartidas": {
+   "ir_actions": [
+    "ir.actions.act_window_close",
+    "ir.actions.actions"
+   ]
+  },
+  "X04_m2o_sin_fk": {
+   "comodelo ir_actions": 8,
+   "company_dependent": 40
+  },
+  "X05_fk_en_tablas_auto_false": 2,
+  "X06_jsonb": {
+   "coincidencia": 241
+  },
+  "X07_orientacion_pk": {
+   "pk=(c1,c2)": 301,
+   "pk=(c2,c1)": 53
+  },
+  "X08_declarados_ausentes": 0,
+  "X09_indices_sin_comentario": 0,
+  "X10_nombres_largos": {
+   "coincidencia": 2
+  },
+  "X11_duplicadas": 0,
+  "X11_fk_compuestas": 0,
+  "X12_columnas_sin_campo": 7,
+  "X13_vistas": {
+   "no_comparable": 10
+  },
+  "X14_oid": {
+   "indices": {
+    "mismo_oid": 2124,
+    "objetos": 2124,
+    "oid_distinto": 0,
+    "solo_en_uno": 0
+   },
+   "relaciones": {
+    "mismo_oid": 838,
+    "objetos": 838,
+    "oid_distinto": 0,
+    "solo_en_uno": 0
+   },
+   "restricciones": {
+    "mismo_oid": 3926,
+    "objetos": 3926,
+    "oid_distinto": 0,
+    "solo_en_uno": 0
+   },
+   "secuencias": {
+    "mismo_oid": 545,
+    "objetos": 545,
+    "oid_distinto": 0,
+    "solo_en_uno": 0
+   }
+  }
+ },
+ "herramientas": {
+  "fisico": {
+   "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+   "postgresql": "17.12 (Debian 17.12-1.pgdg12+1)",
+   "psycopg2": "2.9.9 (dt dec pq3 ext lo64)",
+   "python": "3.12.3"
+  },
+  "registro": {
+   "odoo": "20.0+e-20261202",
+   "plataforma": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+   "python": "3.12.3"
+  }
+ },
+ "permisos": {
+  "crear_en_public": false,
+  "solo_lectura_por_defecto": "on",
+  "sonda_escritura": "ReadOnlySqlTransaction",
+  "sonda_temporal": "ReadOnlySqlTransaction",
+  "superusuario": false,
+  "usuario": "lector"
+ },
+ "tamano": {
+  "columnas": 7973,
+  "indices": 2124,
+  "relaciones": 838,
+  "restricciones": 3926
+ },
+ "veredictos": {
+  "F1": "refutada",
+  "F10": "respaldada",
+  "F11": "exploratoria",
+  "F12": "refutada",
+  "F2": "respaldada",
+  "F3": "respaldada",
+  "F4": "respaldada",
+  "F5": "respaldada",
+  "F6": "refutada",
+  "F7": "respaldada",
+  "F8": "refutada",
+  "F9": "refutada"
+ }
+}

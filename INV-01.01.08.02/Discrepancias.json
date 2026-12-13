@@ -1,0 +1,92 @@
+[
+ {
+  "comprobacion": "F1",
+  "detalle": "PK True secuencia False",
+  "elemento": "ir.actions.act_url",
+  "explicacion_post_piloto": "X15 subtabla de ir_actions: PK id sin secuencia propia"
+ },
+ {
+  "comprobacion": "F1",
+  "detalle": "PK True secuencia False",
+  "elemento": "ir.actions.act_window",
+  "explicacion_post_piloto": "X15 subtabla de ir_actions: PK id sin secuencia propia"
+ },
+ {
+  "comprobacion": "F1",
+  "detalle": "PK True secuencia False",
+  "elemento": "ir.actions.client",
+  "explicacion_post_piloto": "X15 subtabla de ir_actions: PK id sin secuencia propia"
+ },
+ {
+  "comprobacion": "F1",
+  "detalle": "PK True secuencia False",
+  "elemento": "ir.actions.report",
+  "explicacion_post_piloto": "X15 subtabla de ir_actions: PK id sin secuencia propia"
+ },
+ {
+  "comprobacion": "F1",
+  "detalle": "PK True secuencia False",
+  "elemento": "ir.actions.server",
+  "explicacion_post_piloto": "X15 subtabla de ir_actions: PK id sin secuencia propia"
+ },
+ {
+  "comprobacion": "F1_abstractos",
+  "detalle": "abstracto con relación física v",
+  "elemento": "hr.employee.skill.history.report",
+  "explicacion_post_piloto": "X17 modelo abstracto con vista homónima"
+ },
+ {
+  "comprobacion": "F1_abstractos",
+  "detalle": "abstracto con relación física v",
+  "elemento": "hr.employee.skill.report",
+  "explicacion_post_piloto": "X17 modelo abstracto con vista homónima"
+ },
+ {
+  "comprobacion": "F1_abstractos",
+  "detalle": "abstracto con relación física v",
+  "elemento": "stock.avco.report",
+  "explicacion_post_piloto": "X17 modelo abstracto con vista homónima"
+ },
+ {
+  "comprobacion": "F6",
+  "detalle": "PK ['id'] índices [['guest_id'], ['last_interest_dt'], ['partner_id'], ['seen_message_id'], ['unpin_dt'], ['channel_id', 'id'], ['channel_id', 'guest_id'], ['channel_id', 'partner_id'], ['channel_id', 'partner_id', 'seen_message_id']]",
+  "elemento": "discuss_channel_member",
+  "explicacion_post_piloto": "X16 Many2many cuya tabla relacional es la tabla de un modelo"
+ },
+ {
+  "comprobacion": "F6",
+  "detalle": "PK ['id'] índices [['guest_id'], ['last_interest_dt'], ['partner_id'], ['seen_message_id'], ['unpin_dt'], ['channel_id', 'id'], ['channel_id', 'guest_id'], ['channel_id', 'partner_id'], ['channel_id', 'partner_id', 'seen_message_id']]",
+  "elemento": "discuss_channel_member",
+  "explicacion_post_piloto": "X16 Many2many cuya tabla relacional es la tabla de un modelo"
+ },
+ {
+  "comprobacion": "F6",
+  "detalle": "PK ['id'] índices [['is_read'], ['mail_mail_id'], ['mail_message_id'], ['notification_status'], ['notification_type'], ['res_partner_id'], ['sms_id_int'], ['author_id', 'notification_status'], ['res_partner_id', 'is_read', 'notification_status', 'mail_message_id'], ['mail_message_id', 'res_partner_id']]",
+  "elemento": "mail_notification",
+  "explicacion_post_piloto": "X16 Many2many cuya tabla relacional es la tabla de un modelo"
+ },
+ {
+  "comprobacion": "F8_inesperados",
+  "detalle": "índice con patrón de campo no esperado",
+  "elemento": "payment_data__errored_index",
+  "explicacion_post_piloto": "X18 (hipótesis) índice con patrón de campo creado fuera de index=/table objects"
+ },
+ {
+  "comprobacion": "F8_inesperados",
+  "detalle": "índice con patrón de campo no esperado",
+  "elemento": "product_product__qty_available_index",
+  "explicacion_post_piloto": "X18 (hipótesis) índice con patrón de campo creado fuera de index=/table objects"
+ },
+ {
+  "comprobacion": "F9_constraint",
+  "detalle": "ausente en catálogo (tipo f)",
+  "elemento": "inv00.effect.attempt:inv00_effect_attempt_capability_id_fkey",
+  "explicacion_post_piloto": null
+ },
+ {
+  "comprobacion": "F9_constraint",
+  "detalle": "ausente en catálogo (tipo f)",
+  "elemento": "inv00.effect.attempt:inv00_effect_attempt_company_id_fkey",
+  "explicacion_post_piloto": null
+ }
+]

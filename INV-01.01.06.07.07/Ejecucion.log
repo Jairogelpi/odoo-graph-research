@@ -1,0 +1,15 @@
+2026-12-12T20:32:56+00:00 Protocolo y código coinciden con Congelado.sha256
+2026-12-12T20:32:56+00:00 Fuentes verificadas
+2026-12-12T20:32:57+00:00 Inicio inv6607-664d204dc285 PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d serie
+2026-12-12T20:32:59+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv6607
+2026-12-12T20:33:14+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T20:33:14+00:00 Módulos iguales al laboratorio revisado d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545
+2026-12-12T20:33:15+00:00 Cliente sin red exterior, sistema de archivos RO
+2026-12-12T20:33:15+00:00 Huella del código fd49dab243a3a1ef8b155db12fbc1dbe0e58ce6104151cb8d00bf16aeaea0942 b24323b7c20bfe69fe3546c43831165554e60d0465d776b405ae8b89c11d9320 11b2ba5cb31db431c5df938b612f394ecc561854c41c1054b1da716edf4ceb81
+2026-12-12T20:34:32+00:00 CONTROL universo {'c1': 1, 'c2': 6, 'serv': 2, 'p_c2': 3, 'cust': 210}
+2026-12-12T20:34:32+00:00 Módulos iguales al cierre True
+2026-12-12T20:34:32+00:00 Observaciones.jsonl 4f38f9e19ce60aa8c02a01cf1db276896c57a99d4aabd12303744063dae064bc
+2026-12-12T20:34:32+00:00 Preparacion.json dd1d8724913f5dfc821d2ebee0b2202f5fd6ccba3fdf3408580012092d5a54e9
+2026-12-12T20:34:32+00:00 Bloques.sha256 9003917affe330af5d6677a7a5d96f48dd9adb9fef959eac26b206d77e7fded0
+2026-12-12T20:34:33+00:00 Eliminado contenedor temporal inv6607-664d204dc285-python
+2026-12-12T20:34:33+00:00 Eliminado contenedor temporal inv6607-664d204dc285

@@ -1,0 +1,34 @@
+2026-12-12T18:00:57+00:00 Fuentes verificadas
+2026-12-12T18:00:57+00:00 Predicciones previas SHA256 3eca93375a5cfd16d6fdf7e52029b0eb900cc8ab80004f659bde92ecdb592ee5
+2026-12-12T18:00:57+00:00 Inicio inv5403-850735d837b8 PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d
+2026-12-12T18:01:02+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv5403
+2026-12-12T18:01:20+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T18:01:20+00:00 Módulos iguales respecto al laboratorio revisado
+2026-12-12T18:01:22+00:00 Estados pendientes 0 SHA256 listado módulos d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545 contadores I/U/D antes {'inv5403': '174753|5223|37'}
+2026-12-12T18:01:23+00:00 Cliente sin red exterior, sistema de archivos RO, tmpfs, sin configuración ni volúmenes de datos de referencia
+2026-12-12T18:01:23+00:00 Huella del código 5f3067a81fc89a981a233a413dd16947566051a6d977dab2f8d18ebf42722bad 32c489ce5a088f2d467d8c7223c78f7f8274d7f68139405be135e7f9f8e0995e
+2026-12-12T18:01:34+00:00 CONTROL Sesiones [('inv5403', 'ensayo', 'off', 'off'), ('inv5403', 'lector', 'off', 'on')]
+2026-12-12T18:01:34+00:00 CONTROL Registro listo 20.0+e-20261202 3.12.3 1
+2026-12-12T18:01:34+00:00 CONTROL Plantilla {'normal': [230, 136], 'cero': [231, 137], 'testigo': [232, 138]} uid 95
+2026-12-12T18:01:34+00:00 Traceback (most recent call last):
+2026-12-12T18:01:34+00:00   File "<stdin>", line 61, in <module>
+2026-12-12T18:01:34+00:00   File "/opt/odoo/odoo/sql_db.py", line 335, in __exit__
+2026-12-12T18:01:34+00:00   File "/opt/odoo/odoo/sql_db.py", line 567, in commit
+2026-12-12T18:01:34+00:00   File "/opt/odoo/odoo/tools/misc.py", line 1143, in run
+2026-12-12T18:01:34+00:00   File "/opt/odoo/odoo/addons/bus/models/bus.py", line 162, in notify
+2026-12-12T18:01:34+00:00   File "/opt/odoo/odoo/sql_db.py", line 815, in cursor
+2026-12-12T18:01:34+00:00   File "/opt/odoo/odoo/tools/func.py", line 67, in locked
+2026-12-12T18:01:34+00:00   File "/opt/odoo/odoo/sql_db.py", line 714, in borrow
+2026-12-12T18:01:34+00:00   File "/usr/lib/python3/dist-packages/psycopg2/__init__.py", line 122, in connect
+2026-12-12T18:01:34+00:00 psycopg2.OperationalError: connection to server at "127.0.0.1", port 5432 failed: FATAL:  pg_hba.conf rejects connection for host "127.0.0.1", user "ensayo", database "postgres", no encryption
+2026-12-12T18:01:34+00:00 fallo            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-12T18:01:34+00:00 fallo   File "/opt/odoo/odoo/sql_db.py", line 714, in borrow
+2026-12-12T18:01:34+00:00 fallo     result = psycopg2.connect(
+2026-12-12T18:01:34+00:00 fallo              ^^^^^^^^^^^^^^^^^
+2026-12-12T18:01:34+00:00 fallo   File "/usr/lib/python3/dist-packages/psycopg2/__init__.py", line 122, in connect
+2026-12-12T18:01:34+00:00 fallo     conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+2026-12-12T18:01:34+00:00 fallo            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-12T18:01:34+00:00 fallo psycopg2.OperationalError: connection to server at "127.0.0.1", port 5432 failed: FATAL:  pg_hba.conf rejects connection for host "127.0.0.1", user "ensayo", database "postgres", no encryption
+2026-12-12T18:01:34+00:00 fallo 
+2026-12-12T18:01:34+00:00 Eliminado contenedor temporal inv5403-850735d837b8-python
+2026-12-12T18:01:35+00:00 Eliminado contenedor temporal inv5403-850735d837b8

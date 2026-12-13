@@ -1,0 +1,33 @@
+{
+ "P3": {
+  "de_ellos_heredados_por_delegacion": 242,
+  "resto": [],
+  "solo_persistido": 242
+ },
+ "P4": {
+  "campos": [
+   [
+    "spreadsheet.mixin",
+    "spreadsheet_image_ids",
+    true
+   ]
+  ],
+  "modelo_abstracto": [
+   true
+  ],
+  "tabla_existe": false
+ },
+ "P5": {
+  "tablas_compartidas_por_varios_modelos": {
+   "ir_actions": [
+    "ir.actions.act_window_close",
+    "ir.actions.actions"
+   ]
+  }
+ },
+ "P7": {
+  "coinciden_con_inherits_del_registro": true,
+  "filas_con_campo_padre": 12,
+  "filas_sin_campo_padre": 544
+ }
+}

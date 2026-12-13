@@ -1,0 +1,3 @@
+ab74acfe7b1e22f117d89360b879a4ab91f83cd9ceb79181dafb321faf0faa46  addons/sale/models/res_company.py
+e08e3cdec2910f4308319a5b63c6d0f13212fa5a1632919caef93754f0c8666b  addons/sale/models/sale_order.py
+af7fc70b9b9f8447c8461243f37e363a400397c988f54b7f9fc8fcfc3a1f30a4  addons/sale/models/sale_order_line.py

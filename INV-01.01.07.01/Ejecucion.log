@@ -1,0 +1,48 @@
+2026-12-12T21:21:40+00:00 Protocolo y código coinciden con Congelado.sha256
+2026-12-12T21:21:41+00:00 Fuentes verificadas
+2026-12-12T21:21:41+00:00 Inicio inv0701-d736d782df8b PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d serie
+2026-12-12T21:21:45+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv0701
+2026-12-12T21:22:02+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T21:22:02+00:00 Módulos iguales al laboratorio revisado d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545
+2026-12-12T21:22:03+00:00 Cliente sin red exterior, sistema de archivos RO
+2026-12-12T21:22:03+00:00 Huella del código 848699472fa00391f3f87183d47c47ea6f2b3c99cc96329e1078df81f0691619 1cfc508578c89ac1872990de3e10e03223b126d2d912077c2412f5153ee6f4c4
+2026-12-12T21:22:12+00:00 Traceback (most recent call last):
+2026-12-12T21:22:12+00:00   File "<stdin>", line 31, in <module>
+2026-12-12T21:22:12+00:00   File "<stdin>", line 17, in q
+2026-12-12T21:22:12+00:00 psycopg2.errors.UndefinedColumn: column "modules" does not exist
+2026-12-12T21:22:12+00:00 fallo markdown2 is not installed, markdown will not be rendered
+2026-12-12T21:22:12+00:00 fallo The library 'markdown2' is missing, cannot render markdown elements.
+2026-12-12T21:22:12+00:00 fallo Traceback (most recent call last):
+2026-12-12T21:22:12+00:00 fallo   File "<stdin>", line 31, in <module>
+2026-12-12T21:22:12+00:00 fallo   File "<stdin>", line 17, in q
+2026-12-12T21:22:12+00:00 fallo psycopg2.errors.UndefinedColumn: column "modules" does not exist
+2026-12-12T21:22:12+00:00 fallo LINE 1: ...on,relation_table,column1,column2,on_delete,store,modules,st...
+2026-12-12T21:22:12+00:00 fallo                                                              ^
+2026-12-12T21:22:12+00:00 fallo HINT:  Perhaps you meant to reference the column "ir_model_fields.model".
+2026-12-12T21:22:12+00:00 fallo 
+2026-12-12T21:22:12+00:00 Eliminado contenedor temporal inv0701-d736d782df8b-python
+2026-12-12T21:22:13+00:00 Eliminado contenedor temporal inv0701-d736d782df8b
+2026-12-12T21:22:45+00:00 Protocolo y código coinciden con Congelado.sha256
+2026-12-12T21:22:46+00:00 Fuentes verificadas
+2026-12-12T21:22:46+00:00 Inicio inv0701-f2c275edf496 PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d serie
+2026-12-12T21:22:50+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv0701
+2026-12-12T21:23:05+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T21:23:07+00:00 Módulos iguales al laboratorio revisado d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545
+2026-12-12T21:23:07+00:00 Cliente sin red exterior, sistema de archivos RO
+2026-12-12T21:23:07+00:00 Huella del código f8bc9b312dba269a4f51c450e3f2676cacc2d58b86f58841088c8c0b4fe62343 1cfc508578c89ac1872990de3e10e03223b126d2d912077c2412f5153ee6f4c4
+2026-12-12T21:23:17+00:00 Módulos iguales al cierre True
+2026-12-12T21:23:17+00:00 Extraccion_1.json cd42086cd5ddf1dc822bd161648287531692f3de3ccee2bc5df92425f230bb4a 2706798
+2026-12-12T21:23:18+00:00 Eliminado contenedor temporal inv0701-f2c275edf496-python
+2026-12-12T21:23:19+00:00 Eliminado contenedor temporal inv0701-f2c275edf496
+2026-12-12T21:27:01+00:00 Protocolo y código coinciden con Congelado.sha256
+2026-12-12T21:27:02+00:00 Fuentes verificadas
+2026-12-12T21:27:02+00:00 Inicio inv0701-fb23e822ed2d PG sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd Odoo sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d serie
+2026-12-12T21:27:05+00:00 PostgreSQL aislado 17.12 (Debian 17.12-1.pgdg12+1) 127.0.0.1 inv0701
+2026-12-12T21:27:25+00:00 Copia lógica completada sin archivo intermedio ni filestore
+2026-12-12T21:27:26+00:00 Módulos iguales al laboratorio revisado d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545
+2026-12-12T21:27:27+00:00 Cliente sin red exterior, sistema de archivos RO
+2026-12-12T21:27:27+00:00 Huella del código f8bc9b312dba269a4f51c450e3f2676cacc2d58b86f58841088c8c0b4fe62343 1cfc508578c89ac1872990de3e10e03223b126d2d912077c2412f5153ee6f4c4
+2026-12-12T21:27:37+00:00 Módulos iguales al cierre True
+2026-12-12T21:27:37+00:00 Extraccion_2.json cd42086cd5ddf1dc822bd161648287531692f3de3ccee2bc5df92425f230bb4a 2706798
+2026-12-12T21:27:37+00:00 Eliminado contenedor temporal inv0701-fb23e822ed2d-python
+2026-12-12T21:27:38+00:00 Eliminado contenedor temporal inv0701-fb23e822ed2d

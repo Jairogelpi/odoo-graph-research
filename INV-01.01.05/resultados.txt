@@ -1,0 +1,14 @@
+cpython 3.12.3
+bases A
+MRO Modelo A object
+bases E D C B A
+MRO Modelo E D C B A object
+False True E+ D+ C+ B+ A B- C- D- E-
+True True E:fin
+bases C E D B A
+MRO Modelo C E D B A object
+True True C+ E:fin C-
+bases Izquierda Derecha
+MRO Diamante Izquierda Derecha Raiz object
+TypeError Cannot create a consistent method resolution order (MRO) for bases Izquierda, Derecha
+OK

@@ -1,0 +1,1612 @@
+{
+  "version": "20.0+e-20261202",
+  "python": "3.12.3",
+  "sesiones": {
+    "inv604a": [
+      "inv604a",
+      "lector",
+      "on",
+      "off"
+    ],
+    "inv604b": [
+      "inv604b",
+      "lector",
+      "on",
+      "off"
+    ]
+  },
+  "instalados": {
+    "account": "20.0.1.6",
+    "account_accountant": "20.0.1.1",
+    "account_asset": "20.0.1.0",
+    "account_bank_statement_extract": "20.0.1.0",
+    "account_bank_statement_import": "20.0.1.0",
+    "account_bank_statement_import_camt": "20.0.1.0",
+    "account_bank_statement_import_csv": "20.0.1.0",
+    "account_bank_statement_import_ofx": "20.0.1.0",
+    "account_base_import": "20.0.1.0",
+    "account_edi_ubl_cii": "20.0.1.0",
+    "account_extract": "20.0.1.0",
+    "account_fiscal_categories": "20.0.1.0",
+    "account_followup": "20.0.1.1",
+    "account_invoice_extract": "20.0.1.0",
+    "account_invoice_extract_purchase": "20.0.1.0",
+    "account_loans": "20.0.1.0",
+    "account_loans_extract": "20.0.1.0",
+    "account_online_synchronization": "20.0.1.0",
+    "account_payment": "20.0.2.0",
+    "account_qr_code_sepa": "20.0.0.1",
+    "account_reports": "20.0.1.0",
+    "account_reports_spreadsheet": "20.0.1.0",
+    "accountant": "20.0.1.1",
+    "ai": "20.0.1.0",
+    "ai_account": "20.0.1.0",
+    "ai_account_reports": "20.0.1.0",
+    "ai_agentic": "20.0.1.0",
+    "ai_artifact": "20.0.1.0",
+    "ai_auto_install": "20.0.1.0",
+    "ai_calendar": "20.0.1.0",
+    "ai_crm": "20.0.1.0",
+    "ai_fields": "20.0.0.1",
+    "ai_mcp": "20.0.1.0",
+    "ai_portal": "20.0.1.0",
+    "ai_product": "20.0.1.0",
+    "ai_purchase": "20.0.1.0",
+    "ai_sale": "20.0.1.0",
+    "ai_sale_margin": "20.0.1.0",
+    "ai_sale_stock": "20.0.1.0",
+    "ai_server_actions": "20.0.0.1",
+    "ai_stock": "20.0.1.0",
+    "analytic": "20.0.1.2",
+    "analytic_enterprise": "20.0.0.1",
+    "api_doc": "20.0.1.0",
+    "attachment_indexation": "20.0.2.1",
+    "auth_passkey": "20.0.1.1",
+    "auth_passkey_portal": "20.0.1.0",
+    "auth_signup": "20.0.1.0",
+    "auth_totp": "20.0.1.0",
+    "auth_totp_mail": "20.0.1.0",
+    "auth_totp_portal": "20.0.1.0",
+    "barcodes": "20.0.2.0",
+    "barcodes_gs1_nomenclature": "20.0.1.0",
+    "base": "20.0.1.3",
+    "base_address_extended": "20.0.1.1",
+    "base_automation": "20.0.1.0",
+    "base_automation_hr": "20.0.1.0",
+    "base_import": "20.0.2.0",
+    "base_import_module": "20.0.1.0",
+    "base_install_request": "20.0.1.0",
+    "base_report_wkhtmltox": "20.0.1.0",
+    "base_setup": "20.0.1.0",
+    "bus": "20.0.1.0",
+    "calendar": "20.0.1.1",
+    "calendar_sms": "20.0.1.1",
+    "contacts": "20.0.1.0",
+    "contacts_enterprise": "20.0.1.0",
+    "crm": "20.0.1.9",
+    "crm_enterprise": "20.0.1.0",
+    "crm_iap_enrich": "20.0.1.1",
+    "crm_iap_mine": "20.0.1.2",
+    "crm_mail_plugin": "20.0.1.0",
+    "crm_sms": "20.0.1.1",
+    "currency_rate_live": "20.0.1.0",
+    "digest": "20.0.1.1",
+    "digest_enterprise": "20.0.1.0",
+    "google_gmail": "20.0.1.2",
+    "hr": "20.0.1.1",
+    "hr_calendar": "20.0.1.0",
+    "hr_gantt": "20.0.1.0",
+    "hr_mobile": "20.0.1.0",
+    "hr_skills": "20.0.1.0",
+    "html_editor": "20.0.1.0",
+    "http_routing": "20.0.1.0",
+    "iap": "20.0.1.1",
+    "iap_crm": "20.0.1.0",
+    "iap_extract": "20.0.1.0",
+    "iap_mail": "20.0.1.0",
+    "inv00_lab": "20.0.0.7.0",
+    "mail": "20.0.1.19",
+    "mail_bot": "20.0.1.2",
+    "mail_bot_hr": "20.0.1.0",
+    "mail_enterprise": "20.0.1.0",
+    "mail_mobile": "20.0.1.1",
+    "mail_plugin": "20.0.1.0",
+    "microsoft_outlook": "20.0.1.1",
+    "mrp": "20.0.2.0",
+    "mrp_account": "20.0.1.0",
+    "mrp_account_enterprise": "20.0.1.0",
+    "mrp_accountant": "20.0.1.0",
+    "mrp_workorder": "20.0.1.0",
+    "mrp_workorder_hr_account": "20.0.1.0",
+    "mysubscription": "20.0.1.0",
+    "odoograph_capture_lab": "20.0.1.0.0",
+    "odoograph_causal_lab": "20.0.1.1.0",
+    "odoograph_explorer": "20.0.1.0.0",
+    "onboarding": "20.0.1.2",
+    "partner_autocomplete": "20.0.1.1",
+    "payment": "20.0.2.0",
+    "phone_validation": "20.0.2.1",
+    "portal": "20.0.1.0",
+    "portal_discuss": "20.0.1.0",
+    "privacy_lookup": "20.0.1.0",
+    "product": "20.0.1.2",
+    "product_barcodelookup": "20.0.1.0",
+    "purchase": "20.0.1.2",
+    "purchase_accountant": "20.0.1.0",
+    "purchase_edi_ubl_bis3": "20.0.1.0",
+    "purchase_mrp": "20.0.1.0",
+    "purchase_stock": "20.0.1.2",
+    "quality": "20.0.1.0",
+    "resource": "20.0.1.1",
+    "resource_mail": "20.0.1.0",
+    "rpc": "20.0.1.0",
+    "sale": "20.0.1.2",
+    "sale_account_accountant": "20.0.1.0",
+    "sale_crm": "20.0.1.0",
+    "sale_edi_ubl": "20.0.1.0",
+    "sale_enterprise": "20.0.1.0",
+    "sale_management": "20.0.1.0",
+    "sale_margin": "20.0.1.0",
+    "sale_mrp": "20.0.1.0",
+    "sale_pdf_quote_builder": "20.0.1.0",
+    "sale_purchase": "20.0.1.0",
+    "sale_purchase_stock": "20.0.1.0",
+    "sale_sms": "20.0.1.0",
+    "sale_stock": "20.0.1.0",
+    "sale_stock_margin": "20.0.1.0",
+    "sales_team": "20.0.1.1",
+    "sms": "20.0.3.0",
+    "spreadsheet": "20.0.1.0",
+    "spreadsheet_account": "20.0.1.0",
+    "spreadsheet_dashboard": "20.0.1.0",
+    "spreadsheet_dashboard_account": "20.0.1.0",
+    "spreadsheet_dashboard_account_accountant": "20.0.1.0",
+    "spreadsheet_dashboard_crm": "20.0.1.0",
+    "spreadsheet_dashboard_edition": "20.0.1.0",
+    "spreadsheet_dashboard_mrp_account": "20.0.1.0",
+    "spreadsheet_dashboard_purchase_stock": "20.0.1.0",
+    "spreadsheet_dashboard_sale": "20.0.1.0",
+    "spreadsheet_dashboard_stock": "20.0.1.0",
+    "spreadsheet_dashboard_stock_account": "20.0.1.0",
+    "spreadsheet_edition": "20.0.1.0",
+    "spreadsheet_edition_account": "20.0.1.0",
+    "spreadsheet_sale_management": "20.0.1.0",
+    "stock": "20.0.1.1",
+    "stock_account": "20.0.1.1",
+    "stock_accountant": "20.0.1.0",
+    "stock_barcode": "20.0.1.0",
+    "stock_barcode_mrp": "20.0.1.0",
+    "stock_enterprise": "20.0.1.0",
+    "stock_sms": "20.0.1.0",
+    "uom": "20.0.1.0",
+    "utm": "20.0.1.2",
+    "web": "20.0.1.0",
+    "web_cohort": "20.0.1.0",
+    "web_enterprise": "20.0.1.0",
+    "web_gantt": "20.0.2.0",
+    "web_grid": "20.0.0.1",
+    "web_hierarchy": "20.0.1.0",
+    "web_map": "20.0.1.0",
+    "web_mobile": "20.0.1.0",
+    "web_studio": "20.0.1.0",
+    "web_studio_ai_fields": "20.0.0.1",
+    "web_tour": "20.0.1.0",
+    "web_unsplash": "20.0.1.1"
+  },
+  "A_antes_de_B": {
+    "base": "inv604a",
+    "ready": true,
+    "loaded": true,
+    "modelo_preparado": true,
+    "inicializados": 176,
+    "campos": {
+      "name": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                64,
+                71
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_textual.Char",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "name",
+              "type": "char",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "required": true,
+                "copy": false,
+                "readonly": false,
+                "index": "trigram",
+                "default": {
+                  "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+                  "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+                  "linea": 70,
+                  "firma": "(s)"
+                },
+                "string": "Order Reference"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_textual.Char",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "local"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "name",
+          "type": "char",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ],
+          "_args__": {
+            "required": true,
+            "copy": false,
+            "readonly": false,
+            "index": "trigram",
+            "default": {
+              "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+              "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+              "linea": 70,
+              "firma": "(s)"
+            },
+            "string": "Order Reference"
+          },
+          "_base_fields__": [],
+          "_shareable": true,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_textual.Char",
+        "propiedades": {
+          "string": "Order Reference",
+          "required": true,
+          "readonly": false,
+          "copy": false,
+          "index": "trigram",
+          "default": {
+            "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea": 70,
+            "firma": "(s)"
+          }
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_textual.Char",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "local",
+          "_base_fields__": "odoo.orm.fields.Field",
+          "_shareable": "odoo.orm.fields.Field",
+          "_setup_done": "local",
+          "string": "local",
+          "required": "local",
+          "readonly": "local",
+          "copy": "local",
+          "index": "local",
+          "default": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": false,
+        "local_identico": null,
+        "es_declaracion": [
+          true
+        ],
+        "bases_son_declaraciones": [],
+        "clave_en_cache": false,
+        "cache_es_efectivo": false,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ],
+        "misma_funcion_default": [
+          true
+        ]
+      },
+      "expected_date": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                457,
+                463
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_temporal.Datetime",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "expected_date",
+              "type": "datetime",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "compute": "_compute_expected_date",
+                "store": false,
+                "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines.",
+                "string": "Expected Date"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_temporal.Datetime",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          },
+          {
+            "clase": "odoo.addons.sale_stock.models.sale_order.SaleOrder",
+            "mro": 6,
+            "modulo": "sale_stock",
+            "archivo": "/opt/odoo/odoo/addons/sale_stock/models/sale_order.py",
+            "linea_clase": 16,
+            "lineas": [
+              [
+                41,
+                44
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_temporal.Datetime",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "expected_date",
+              "type": "datetime",
+              "_module": "sale_stock",
+              "_modules": [
+                "sale_stock"
+              ],
+              "_args__": {
+                "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines in case of Service products. In case of shipping, the shipping policy of the order will be taken into account to either use the minimum or maximum lead time of the order lines."
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_temporal.Datetime",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "expected_date",
+          "type": "datetime",
+          "_module": "sale_stock",
+          "_modules": [
+            "sale",
+            "sale_stock"
+          ],
+          "_args__": null,
+          "_base_fields__": [],
+          "_shareable": true,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_temporal.Datetime",
+        "propiedades": {
+          "string": "Expected Date",
+          "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines in case of Service products. In case of shipping, the shipping policy of the order will be taken into account to either use the minimum or maximum lead time of the order lines.",
+          "compute": "_compute_expected_date",
+          "store": false,
+          "readonly": true
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_temporal.Datetime",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "odoo.orm.fields.Field",
+          "_base_fields__": "odoo.orm.fields.Field",
+          "_shareable": "odoo.orm.fields.Field",
+          "_setup_done": "local",
+          "string": "local",
+          "help": "local",
+          "compute": "local",
+          "store": "local",
+          "readonly": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": true,
+        "local_identico": true,
+        "es_declaracion": [
+          false,
+          false
+        ],
+        "bases_son_declaraciones": [],
+        "clave_en_cache": true,
+        "cache_es_efectivo": true,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ]
+      },
+      "show_sol_numbers": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                379,
+                379
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_misc.Boolean",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "show_sol_numbers",
+              "type": "boolean",
+              "_module": "sale",
+              "_modules": [],
+              "_args__": {
+                "related": "company_id.show_sol_numbers"
+              },
+              "_base_fields__": [],
+              "_shareable": false,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_misc.Boolean",
+              "_module": "local",
+              "_modules": "odoo.orm.fields.Field",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "local",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "show_sol_numbers",
+          "type": "boolean",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ],
+          "_args__": null,
+          "_base_fields__": [
+            "sale.order.show_sol_numbers"
+          ],
+          "_shareable": false,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_misc.Boolean",
+        "propiedades": {
+          "related": "company_id.show_sol_numbers",
+          "related_field": "res.company.show_sol_numbers",
+          "string": "Line Numbers",
+          "help": "Display line numbers on Sales Orders.",
+          "readonly": true,
+          "store": false
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_misc.Boolean",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "odoo.orm.fields.Field",
+          "_base_fields__": "local",
+          "_shareable": "local",
+          "_setup_done": "local",
+          "related": "local",
+          "related_field": "local",
+          "string": "local",
+          "help": "local",
+          "readonly": "local",
+          "store": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": true,
+        "local_identico": true,
+        "es_declaracion": [
+          false
+        ],
+        "bases_son_declaraciones": [
+          [
+            true
+          ]
+        ],
+        "clave_en_cache": false,
+        "cache_es_efectivo": false,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ],
+        "destino_identico": true,
+        "destino": {
+          "name": "show_sol_numbers",
+          "model_name": "res.company",
+          "string": "Line Numbers",
+          "help": "Display line numbers on Sales Orders.",
+          "type": "boolean",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ]
+        },
+        "declaraciones_destino": [
+          {
+            "clase": "odoo.addons.sale.models.res_company.ResCompany",
+            "mro": 8,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/res_company.py",
+            "linea_clase": 12,
+            "lineas": [
+              [
+                77,
+                79
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_misc.Boolean",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "res.company",
+              "name": "show_sol_numbers",
+              "type": "boolean",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "help": "Display line numbers on Sales Orders.",
+                "string": "Line Numbers"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_misc.Boolean",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "local"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "B": {
+    "base": "inv604b",
+    "ready": true,
+    "loaded": true,
+    "modelo_preparado": true,
+    "inicializados": 176,
+    "campos": {
+      "name": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                64,
+                71
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_textual.Char",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "name",
+              "type": "char",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "required": true,
+                "copy": false,
+                "readonly": false,
+                "index": "trigram",
+                "default": {
+                  "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+                  "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+                  "linea": 70,
+                  "firma": "(s)"
+                },
+                "string": "Order Reference"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_textual.Char",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "local"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "name",
+          "type": "char",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ],
+          "_args__": {
+            "required": true,
+            "copy": false,
+            "readonly": false,
+            "index": "trigram",
+            "default": {
+              "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+              "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+              "linea": 70,
+              "firma": "(s)"
+            },
+            "string": "Order Reference"
+          },
+          "_base_fields__": [],
+          "_shareable": true,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_textual.Char",
+        "propiedades": {
+          "string": "Order Reference",
+          "required": true,
+          "readonly": false,
+          "copy": false,
+          "index": "trigram",
+          "default": {
+            "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea": 70,
+            "firma": "(s)"
+          }
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_textual.Char",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "local",
+          "_base_fields__": "odoo.orm.fields.Field",
+          "_shareable": "odoo.orm.fields.Field",
+          "_setup_done": "local",
+          "string": "local",
+          "required": "local",
+          "readonly": "local",
+          "copy": "local",
+          "index": "local",
+          "default": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": false,
+        "local_identico": null,
+        "es_declaracion": [
+          true
+        ],
+        "bases_son_declaraciones": [],
+        "clave_en_cache": false,
+        "cache_es_efectivo": false,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ],
+        "misma_funcion_default": [
+          true
+        ]
+      },
+      "expected_date": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                457,
+                463
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_temporal.Datetime",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "expected_date",
+              "type": "datetime",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "compute": "_compute_expected_date",
+                "store": false,
+                "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines.",
+                "string": "Expected Date"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_temporal.Datetime",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          },
+          {
+            "clase": "odoo.addons.sale_stock.models.sale_order.SaleOrder",
+            "mro": 6,
+            "modulo": "sale_stock",
+            "archivo": "/opt/odoo/odoo/addons/sale_stock/models/sale_order.py",
+            "linea_clase": 16,
+            "lineas": [
+              [
+                41,
+                44
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_temporal.Datetime",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "expected_date",
+              "type": "datetime",
+              "_module": "sale_stock",
+              "_modules": [
+                "sale_stock"
+              ],
+              "_args__": {
+                "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines in case of Service products. In case of shipping, the shipping policy of the order will be taken into account to either use the minimum or maximum lead time of the order lines."
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_temporal.Datetime",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "expected_date",
+          "type": "datetime",
+          "_module": "sale_stock",
+          "_modules": [
+            "sale",
+            "sale_stock"
+          ],
+          "_args__": null,
+          "_base_fields__": [],
+          "_shareable": true,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_temporal.Datetime",
+        "propiedades": {
+          "string": "Expected Date",
+          "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines in case of Service products. In case of shipping, the shipping policy of the order will be taken into account to either use the minimum or maximum lead time of the order lines.",
+          "compute": "_compute_expected_date",
+          "store": false,
+          "readonly": true
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_temporal.Datetime",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "odoo.orm.fields.Field",
+          "_base_fields__": "odoo.orm.fields.Field",
+          "_shareable": "odoo.orm.fields.Field",
+          "_setup_done": "local",
+          "string": "local",
+          "help": "local",
+          "compute": "local",
+          "store": "local",
+          "readonly": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": true,
+        "local_identico": true,
+        "es_declaracion": [
+          false,
+          false
+        ],
+        "bases_son_declaraciones": [],
+        "clave_en_cache": true,
+        "cache_es_efectivo": true,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ]
+      },
+      "show_sol_numbers": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                379,
+                379
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_misc.Boolean",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "show_sol_numbers",
+              "type": "boolean",
+              "_module": "sale",
+              "_modules": [],
+              "_args__": {
+                "related": "company_id.show_sol_numbers"
+              },
+              "_base_fields__": [],
+              "_shareable": false,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_misc.Boolean",
+              "_module": "local",
+              "_modules": "odoo.orm.fields.Field",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "local",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "show_sol_numbers",
+          "type": "boolean",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ],
+          "_args__": null,
+          "_base_fields__": [
+            "sale.order.show_sol_numbers"
+          ],
+          "_shareable": false,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_misc.Boolean",
+        "propiedades": {
+          "related": "company_id.show_sol_numbers",
+          "related_field": "res.company.show_sol_numbers",
+          "string": "Line Numbers",
+          "help": "Display line numbers on Sales Orders.",
+          "readonly": true,
+          "store": false
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_misc.Boolean",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "odoo.orm.fields.Field",
+          "_base_fields__": "local",
+          "_shareable": "local",
+          "_setup_done": "local",
+          "related": "local",
+          "related_field": "local",
+          "string": "local",
+          "help": "local",
+          "readonly": "local",
+          "store": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": true,
+        "local_identico": true,
+        "es_declaracion": [
+          false
+        ],
+        "bases_son_declaraciones": [
+          [
+            true
+          ]
+        ],
+        "clave_en_cache": false,
+        "cache_es_efectivo": false,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ],
+        "destino_identico": true,
+        "destino": {
+          "name": "show_sol_numbers",
+          "model_name": "res.company",
+          "string": "Line Numbers",
+          "help": "Display line numbers on Sales Orders.",
+          "type": "boolean",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ]
+        },
+        "declaraciones_destino": [
+          {
+            "clase": "odoo.addons.sale.models.res_company.ResCompany",
+            "mro": 8,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/res_company.py",
+            "linea_clase": 12,
+            "lineas": [
+              [
+                77,
+                79
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_misc.Boolean",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "res.company",
+              "name": "show_sol_numbers",
+              "type": "boolean",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "help": "Display line numbers on Sales Orders.",
+                "string": "Line Numbers"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_misc.Boolean",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "local"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "A_despues_de_B": {
+    "base": "inv604a",
+    "ready": true,
+    "loaded": true,
+    "modelo_preparado": true,
+    "inicializados": 176,
+    "campos": {
+      "name": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                64,
+                71
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_textual.Char",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "name",
+              "type": "char",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "required": true,
+                "copy": false,
+                "readonly": false,
+                "index": "trigram",
+                "default": {
+                  "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+                  "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+                  "linea": 70,
+                  "firma": "(s)"
+                },
+                "string": "Order Reference"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_textual.Char",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "local"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "name",
+          "type": "char",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ],
+          "_args__": {
+            "required": true,
+            "copy": false,
+            "readonly": false,
+            "index": "trigram",
+            "default": {
+              "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+              "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+              "linea": 70,
+              "firma": "(s)"
+            },
+            "string": "Order Reference"
+          },
+          "_base_fields__": [],
+          "_shareable": true,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_textual.Char",
+        "propiedades": {
+          "string": "Order Reference",
+          "required": true,
+          "readonly": false,
+          "copy": false,
+          "index": "trigram",
+          "default": {
+            "funcion": "odoo.addons.sale.models.sale_order.SaleOrder.<lambda>",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea": 70,
+            "firma": "(s)"
+          }
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_textual.Char",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "local",
+          "_base_fields__": "odoo.orm.fields.Field",
+          "_shareable": "odoo.orm.fields.Field",
+          "_setup_done": "local",
+          "string": "local",
+          "required": "local",
+          "readonly": "local",
+          "copy": "local",
+          "index": "local",
+          "default": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": false,
+        "local_identico": null,
+        "es_declaracion": [
+          true
+        ],
+        "bases_son_declaraciones": [],
+        "clave_en_cache": false,
+        "cache_es_efectivo": false,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ],
+        "misma_funcion_default": [
+          true
+        ]
+      },
+      "expected_date": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                457,
+                463
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_temporal.Datetime",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "expected_date",
+              "type": "datetime",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "compute": "_compute_expected_date",
+                "store": false,
+                "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines.",
+                "string": "Expected Date"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_temporal.Datetime",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          },
+          {
+            "clase": "odoo.addons.sale_stock.models.sale_order.SaleOrder",
+            "mro": 6,
+            "modulo": "sale_stock",
+            "archivo": "/opt/odoo/odoo/addons/sale_stock/models/sale_order.py",
+            "linea_clase": 16,
+            "lineas": [
+              [
+                41,
+                44
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_temporal.Datetime",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "expected_date",
+              "type": "datetime",
+              "_module": "sale_stock",
+              "_modules": [
+                "sale_stock"
+              ],
+              "_args__": {
+                "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines in case of Service products. In case of shipping, the shipping policy of the order will be taken into account to either use the minimum or maximum lead time of the order lines."
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_temporal.Datetime",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "expected_date",
+          "type": "datetime",
+          "_module": "sale_stock",
+          "_modules": [
+            "sale",
+            "sale_stock"
+          ],
+          "_args__": null,
+          "_base_fields__": [],
+          "_shareable": true,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_temporal.Datetime",
+        "propiedades": {
+          "string": "Expected Date",
+          "help": "Delivery date you can promise to the customer, computed from the minimum lead time of the order lines in case of Service products. In case of shipping, the shipping policy of the order will be taken into account to either use the minimum or maximum lead time of the order lines.",
+          "compute": "_compute_expected_date",
+          "store": false,
+          "readonly": true
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_temporal.Datetime",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "odoo.orm.fields.Field",
+          "_base_fields__": "odoo.orm.fields.Field",
+          "_shareable": "odoo.orm.fields.Field",
+          "_setup_done": "local",
+          "string": "local",
+          "help": "local",
+          "compute": "local",
+          "store": "local",
+          "readonly": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": true,
+        "local_identico": true,
+        "es_declaracion": [
+          false,
+          false
+        ],
+        "bases_son_declaraciones": [],
+        "clave_en_cache": true,
+        "cache_es_efectivo": true,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ]
+      },
+      "show_sol_numbers": {
+        "declaraciones": [
+          {
+            "clase": "odoo.addons.sale.models.sale_order.SaleOrder",
+            "mro": 13,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/sale_order.py",
+            "linea_clase": 34,
+            "lineas": [
+              [
+                379,
+                379
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_misc.Boolean",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "sale.order",
+              "name": "show_sol_numbers",
+              "type": "boolean",
+              "_module": "sale",
+              "_modules": [],
+              "_args__": {
+                "related": "company_id.show_sol_numbers"
+              },
+              "_base_fields__": [],
+              "_shareable": false,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_misc.Boolean",
+              "_module": "local",
+              "_modules": "odoo.orm.fields.Field",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "local",
+              "_setup_done": "odoo.orm.fields.Field"
+            }
+          }
+        ],
+        "efectivo": {
+          "model_name": "sale.order",
+          "name": "show_sol_numbers",
+          "type": "boolean",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ],
+          "_args__": null,
+          "_base_fields__": [
+            "sale.order.show_sol_numbers"
+          ],
+          "_shareable": false,
+          "_setup_done": true
+        },
+        "tipo_python": "odoo.orm.fields_misc.Boolean",
+        "propiedades": {
+          "related": "company_id.show_sol_numbers",
+          "related_field": "res.company.show_sol_numbers",
+          "string": "Line Numbers",
+          "help": "Display line numbers on Sales Orders.",
+          "readonly": true,
+          "store": false
+        },
+        "origen_atributo": {
+          "model_name": "local",
+          "name": "local",
+          "type": "odoo.orm.fields_misc.Boolean",
+          "_module": "local",
+          "_modules": "local",
+          "_args__": "odoo.orm.fields.Field",
+          "_base_fields__": "local",
+          "_shareable": "local",
+          "_setup_done": "local",
+          "related": "local",
+          "related_field": "local",
+          "string": "local",
+          "help": "local",
+          "readonly": "local",
+          "store": "local"
+        },
+        "en_fields": true,
+        "en_fields_interno": true,
+        "mismo_en_mapas": true,
+        "descriptor_estatico_identico": true,
+        "local_en_modelo": true,
+        "local_identico": true,
+        "es_declaracion": [
+          false
+        ],
+        "bases_son_declaraciones": [
+          [
+            true
+          ]
+        ],
+        "clave_en_cache": false,
+        "cache_es_efectivo": false,
+        "ajustes_registro_actuales": [
+          false,
+          false
+        ],
+        "destino_identico": true,
+        "destino": {
+          "name": "show_sol_numbers",
+          "model_name": "res.company",
+          "string": "Line Numbers",
+          "help": "Display line numbers on Sales Orders.",
+          "type": "boolean",
+          "_module": "sale",
+          "_modules": [
+            "sale"
+          ]
+        },
+        "declaraciones_destino": [
+          {
+            "clase": "odoo.addons.sale.models.res_company.ResCompany",
+            "mro": 8,
+            "modulo": "sale",
+            "archivo": "/opt/odoo/odoo/addons/sale/models/res_company.py",
+            "linea_clase": 12,
+            "lineas": [
+              [
+                77,
+                79
+              ]
+            ],
+            "tipo_python": "odoo.orm.fields_misc.Boolean",
+            "en_dict": true,
+            "atributos": {
+              "model_name": "res.company",
+              "name": "show_sol_numbers",
+              "type": "boolean",
+              "_module": "sale",
+              "_modules": [
+                "sale"
+              ],
+              "_args__": {
+                "help": "Display line numbers on Sales Orders.",
+                "string": "Line Numbers"
+              },
+              "_base_fields__": [],
+              "_shareable": true,
+              "_setup_done": true
+            },
+            "origen_atributo": {
+              "model_name": "local",
+              "name": "local",
+              "type": "odoo.orm.fields_misc.Boolean",
+              "_module": "local",
+              "_modules": "local",
+              "_args__": "local",
+              "_base_fields__": "odoo.orm.fields.Field",
+              "_shareable": "odoo.orm.fields.Field",
+              "_setup_done": "local"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "sin_variacion_capturada_A": true,
+  "mismo_registro": false,
+  "misma_clase": false,
+  "mismo_mapa": false,
+  "identidad": {
+    "name": {
+      "mismo_campo": true,
+      "mismo_tipo": true,
+      "mismo_numero": true,
+      "mismas_clases_declarantes": [
+        true
+      ],
+      "mismas_declaraciones": [
+        true
+      ],
+      "propiedades_iguales": {
+        "string": true,
+        "required": true,
+        "readonly": true,
+        "copy": true,
+        "index": true,
+        "default": true
+      },
+      "misma_funcion": true
+    },
+    "expected_date": {
+      "mismo_campo": true,
+      "mismo_tipo": true,
+      "mismo_numero": true,
+      "mismas_clases_declarantes": [
+        true,
+        true
+      ],
+      "mismas_declaraciones": [
+        true,
+        true
+      ],
+      "propiedades_iguales": {
+        "string": true,
+        "help": true,
+        "compute": true,
+        "store": true,
+        "readonly": true
+      }
+    },
+    "show_sol_numbers": {
+      "mismo_campo": false,
+      "mismo_tipo": true,
+      "mismo_numero": true,
+      "mismas_clases_declarantes": [
+        true
+      ],
+      "mismas_declaraciones": [
+        true
+      ],
+      "propiedades_iguales": {
+        "related": true,
+        "related_field": true,
+        "string": true,
+        "help": true,
+        "readonly": true,
+        "store": true
+      },
+      "mismo_objeto_destino": true
+    }
+  },
+  "sha256_fuentes": {
+    "/opt/odoo/odoo/addons/sale/models/sale_order.py": "e08e3cdec2910f4308319a5b63c6d0f13212fa5a1632919caef93754f0c8666b",
+    "/opt/odoo/odoo/addons/sale_stock/models/sale_order.py": "0731f7ee81052077c096fcc577fb1ef99b7c6eef1580dd0ea238cc29c9e51e53",
+    "/opt/odoo/odoo/addons/sale/models/res_company.py": "ab74acfe7b1e22f117d89360b879a4ab91f83cd9ceb79181dafb321faf0faa46"
+  },
+  "predicciones_sha256": "0e2f82a6bd04861db481898919c99ec96a7334b2d21327c495b896ae965bc918",
+  "control": {
+    "id": "inv604a-5a566df1065d",
+    "imagen_app": "sha256:ddfc1d0a10cf1edf514110704e889eeddf14071c80055152fe8d909492a3679d",
+    "imagen_pg": "sha256:b513c48566e4777cd3370451400000c78eda6a08131d68f4c31d4a76f27bd8fd",
+    "modulos_sha256": "d37081a7c9aedce378bb12afc93ba2900dc3f309a4c46d86006176020dee0545",
+    "antes": {
+      "inv604a": "174730|3839|37",
+      "inv604b": "0|0|0"
+    },
+    "despues": {
+      "inv604a": "174730|3839|37",
+      "inv604b": "0|0|0"
+    },
+    "modulos_sin_cambios": true
+  }
+}

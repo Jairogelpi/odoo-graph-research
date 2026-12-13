@@ -1,0 +1,5 @@
+# Corrección previa a la repetición
+
+La cifra de 132 en Protocolo.md es un error aritmético. El plan enumerado tiene 16 brazos más dos controles de variantes y dos repeticiones sin consultas intermedias. Son 20 condiciones por dos modalidades y tres bloques, **120 transacciones principales** más el segundo escritor en las seis pruebas de coexistencia. La salida contiene una línea de preparación y 120 líneas experimentales.
+
+El primer intento finalizó las 120 pruebas y recuperó 264 UPDATE de ventas. El controlador esperaba 133 líneas y recibió 121. Falló la aserción antes de escribir las capturas del proceso cliente. La limpieza se completó. Se conserva el controlador, el log y el SQL de ese intento en Intento1. Se cambia exclusivamente el límite de esa aserción a 121 y se repite la serie entera para obtener la evidencia que falta. No se combinan ambos intentos como réplicas ni se cambian el perfil, las hipótesis o los criterios del diseño. El log de la raíz conserva las dos ejecuciones.

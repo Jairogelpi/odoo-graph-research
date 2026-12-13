@@ -1,0 +1,38 @@
+{
+ "cascadas_identidad_fisica": {
+  "iguales": true,
+  "postgresql": 308,
+  "registro": 308,
+  "solo_postgresql": [],
+  "solo_registro": []
+ },
+ "componentes_debiles": [
+  511,
+  2,
+  1
+ ],
+ "densidad_sin_autoaristas": {
+  "densidad_porcentaje": 0.984,
+  "nodos": 514,
+  "pares_dirigidos": 2594
+ },
+ "dependencias": {
+  "catalogo_completo": 3577,
+  "entre_instalados": 379,
+  "instalados": 176,
+  "modulos_catalogo": 1637
+ },
+ "distribucion_registro": {
+  "abstractos": 158,
+  "no_abstractos_auto_false": 18,
+  "ordinarios_auto": 356,
+  "total": 690,
+  "transitorios": 158
+ },
+ "identidades_campos_relacionales": {
+  "persistidos": 4440,
+  "registro_con_delegados": 4440,
+  "solo_persistido": 0,
+  "solo_registro": 0
+ }
+}

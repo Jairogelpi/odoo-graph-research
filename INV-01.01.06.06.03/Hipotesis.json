@@ -1,0 +1,74 @@
+{
+ "H2": [
+  "respaldada",
+  "23/23 comprobaciones; fallan: []; repeticiones idénticas: True"
+ ],
+ "H1": [
+  "respaldada",
+  "504 pasos con predicción, todos cumplen"
+ ],
+ "H3": [
+  "respaldada",
+  "90 pasos con predicción, todos cumplen"
+ ],
+ "H4": [
+  "respaldada",
+  "102 pasos con predicción, todos cumplen; trabajo pendiente tras el write de origen: {2} líneas"
+ ],
+ "H6": [
+  "respaldada",
+  "18 pasos con predicción, todos cumplen"
+ ],
+ "H8": [
+  "respaldada",
+  "18 pasos con predicción, todos cumplen"
+ ],
+ "H7": [
+  "respaldada",
+  "30 pasos con predicción, todos cumplen"
+ ],
+ "H9": [
+  "respaldada",
+  "354 pasos con predicción, todos cumplen"
+ ],
+ "H11": [
+  "respaldada",
+  "72 pasos con predicción, todos cumplen"
+ ],
+ "H10": [
+  "respaldada",
+  "36 pares min/det; diferencias: []"
+ ],
+ "H5": [
+  "caracterización",
+  {
+   "grupos_efectivos": [
+    "\"['Basic Pricelists', 'Is regular user', 'Manage your manufacturing orders from t\""
+   ],
+   "pedido_propio_show_sol_numbers": [
+    "\"True\""
+   ],
+   "compania_via_pedido_show_sol_numbers": [
+    "\"True\""
+   ],
+   "compania_directa_show_sol_numbers": [
+    "\"True\""
+   ],
+   "control_compania_no_permitida_lectura_directa": [
+    "\"AccessError\""
+   ],
+   "linea_propia_salesman_id": [
+    "\"96\""
+   ],
+   "escritura_destino": [
+    "\"AccessError\""
+   ],
+   "escritura_proyeccion": [
+    "\"True\""
+   ],
+   "fields_get_so": [
+    "\"True\""
+   ]
+  }
+ ]
+}

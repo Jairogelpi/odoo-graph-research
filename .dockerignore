@@ -1,0 +1,4 @@
+# Repositorio confidencial: nunca publicar ni empaquetar
+INV-*/Confidencial/
+**/Confidencial/
+__pycache__/
