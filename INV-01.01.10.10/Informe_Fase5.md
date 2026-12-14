@@ -43,10 +43,10 @@ Ninguna omisión crítica compartida. La única (T7, B0, punto 2) es **dudosa**:
 Ahorro medido ≈ **0,05 USD por tarea** de este tamaño (0,178→0,128), muy lejos del escenario hipotético de 3 USD por tarea. Con ~4–5 USD gastados en esta fase harían falta del orden de cien tareas parecidas para amortizarla, sin contar el mantenimiento del registro. No se extrapola a sesiones interactivas largas como las de esta investigación: no se midieron.
 
 ## Desviaciones del protocolo
-1. Tras congelar, `arnes.py` se corrigió: no reconocía la línea de resultado de la CLI. Solo cambió ese análisis (comando, prompts, orden y tareas, iguales). Las 2 primeras sesiones (T5 B0 y B1) ya habían terminado con éxito y **se conservan sin repetirse**.
+1. Tras congelar, el arnés se corrigió (`arnes_v2.py`, el usado desde la 3.ª sesión; `arnes.py` se conserva tal como se congeló): no reconocía la línea de resultado de la CLI. Solo cambió ese análisis (comando, prompts, orden y tareas, iguales). Las 2 primeras sesiones (T5 B0 y B1) ya habían terminado con éxito y **se conservan sin repetirse**.
 2. Antes de congelar se corrigió la referencia de T3 (había más de dos H11).
 3. 19 llamadas de Bash denegadas en total (10 B0, 9 B1; `ls`, `cd`, `sed`…, una de ellas `recuperar.py`): ambas condiciones tienen la misma restricción. Sin accesos fuera del directorio de cada condición.
-4. Las salidas crudas versionadas tienen la ruta de usuario sustituida por `<home>`; los originales quedan en el equipo, con sus huellas en `resultados/originales.sha256`.
+4. Las salidas crudas versionadas tienen la ruta de usuario sustituida por `<home>`; los originales quedan en el equipo, con sus huellas en `resultados/originales_huellas.txt`.
 
 ## Indicador de reutilización de contexto
 **Desconocido** (no hay definición verificable). No se ha usado. Los campos de caché se informan como telemetría.

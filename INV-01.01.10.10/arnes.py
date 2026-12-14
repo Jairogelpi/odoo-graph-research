@@ -17,18 +17,17 @@ def preparar(d):
         else: shutil.copy(AQUI / 'recuperar.py', dst / 'recuperar.py')
 def orden():
     t = json.loads((AQUI / 'tareas.json').read_text(encoding='utf-8')); o = [(x['id'], c, x['pregunta']) for x in t for c in ('B0', 'B1')]; random.Random(SEMILLA).shuffle(o); return o
-def resultado(b):
-    fin = [j for j in (json.loads(l) for l in b.decode('utf-8', 'replace').splitlines() if l.startswith('{')) if j.get('type') == 'result']; return fin[-1] if fin else None
 def ejecutar(d):
     d = pathlib.Path(d); out = AQUI / 'resultados' / 'crudos'; out.mkdir(parents=True, exist_ok=True); gasto = 0.0
     for n, (tid, cond, preg) in enumerate(orden(), 1):
         f = out / ('%s_%s.jsonl' % (tid, cond))
-        if f.exists(): c = (resultado(f.read_bytes()) or {}).get('total_cost_usd', TOPE_RUN); gasto += c; print('ya existe, no se repite', f.name, '%.3f' % c); continue
+        if f.exists(): print('ya existe, no se repite', f.name); continue
         if gasto + TOPE_RUN > TOPE_TOTAL: print('DETENIDO por presupuesto antes de', tid, cond); break
         cmd = [shutil.which('claude'), '-p', '--model', MODELO, '--effort', ESFUERZO, '--safe-mode', '--strict-mcp-config', '--tools', 'Read,Grep,Glob,Bash', '--allowedTools', 'Bash(python recuperar.py:*)',
                '--permission-mode', 'default', '--output-format', 'stream-json', '--verbose', '--max-budget-usd', str(TOPE_RUN), '--append-system-prompt', COMUN + (B1 if cond == 'B1' else '')]
         t0 = time.time(); r = subprocess.run(cmd, cwd=d / ('s_a' if cond == 'B0' else 's_b'), input=preg.encode('utf-8'), capture_output=True, timeout=900)
         f.write_bytes(r.stdout)
-        fin = resultado(r.stdout); c = fin.get('total_cost_usd', TOPE_RUN) if fin else TOPE_RUN; gasto += c
-        print('%2d/16 %s %s %s %.3f USD %.0f s acumulado %.2f' % (n, tid, cond, fin.get('subtype') if fin else 'SIN_RESULTADO', c, time.time() - t0, gasto), flush=True)
+        fin = [json.loads(l) for l in r.stdout.decode('utf-8', 'replace').splitlines() if l.startswith('{"type":"result"')]
+        c = fin[-1].get('total_cost_usd', TOPE_RUN) if fin else TOPE_RUN; gasto += c
+        print('%2d/16 %s %s %s %.3f USD %.0f s acumulado %.2f' % (n, tid, cond, fin[-1].get('subtype') if fin else 'SIN_RESULTADO', c, time.time() - t0, gasto), flush=True)
 if __name__ == '__main__': {'preparar': preparar, 'ejecutar': ejecutar}[sys.argv[1]](sys.argv[2])
