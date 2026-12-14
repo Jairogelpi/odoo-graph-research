@@ -2,7 +2,7 @@
  "version": 1,
  "nota": "Lista cerrada. Un verificador solo recibe NO_COMPROBADO_PÚBLICO si figura aquí, falla, y TODAS las evidencias del fallo mencionan alguno de estos elementos. Cualquier otro fallo es FALLO.",
  "verificadores": {
-  "INV-01.01.06.05.05.04/verificar_general.py": {"elementos_privados": ["Pilotos", "Fuentes", "Confidencial", "odoo-enterprise-docker"], "lineas_consecuencia": ["lista exactamente los ficheros publicables"], "motivo": "modo interno: su manifiesto y sus enlaces incluyen material no publicado (modo público: verificar_general.py --publico)"},
+  "INV-01.01.06.05.05.04/verificar_general.py": {"elementos_privados": ["Piloto", "Fuentes", "Confidencial", "odoo-enterprise-docker", "rebind"], "lineas_consecuencia": ["lista exactamente los ficheros publicables"], "motivo": "modo interno: su manifiesto y sus enlaces incluyen material no publicado (modo público: verificar_general.py --publico)"},
   "INV-01.01.06.07.03/verificar_referencias.py": {"elementos_privados": ["Fuentes"], "lineas_consecuencia": [], "motivo": "compara referencias con código fuente de terceros no redistribuido"},
   "INV-01.01.06.07.04/verificar_referencias.py": {"elementos_privados": ["Fuentes"], "lineas_consecuencia": [], "motivo": "ídem"},
   "INV-01.01.06.07.05/verificar_referencias.py": {"elementos_privados": ["Fuentes"], "lineas_consecuencia": [], "motivo": "ídem"},

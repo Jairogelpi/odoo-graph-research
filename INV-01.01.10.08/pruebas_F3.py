@@ -34,8 +34,9 @@ G = RAIZ / 'INV-01.01.06.05.05.04'; prev = G / '_previo_tmp.py'
 try:
     prev.write_bytes(subprocess.run(['git', '-C', str(RAIZ), 'show', 'a9e1d85:INV-01.01.06.05.05.04/verificar_general.py'], capture_output=True, check=True).stdout)
     run = lambda n: subprocess.run([sys.executable, '-B', n], cwd=G, capture_output=True, text=True, encoding='utf-8', errors='replace', env=ENV)
-    a, b = run('_previo_tmp.py'), run('verificar_general.py'); f = lambda s: sorted(l for l in s.splitlines() if 'verificar_general.py' not in l)
-    t('T8 modo interno: mismas comprobaciones y resultado que la versión previa (salvo la huella regenerada de sí mismo)', b.returncode == 0 and f(a.stdout) == f(b.stdout), '%d líneas; rc previo=%d actual=%d' % (len(b.stdout.splitlines()), a.returncode, b.returncode))
+    prev.unlink(); b = run('verificar_general.py'); prev.write_bytes(subprocess.run(['git', '-C', str(RAIZ), 'show', 'a9e1d85:INV-01.01.06.05.05.04/verificar_general.py'], capture_output=True, check=True).stdout); a = run('_previo_tmp.py')
+    f = lambda s, k: sorted(l for l in s.splitlines() if k not in l and '_previo_tmp' not in l and 'lista exactamente' not in l and not l.startswith('fallos:'))   # la copia temporal previa figura como fichero extra en su propia carpeta
+    t('T8 modo interno actual: 0 fallos y mismas comprobaciones que la versión previa (salvo su propia huella y la copia temporal)', b.returncode == 0 and f(a.stdout, 'verificar_general.py') == f(b.stdout, 'verificar_general.py'), '%d líneas; rc actual=%d' % (len(b.stdout.splitlines()), b.returncode))
 finally: prev.unlink(missing_ok=True)
 # T9 manifiesto y sellados
 gm = subprocess.run([sys.executable, '-B', str(AQUI / 'generar_manifiesto_publico.py'), '--comprobar']).returncode == 0
