@@ -4,6 +4,8 @@ La evidencia confidencial se verifica con Confidencial/herramientas/verificar_co
 Uso: python verificar_general.py [--escribir-manifiesto]"""
 import re, sys, hashlib, subprocess
 from pathlib import Path
+if '--publico' in sys.argv:  # modo público (Fase 3): sin material privado; el modo interno sigue igual
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'INV-01.01.10.08')); import verificacion_publica; sys.exit(verificacion_publica.main(sys.argv))
 R = Path(__file__).resolve().parents[1]; fail = 0
 def chk(ok, m):
     global fail; fail += not ok; print('OK   ' if ok else 'FALLO', m)
