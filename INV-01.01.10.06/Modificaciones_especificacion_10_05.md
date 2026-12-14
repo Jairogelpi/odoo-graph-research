@@ -1,0 +1,19 @@
+# Modificaciones que los hallazgos del Incremento 1 imponen a la especificación 10.05
+
+Los documentos de 10.05 **no se editan** (están sellados por su manifiesto y son el registro de lo decidido entonces). Esta fe de erratas es normativa para el Incremento 2 y sustituye lo que se indica. Origen: `docs/ADR_I1.md` del repositorio de producto (commit `186af37`).
+
+| # | Documento 10.05 | Dice / propone | Modificación obligatoria | Evidencia |
+|---|---|---|---|---|
+| M1 | `Modelo_de_datos.md` | Valores en `jsonb`; ids generados por PostgreSQL posibles | El valor exacto es **texto canónico**; `jsonb` solo auxiliar. Ningún id generado entra en identidad ni en hashes | `test_jsonb_auxiliar_no_es_fuente_de_verdad`; I1-01, I1-02 |
+| M2 | `Modelo_de_datos.md`, `Especificacion_formal_definitiva.md` | Identificadores calificados por instalación; separador U+001F prohibido | Identidad **estructurada en columnas** `(inst, tipo, clave)`; FK compuestas con `inst` en todas partes; U+001F deja de estar prohibido (no hay concatenación) | tests E02, `test_identidad_estructurada_sin_colisiones`; I1-03 |
+| M3 | `Modelo_de_datos.md` | Identidad de captura ligada a contenido/ingesta | Identidad de captura = `captura_key` **asignada por el productor**; contenido sellado con `contenido_hash`; misma clave + contenido distinto = rechazo; mismo contenido con otra clave = otro acto | `test_actos_distintos_mismo_contenido_se_conservan`; I1-04 |
+| M4 | `Modelo_de_datos.md` | Integridad por convención | Integridad por **restricciones diferidas** (relación completa, observación con detalle, captura completa) y `CHECK` de hash en PostgreSQL | `test_restricciones_sql`, `test_relacion_incompleta_…`; I1-05..07 |
+| M5 | `Modelo_de_datos.md` | Versionado de filas sin tabla de control | `schema_version` con FK a `esquema_migracion`; migraciones con checksum | `test_migraciones_desde_vacio_y_checksum`; I1-08 |
+| M6 | `Contratos_de_componentes.md`, `Estrategia_observacion_reconciliacion.md` | Ingesta descrita funcionalmente | Ingesta **atómica** (todo o nada), idempotente, con recibo; commit solo tras comprobar restricciones diferidas | `test_fallo_a_mitad_deja_la_base_intacta`; I1-11 |
+| M7 | `Contratos_de_componentes.md` | Inmutabilidad como propiedad del almacén | Inmutabilidad = privilegios mínimos **+** disparadores (UPDATE/DELETE/TRUNCATE) en las 16 tablas; **límite**: no protege frente a superusuario ni a DDL del propietario | `test_update_delete_truncate_…`; I1-09, `Limitaciones_I1.md` |
+| M8 | `Protocolo_aceptacion.md` | Criterios genéricos | Dominio de valores explícito (null, bool, int arbitrario, float binary64 finito, str sin NUL, profundidad ≤ 64) y rechazo de lo demás; criterio de reconstrucción desde PostgreSQL **tras reinicio de la instancia** | I1-13; `Resultados_aceptacion.json` |
+| M9 | `Especificacion_formal_definitiva.md` | Participantes ordenados «canónicamente» | Entre roles el orden es canónico; **dentro de un mismo rol el orden relativo es significativo** y los repetidos se conservan | `test_hash_relacion_orden_y_repetidos` |
+| M10 | `Plan_incremental.md`, `Registro_limitaciones.md` | Memoria de ingesta no discutida | La ingesta actual carga cada captura entera en memoria (la mayor ≈ 260 k observaciones); un intento de aceptación en clon fue detenido por el sistema por memoria baja. El Incremento 2 debe fijar un límite o una ingesta por lotes sin perder atomicidad por captura | informe de cierre, §2 |
+| M11 | Toda 10.05 | Estado «especificado, no implementado» | Para Incremento 1: **implementado y verificado con datos públicos**; sigue sin implementar la API de ocho estados, Belnap, proyecciones, reconciliación | `Decision_cierre_Incremento1.md` |
+
+Preguntas abiertas que esto no resuelve (Incremento 2): contradicción frente a incompatibilidad, soporte puramente negativo en la API de ocho estados.

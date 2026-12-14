@@ -265,3 +265,9 @@ Revisión técnica de 10.03 completada (v3). Siguiente propuesto: 10.04 con el [
 [Informe](INV-01.01.10.05/Informe.md) · [ADR](INV-01.01.10.05/ADR_0001_Arquitectura.md) · [Síntesis](INV-01.01.10.05/Sintesis_cientifica_fase10.md) · [Especificación](INV-01.01.10.05/Especificacion_formal_definitiva.md) · [Contratos](INV-01.01.10.05/Contratos_de_componentes.md) · [API](INV-01.01.10.05/Especificacion_API.md) · [Plan](INV-01.01.10.05/Plan_incremental.md) · [Cierre](INV-01.01.10.05/Propuesta_cierre_fase_fundacional.md)
 
 Arquitectura híbrida seleccionada **por razones de ingeniería, sin superioridad experimental demostrada**; Core v0.1 **especificado, no implementado**. Siguiente propuesto: Incremento 1 del [plan](INV-01.01.10.05/Plan_incremental.md), pendiente de autorización.
+
+## INV-01.01.10.06 · Cierre del Incremento 1 del Core · 14 de diciembre de 2026
+
+[Decisión de cierre](INV-01.01.10.06/Decision_cierre_Incremento1.md) · [Informe de cierre y dictamen](INV-01.01.10.06/Informe_cierre_Incremento1.md) · [Modificaciones a 10.05](INV-01.01.10.06/Modificaciones_especificacion_10_05.md) · [Procedimiento de copia cifrada](INV-01.01.10.06/Procedimiento_copia_recuperacion.md)
+
+Incremento 1 (esquema, identidad e ingesta determinista) **implementado en repositorio de producto local y privado**, no publicado, sin licencia; verificado con datos públicos. Supera el «especificado, no implementado» de 10.05 solo para ese incremento; el Incremento 2 **no está iniciado**.
