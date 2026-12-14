@@ -1,0 +1,30 @@
+{
+ "schema_version": "1.0",
+ "descripcion": "Registro estructurado derivado del conocimiento científico. NO sustituye a los documentos originales (fuente de autoridad). Identificadores históricos conservados tal como aparecen; las claves construidas se declaran (estado_definicion = construido).",
+ "desconocido": {"forma": {"estado": "desconocido", "motivo": "<cadena no vacía>"}, "regla": "La información no disponible se representa SOLO con esta forma; nunca con null, vacío ni valores inferidos."},
+ "comunes": ["tipo", "id", "clave", "schema_version", "procedencia", "estado_definicion", "visibilidad"],
+ "enums": {"estado_definicion": ["definido", "pendiente_de_recuperar", "construido"], "visibilidad": ["publica", "privada_no_incorporada"], "origen_q": ["historica", "posterior_M10"], "resultado_hipotesis": ["refutada", "no_registrado_en_la_fila"], "disponibilidad_evidencia": ["publica", "privada", "ausente"]},
+ "procedencia": {"forma": [{"archivo": "ruta versionada", "linea": "entero >= 1 (0 si el archivo es la entidad)", "sha256": "SHA-256 del archivo en el momento de importar"}]},
+ "tipos": {
+  "K": {"archivo": "K.jsonl", "requeridos": ["celdas", "nivel_declarado", "clase", "resultado_hipotesis", "disponibilidad_evidencia", "limite", "enlaces", "redacciones"], "nota": "celdas = texto original de la fila en celdas, con las rutas externas no publicadas sustituidas por «[externa_no_publicada]» (conteo en redacciones)"},
+  "Q": {"archivo": "Q.jsonl", "requeridos": ["origen", "numero", "definiciones", "variantes_textuales"], "nota": "Q históricas Q1..Q122; se contabilizan aparte las de origen posterior_M10 (archivo Q_posteriores.jsonl)"},
+  "QS": {"archivo": "QS.jsonl", "requeridos": ["definiciones", "variantes_textuales"], "nota": "serie histórica Q-S01..Q-S16, contabilizada aparte de las 122 Q"},
+  "H": {"archivo": "H.jsonl", "requeridos": ["carpeta", "definiciones"], "nota": "identidad = (carpeta, id): el mismo identificador H se reutiliza en fases distintas con significado distinto; clave = carpeta + '::' + id; carpeta '?' si no existe definición recuperable"},
+  "REQ": {"archivo": "REQ.jsonl", "requeridos": ["definiciones", "citado_en"], "nota": "definiciones = vacía si solo se cita; estado_definicion = pendiente_de_recuperar"},
+  "protocolo": {"archivo": "protocolo.jsonl", "requeridos": ["ruta", "sha256"]},
+  "evidencia": {"archivo": "evidencia.jsonl", "requeridos": ["ruta", "sha256"]}
+ },
+ "definicion_item": {"texto": "línea original (con redacciones declaradas)", "procedencia_indice": "índice en procedencia"},
+ "relaciones": {
+  "archivo": "relaciones.jsonl", "requeridos": ["rel_id", "tipo", "origen", "destino", "procedencia", "schema_version"],
+  "extremo": {"resuelto": {"tipo": "tipo de entidad", "clave": "clave existente"}, "no_resuelto": {"tipo": "tipo de entidad", "id": "identificador citado", "resuelto": false, "motivo": "ambigua|inexistente_en_inventario", "candidatos": ["claves"]}},
+  "tipos": {
+   "cita": {"origen": ["K", "Q", "REQ"], "destino": ["K", "Q", "QS", "REQ", "H"], "ciclos": "permitidos", "nota": "referencia científica; los ciclos son legítimos"},
+   "evidenciada_por": {"origen": ["K"], "destino": ["evidencia"], "ciclos": "permitidos"},
+   "refuta": {"origen": ["K"], "destino": ["H"], "ciclos": "permitidos", "nota": "solo cuando la fila lo dice textualmente"},
+   "depende_de": {"origen": ["Q"], "destino": ["K", "Q"], "ciclos": "prohibidos", "nota": "dependencia estricta declarada en OPEN_QUESTIONS; rangos Kxx–yy expandidos"},
+   "requisito_origen": {"origen": ["REQ"], "destino": ["K", "Q"], "ciclos": "prohibidos", "nota": "solo si la línea de definición del REQ menciona la K/Q"}
+  }
+ },
+ "archivos_auxiliares": ["cobertura.json (recuentos, pendientes y límites)", "esquema_v1.json"]
+}
