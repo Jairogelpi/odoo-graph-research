@@ -1,0 +1,76 @@
+{
+ "H": {
+  "carpetas_con_definicion_heuristica": 9,
+  "ids_distintos": 34,
+  "ids_sin_posicion_de_definicion": [
+   "H17"
+  ],
+  "limite": "No hay inventario autoritativo de H. La identidad (carpeta, id) y la posición de definición se infieren por patrón de línea; las líneas de informes y matrices pueden ser referencias y no definiciones."
+ },
+ "K": {
+  "con_redacciones": 5,
+  "enlaces_por_clase": {
+   "archivo": 89,
+   "no_publicado": 12
+  },
+  "redacciones_total": 12,
+  "sin_columna_limite": 167
+ },
+ "Q_con_fila_en_OPEN_QUESTIONS": 35,
+ "definiciones": {
+  "H": {
+   "definido": 86,
+   "pendiente_de_recuperar": 1
+  },
+  "K": {
+   "definido": 183,
+   "pendiente_de_recuperar": 0
+  },
+  "Q": {
+   "definido": 118,
+   "pendiente_de_recuperar": 4
+  },
+  "Q-S": {
+   "definido": 15,
+   "pendiente_de_recuperar": 1
+  },
+  "REQ": {
+   "definido": 7,
+   "pendiente_de_recuperar": 79
+  }
+ },
+ "entidades": {
+  "H_recuperadas": 87,
+  "K": 183,
+  "Q-S": 16,
+  "Q_historicas": 122,
+  "Q_posteriores_M10": 5,
+  "REQ": 86,
+  "evidencias": 85,
+  "protocolos": 21
+ },
+ "fuente_de_verdad": "documentos originales; este registro es derivado",
+ "historicas_K_Q_REQ": 391,
+ "limitaciones": [
+  "Las referencias a H no se resuelven (el mismo id se reutiliza entre fases); solo se enlazan las hipótesis refutadas citadas en su fila.",
+  "Las filas Q-S no generan relaciones (tipo de origen no admitido por el esquema v1).",
+  "Los REQ definidos varios por línea no generan requisito_origen.",
+  "Q sin fila propia en OPEN_QUESTIONS quedan pendiente_de_recuperar; no se completan.",
+  "La procedencia lleva el SHA-256 normalizado a fin de línea LF del documento fuente; si el documento cambia el registro debe regenerarse."
+ ],
+ "relaciones": {
+  "no_resueltas": 2,
+  "no_resueltas_por_motivo": {
+   "ambigua": 2
+  },
+  "por_tipo": {
+   "cita": 11,
+   "depende_de": 46,
+   "evidenciada_por": 89,
+   "refuta": 5,
+   "requisito_origen": 8
+  },
+  "total": 159
+ },
+ "schema_version": "1.0"
+}
