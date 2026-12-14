@@ -1,0 +1,222 @@
+{
+ "celdas": {
+  "actual|0|10000": {
+   "bd_incremento_MB": 10.15625,
+   "bytes_entrada": 1765396,
+   "docker_mem_max": "226.3MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.015482024699541656,
+    "max": 28.828125,
+    "mediana": 28.00390625,
+    "min": 27.84375
+   },
+   "pico_total_MB_mediana": 71.93359375,
+   "rss_final_menos_inicial_MB": 26.1484375,
+   "tiempo_total_s_mediana": 2.313553799991496
+  },
+  "actual|0|100000": {
+   "bd_incremento_MB": 95.109375,
+   "bytes_entrada": 17567983,
+   "docker_mem_max": "262.5MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.000888551546837356,
+    "max": 247.4453125,
+    "mediana": 246.98828125,
+    "min": 246.8125
+   },
+   "pico_total_MB_mediana": 290.84375,
+   "rss_final_menos_inicial_MB": 189.1796875,
+   "tiempo_total_s_mediana": 18.55808799996157
+  },
+  "actual|0|202152": {
+   "bd_incremento_MB": 191.28125,
+   "bytes_entrada": 35494622,
+   "docker_mem_max": "409.4MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.0022905749717845145,
+    "max": 495.34765625,
+    "mediana": 493.375,
+    "min": 492.16015625
+   },
+   "pico_total_MB_mediana": 537.32421875,
+   "rss_final_menos_inicial_MB": 365.4765625,
+   "tiempo_total_s_mediana": 39.07348289998481
+  },
+  "actual|0|25000": {
+   "bd_incremento_MB": 24.484375,
+   "bytes_entrada": 4474694,
+   "docker_mem_max": "235.2MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.0010726022916021582,
+    "max": 65.7734375,
+    "mediana": 65.70703125,
+    "min": 65.56640625
+   },
+   "pico_total_MB_mediana": 109.640625,
+   "rss_final_menos_inicial_MB": 56.75390625,
+   "tiempo_total_s_mediana": 5.5149407999706455
+  },
+  "actual|0|50000": {
+   "bd_incremento_MB": 48.3828125,
+   "bytes_entrada": 8958316,
+   "docker_mem_max": "244.5MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.0006437002886573865,
+    "max": 126.0,
+    "mediana": 125.96875,
+    "min": 125.7734375
+   },
+   "pico_total_MB_mediana": 169.828125,
+   "rss_final_menos_inicial_MB": 101.81640625,
+   "tiempo_total_s_mediana": 11.126789800007828
+  },
+  "trozos|10000|100000": {
+   "bd_incremento_MB": 110.78125,
+   "bytes_entrada": 17567983,
+   "docker_mem_max": "272.4MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.011749367281077836,
+    "max": 51.71875,
+    "mediana": 51.1015625,
+    "min": 49.890625
+   },
+   "pico_total_MB_mediana": 95.03125,
+   "rss_final_menos_inicial_MB": 37.97265625,
+   "tiempo_total_s_mediana": 23.047353199974168
+  },
+  "trozos|10000|202152": {
+   "bd_incremento_MB": 222.65625,
+   "bytes_entrada": 35494622,
+   "docker_mem_max": "459.5MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.12770036822241654,
+    "max": 86.609375,
+    "mediana": 85.80078125,
+    "min": 60.1875
+   },
+   "pico_total_MB_mediana": 129.78515625,
+   "rss_final_menos_inicial_MB": 48.25390625,
+   "tiempo_total_s_mediana": 48.719495900004404
+  },
+  "trozos|10000|25000": {
+   "bd_incremento_MB": 28.328125,
+   "bytes_entrada": 4474694,
+   "docker_mem_max": "233MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.018906240027367578,
+    "max": 34.9140625,
+    "mediana": 33.46484375,
+    "min": 33.1875
+   },
+   "pico_total_MB_mediana": 77.32421875,
+   "rss_final_menos_inicial_MB": 30.578125,
+   "tiempo_total_s_mediana": 5.777055299986387
+  },
+  "trozos|10000|50000": {
+   "bd_incremento_MB": 56.1015625,
+   "bytes_entrada": 8958316,
+   "docker_mem_max": "239.8MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.068571314307097,
+    "max": 40.5859375,
+    "mediana": 39.5625,
+    "min": 34.7421875
+   },
+   "pico_total_MB_mediana": 83.43359375,
+   "rss_final_menos_inicial_MB": 31.91015625,
+   "tiempo_total_s_mediana": 9.378799900005106
+  },
+  "trozos|50000|100000": {
+   "bd_incremento_MB": 110.78125,
+   "bytes_entrada": 17567983,
+   "docker_mem_max": "255.6MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.0028183980075828685,
+    "max": 136.2109375,
+    "mediana": 135.640625,
+    "min": 135.0546875
+   },
+   "pico_total_MB_mediana": 179.6875,
+   "rss_final_menos_inicial_MB": 105.6796875,
+   "tiempo_total_s_mediana": 19.710422699979972
+  },
+  "trozos|50000|202152": {
+   "bd_incremento_MB": 222.65625,
+   "bytes_entrada": 35494622,
+   "docker_mem_max": "472.2MiB",
+   "n_corridas": 5,
+   "pico_incremental_MB": {
+    "cv": 0.03496262377190076,
+    "max": 170.79296875,
+    "mediana": 159.375,
+    "min": 158.7109375
+   },
+   "pico_total_MB_mediana": 203.45703125,
+   "rss_final_menos_inicial_MB": 123.44921875,
+   "tiempo_total_s_mediana": 57.57447790002334
+  }
+ },
+ "corridas_validas": 55,
+ "excluidas": [],
+ "hipotesis": {
+  "H1": {
+   "R2": 0.9999822648485337,
+   "cumple": true,
+   "intercepto_MB": 4.832807333958442,
+   "pendiente_MB_por_1000_obs": 2.418183848540645
+  },
+  "H2": {
+   "R2_trozos": 0.9179722843471789,
+   "cumple": true,
+   "pendiente_trozos": 0.270259903707478,
+   "razon_pendientes": 0.11176152047768317,
+   "razon_picos_por_N": {
+    "100000": 0.20689873317623242,
+    "202152": 0.17390581454269066
+   }
+  },
+  "H3": {
+   "N_con_huella": [
+    10000,
+    25000,
+    50000,
+    100000,
+    202152
+   ],
+   "cumple": true,
+   "divergencias_totales": 0,
+   "huellas_distintas_por_N": {
+    "10000": 1,
+    "25000": 1,
+    "50000": 1,
+    "100000": 1,
+    "202152": 1
+   }
+  },
+  "H4": {
+   "cumple": true,
+   "razon_tiempo_por_N": {
+    "100000": 1.241903433156578,
+    "202152": 1.2468685226937715
+   }
+  },
+  "H5": {
+   "celdas_con_cv_ge_10pct": [
+    "trozos|10000|202152"
+   ],
+   "cumple": false,
+   "cv_max": 0.12770036822241654
+  },
+  "pico_total_actual_nmax_GiB": 0.5247306823730469
+ }
+}
