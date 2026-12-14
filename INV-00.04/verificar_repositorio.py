@@ -69,8 +69,23 @@ reg('validez', 'cada K tiene celda de evidencia no vacía (consistencia estructu
 reg('validez', 'correspondencia afirmación–evidencia–conclusión', 'NO_COMPROBADO', 'requiere revisión humana o por pares; ningún verificador automático la establece')
 # ---- 4 SEGURIDAD
 PAT = {'token': r'(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w{20,}|sk-[A-Za-z0-9]{24,}|AKIA[0-9A-Z]{16}|xox[baprs]-[\w-]{10,})', 'clave_privada': r'BEGIN [A-Z ]*PRIVATE KEY',
-       'secreto_asignado': r'(?i)\b(passphrase|password|passwd|secret|api[_-]?key|token)\b["\']?\s*[:=]\s*["\']?(?!None|null|false|true|\s)[A-Za-z0-9/+_\-]{12,}', 'correo_personal': r'[\w.+-]+@(esenssi\.com|gmail\.com|outlook\.com)',
+       'secreto_asignado': r'(?i)\b(passphrase|password|passwd|secret|api[_-]?key|token)\b["\']?\s*[:=]\s*["\']?(?!None|null|false|true|\s)[A-Za-z0-9/+_\-]{12,}',
        'ruta_usuario': r'C:\\\\?Users\\\\?User\b', 'termino_historico_sensible': r'\bP0[456]\b|access_probe|access_mixed|\bM[1-8]_[a-z]|pedidos ajenos|Capturas_05\.03/(Obs|Orig)'}
+# Correos: detector genérico + dominios vigilados. Clases POSIX a propósito: la misma expresión sirve a `re` y a `git grep -E`.
+CORREO = r'[A-Za-z0-9._+-]+@([A-Za-z0-9-]+\.)+[A-Za-z]{2,}'
+PERSONALES = {'gmail.com', 'outlook.com'}
+RESERVADOS = re.compile(r'(^|\.)(example\.(com|net|org)|example|invalid|test)$|^(res\.partner|sale\.order(\.line)?)$')
+cfg = R / 'INV-00.04' / 'dominios_vigilados.local'   # ignorado por Git; nunca se imprime su contenido
+crudos = os.environ.get('OG_DOMINIOS_VIGILADOS', '').split(',') + (cfg.read_text(encoding='utf-8-sig').splitlines() if cfg.exists() else [])
+crudos = [d.strip().lower() for d in crudos if d.strip() and not d.strip().startswith('#')]
+VIG = {d for d in crudos if re.fullmatch(r'([a-z0-9-]+\.)+[a-z]{2,}', d)}
+MENCION = re.compile('(?i)(?<![a-z0-9-])(%s)(?![a-z0-9-])' % '|'.join(map(re.escape, sorted(VIG)))) if VIG else None
+def bajo(d, s): return any(d == x or d.endswith('.' + x) for x in s)
+def clase(correo):
+    d = correo.rsplit('@', 1)[1].lower()
+    return 'vigilado' if bajo(d, PERSONALES | VIG) else (None if RESERVADOS.search(d) else 'generico')
+if len(VIG) != len(set(crudos)): reg('seguridad', 'dominios vigilados: configuración inválida', 'FALLO', '%d entradas no son un dominio' % (len(set(crudos)) - len(VIG)))
+reg('seguridad', 'dominios vigilados: configuración externa', 'OK' if VIG else 'AVISO', '%d configurados' % len(VIG) if VIG else 'sin configuración externa: actúan el detector genérico y los proveedores personales')
 hall = collections.defaultdict(list); nbin = 0
 for p in tracked:
     b = (R / p).read_bytes()
@@ -78,19 +93,27 @@ for p in tracked:
     s = b.decode('utf8', errors='replace')
     for k, rx in PAT.items():
         if re.search(rx, s): hall[k].append(p)
+    cl = {clase(m.group(0)) for m in re.finditer(CORREO, s)}
+    if 'vigilado' in cl or (MENCION and MENCION.search(s)): hall['vigilado'].append(p)
+    if 'generico' in cl: hall['generico'].append(p)
 for k in PAT:
     if k == 'termino_historico_sensible' or True:
         ex = [x for x in hall[k] if not x.endswith('verificar_general.py') and 'INV-00.04/' not in x]
         reg('seguridad', 'patrón «%s» en %d archivos de texto (todas las extensiones, incl. .jsonl)' % (k, len(tracked) - nbin), 'OK' if not ex else ('AVISO' if k == 'ruta_usuario' else 'FALLO'), 'candidatos: %s' % ex[:6])
 reg('seguridad', 'archivos binarios no analizados', 'OK' if nbin == 0 else 'NO_COMPROBADO', str(nbin))
+reg('seguridad', 'correos o menciones de dominios vigilados en archivos versionados', 'FALLO' if hall['vigilado'] else 'OK', 'candidatos: %s' % hall['vigilado'][:6])
+reg('seguridad', 'correos de otros dominios en archivos versionados (detector genérico)', 'AVISO' if hall['generico'] else 'OK', '%d archivos: %s' % (len(hall['generico']), hall['generico'][:6]))
 bad = [p for p in tracked if RESTR.search(p) and not p.endswith('.sha256')]
 reg('seguridad', 'ninguna ruta restringida (Confidencial/Fuentes/Pilotos) versionada', 'OK' if not bad else 'FALLO', str(bad[:3]))
 rc, o = git('rev-list', '--all'); revs = o.split() if rc == 0 else []
 n = 0
-for k in ('token', 'clave_privada', 'correo_personal'):
+for k in ('token', 'clave_privada'):
     r = subprocess.run(['git', 'grep', '-I', '-l', '-E', PAT[k]] + revs, cwd=R, capture_output=True, text=True) if revs else None
     n += 0 if r is None else (r.returncode == 0)
-reg('seguridad', 'historial git (%d revisiones): token, clave privada, correo' % len(revs), 'NO_COMPROBADO' if not revs else ('FALLO' if n else 'OK'), 'revisiones analizadas: %d' % len(revs))
+hist = subprocess.run(['git', 'grep', '-I', '-h', '-o', '-E', CORREO] + revs, cwd=R, capture_output=True, text=True, encoding='utf-8', errors='replace') if revs else None
+hc = collections.Counter(filter(None, map(clase, set(hist.stdout.split())))) if hist else collections.Counter()
+if revs: reg('seguridad', 'historial git: correos', 'FALLO' if hc['vigilado'] else ('AVISO' if hc['generico'] else 'OK'), 'direcciones distintas: %d vigiladas, %d de otros dominios' % (hc['vigilado'], hc['generico']))
+reg('seguridad', 'historial git (%d revisiones): token, clave privada' % len(revs), 'NO_COMPROBADO' if not revs else ('FALLO' if n else 'OK'), 'revisiones analizadas: %d' % len(revs))
 conf = R / 'INV-01.01.06.05.05.04' / 'Confidencial'
 if not conf.exists(): reg('seguridad', 'ACL de Confidencial', 'NO_PUBLICO', 'la carpeta no existe en este árbol (clon): no hay nada que comprobar')
 else:

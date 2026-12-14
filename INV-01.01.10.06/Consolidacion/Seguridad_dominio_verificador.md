@@ -1,6 +1,6 @@
 # Seguridad: qué revela el dominio de `verificar_repositorio.py` y cómo sanearlo
 
-**Hecho verificable.** `INV-00.04/verificar_repositorio.py`, línea 72 (patrón `correo_personal`): `[\w.+-]+@(esenssi\.com|gmail\.com|outlook\.com)`. Introducido en un único commit (`08e7de9`, 13-dic-2026) y presente en el árbol actual. `git grep -i esenssi` → solo ese archivo; no aparece en el repositorio de producto. Autoría de todos los commits: cuenta `noreply` de GitHub.
+**Hecho verificable.** `INV-00.04/verificar_repositorio.py`, línea 72 (patrón `correo_personal`): `[\w.+-]+@(<dominio-de-la-organización>|gmail\.com|outlook\.com)`. Introducido en un único commit (`08e7de9`, 13-dic-2026) y presente en el árbol actual. `git grep -i <dominio-de-la-organización>` → solo ese archivo; no aparece en el repositorio de producto. Autoría de todos los commits: cuenta `noreply` de GitHub.
 
 **Qué revela:** (1) que el titular o su organización usa un dominio de correo concreto, relacionable con una empresa por su nombre público; (2) que el titular maneja direcciones de ese dominio y de proveedores personales (gmail/outlook), como categorías a vigilar. **Qué no revela:** ninguna dirección de correo, usuario, contraseña, clave, ni dato del material confidencial. Riesgo: correlación entre este proyecto y la organización (reputacional/comercial), bajo; no es un secreto.
 
