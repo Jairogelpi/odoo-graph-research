@@ -2,7 +2,7 @@
 import sys, re, csv, json, argparse, pathlib, collections, subprocess
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import comun as C
-ap = argparse.ArgumentParser(); ap.add_argument('--dir', default=str(pathlib.Path(__file__).resolve().parent)); ap.add_argument('--sellados', action='store_true'); A = ap.parse_args(); D = pathlib.Path(A.dir)
+ap = argparse.ArgumentParser(); ap.add_argument('--dir', default=str(pathlib.Path(__file__).resolve().parent)); ap.add_argument('--sellados', action='store_true'); ap.add_argument('--procedencia-obligatoria', action='store_true', help='toda relación debe llevar procedencia (registro real)'); A = ap.parse_args(); D = pathlib.Path(A.dir)
 ERR = []; AVISOS = []
 def err(c, d): ERR.append((c, d)); print('ERROR %s %s' % (c, d))
 def carga(f):
@@ -23,7 +23,7 @@ def nulos(o, ruta):
         for i, v in enumerate(o): nulos(v, '%s[%d]' % (ruta, i))
 claves = collections.Counter(); idx = set()
 def revisa_proc(ent, ps, minimo):
-    if not isinstance(ps, list) or (minimo and not ps): err('E-ESQUEMA', '%s sin procedencia' % ent); return
+    if not isinstance(ps, list) or (minimo and not ps): err('E-REL-SIN-PROC' if ent.startswith('REL-') else 'E-ESQUEMA', '%s sin procedencia' % ent); return
     for p in ps:
         if not isinstance(p, dict) or set(p) != {'archivo', 'linea', 'sha256'} or not isinstance(p['linea'], int) or p['linea'] < 0: err('E-ESQUEMA', '%s procedencia con forma inválida' % ent); continue
         if not (C.RAIZ / p['archivo']).exists(): err('E-PROC-ARCHIVO', '%s → %s' % (ent, p['archivo'])); continue
@@ -93,7 +93,7 @@ for r in REL:
     if r['schema_version'] != ES['schema_version']: err('E-ESQUEMA', rid + ' schema_version')
     t = RT.get(r['tipo'])
     if t is None: err('E-ESQUEMA', '%s tipo desconocido %s' % (rid, r['tipo'])); continue
-    revisa_proc(rid, r['procedencia'], False); sinproc += not r['procedencia']
+    revisa_proc(rid, r['procedencia'], A.procedencia_obligatoria); sinproc += not r['procedencia']
     if r['origen'].get('tipo') not in t['origen'] or r['destino'].get('tipo') not in t['destino']: err('E-ESQUEMA', '%s tipos de extremo no admitidos para %s' % (rid, r['tipo']))
     for lado in ('origen', 'destino'):
         x = r[lado]
@@ -115,7 +115,7 @@ for n in sorted(grafo):
 # contenido privado
 for f in sorted(D.glob('*.jsonl')) + [D / 'cobertura.json']:
     if f.exists() and C.PRIVADO.search(f.read_text(encoding='utf-8')): err('E-PRIVADO', '%s contiene «%s»' % (f.name, C.PRIVADO.search(f.read_text(encoding='utf-8')).group(0)))
-if sinproc: print('AVISO %d relaciones sin procedencia (permitido por el control C02/C03 congelado; el importador siempre la incluye)' % sinproc)
+if sinproc and not A.procedencia_obligatoria: print('AVISO %d relaciones sin procedencia (permitido por el control C02/C03 congelado; el importador siempre la incluye)' % sinproc)
 if A.sellados:
     r = subprocess.run(['git', '-C', str(C.RAIZ), 'diff', '--quiet', '114e9e0', '--', 'INV-01.01.10.05']); 
     if r.returncode: err('E-SELLADOS', 'INV-01.01.10.05 difiere de 114e9e0')
