@@ -4,11 +4,40 @@ import sys, os, re, json, subprocess, pathlib, collections
 AQUI = pathlib.Path(__file__).resolve().parent; RAIZ = AQUI.parent; sys.path.insert(0, str(AQUI))
 import generar_manifiesto_publico as G
 RES = []
+def rutas(linea, raiz, privados):
+    """Rutas normalizadas (posix, relativas a la raíz) citadas en una línea de evidencia; descarta '.', '..' y el prefijo del clon."""
+    if ' -> ' in linea: linea = linea.split(' -> ', 1)[1]   # «enlace A -> B»: la dependencia es el destino B; A es solo el documento que enlaza
+    out = []
+    for m in re.finditer(r"'([^']+)'|\"([^\"]+)\"|(\S+)", linea):
+        x = next(g for g in m.groups() if g).strip('()[],;:').replace('\\', '/')
+        if raiz: x = re.sub('^' + re.escape(raiz.replace('\\', '/')) + '/?', '', x, flags=re.I)
+        cs = [c for c in x.split('/') if c not in ('', '.', '..')]
+        if cs and ('/' in x or re.search(r'\.\w{1,5}$', x) or x in privados): out.append('/'.join(cs))
+    return out
+def clasificar(v, ev, d, tracked, pub_bad, existe, raiz=''):
+    """NO_COMPROBADO_PÚBLICO solo si el verificador está declarado y CADA evidencia cita únicamente rutas privadas declaradas (componente exacto) y ausentes.
+    Una ruta pública ausente o alterada (pub_bad), una ruta no declarada o una evidencia sin ruta privada declarada dan FALLO. Nunca por coincidencia de subcadena."""
+    if not d: return 'FALLO', 'verificador sin dependencias privadas declaradas'
+    if not ev: return 'FALLO', 'fallo sin evidencias atribuibles'
+    priv = set(d['elementos_privados']); vd = pathlib.PurePosixPath(v).parent.as_posix()
+    for l in ev:
+        if any(c in l for c in d['lineas_consecuencia']): continue
+        ps = [(vd + '/' + p) if p not in tracked and p not in pub_bad and (vd + '/' + p) in (tracked | pub_bad) else p for p in rutas(l, raiz, priv)]
+        mal = [p for p in ps if p in pub_bad]
+        if mal: return 'FALLO', 'dependencia pública ausente o alterada: ' + mal[0]
+        sin = [p for p in ps if p not in tracked and not priv & set(p.split('/'))]
+        if sin: return 'FALLO', 'dependencia no declarada: ' + sin[0]
+        pr = [p for p in ps if p not in tracked]
+        if not pr: return 'FALLO', 'evidencia sin dependencia privada declarada: ' + l[:80]
+        pres = [p for p in pr if existe(p)]
+        if pres: return 'FALLO', 'la dependencia privada está presente y aun así falla: ' + pres[0]
+    return 'NO_COMPROBADO_PÚBLICO', d['motivo']
 def reg(estado, comp, detalle=''): RES.append({'estado': estado, 'comprobacion': comp, 'detalle': detalle})
 def main(argv):
     try: ver = G.versionados()
     except Exception as e: reg('ERROR_ENTORNO', 'git ls-files', type(e).__name__); return cierre(argv)
     # 1 integridad criptográfica del manifiesto público
+    pub_bad = set()
     mf = RAIZ / G.MANIFIESTO
     if not mf.exists(): reg('FALLO', 'Manifiesto_publico.sha256', 'no existe')
     else:
@@ -19,6 +48,7 @@ def main(argv):
             elif p not in ver or not (RAIZ / p).is_file(): cat['ausente'].append(p)
             elif G.huella(p) != h: cat['hash_distinto'].append(p)
         en = {p for _, p in ent}; cat['versionado_fuera_del_manifiesto'] = [p for p in ver if p not in en and p not in G.EXCLUSIONES]
+        pub_bad = set(cat['ausente'] + cat['hash_distinto'])
         for k in ('privado_en_manifiesto', 'ruta_personal', 'ausente', 'hash_distinto', 'versionado_fuera_del_manifiesto'): reg('FALLO' if cat[k] else 'OK', 'integridad: ' + k, '%d %s' % (len(cat[k]), cat[k][:3]) if cat[k] else '')
         reg('OK', 'integridad: entradas del manifiesto comprobadas', str(len(ent)))
     priv = [p for p in ver if G.PRIVADO.search(p)]; reg('FALLO' if priv else 'OK', 'ningún archivo privado versionado', str(priv[:3]) if priv else '')
@@ -31,9 +61,7 @@ def main(argv):
         except Exception as e: reg('ERROR_ENTORNO', v, type(e).__name__); continue
         if r.returncode == 0: reg('OK', v, 'declarado con dependencia privada pero se comprobó' if v in dep else ''); continue
         txt = r.stdout + r.stderr; ev = [l for l in txt.splitlines() if l.startswith(('FALLO', 'ERROR')) or re.search(r'FileNotFoundError|No such file|no puede encontrar', l)]
-        d = dep.get(v)
-        if d and ev and all(any(t in l for t in d['elementos_privados'] + d['lineas_consecuencia']) for l in ev) and any(not (RAIZ / pathlib.Path(v).parent / t).exists() and not (RAIZ / t).exists() for t in d['elementos_privados'][:1]): reg('NO_COMPROBADO_PÚBLICO', v, d['motivo'])
-        else: reg('FALLO', v, (ev or txt.splitlines() or [''])[-1][:140] if not d else 'fallo no atribuible a la dependencia declarada: ' + (next((l for l in ev if not any(t in l for t in d['elementos_privados'] + d['lineas_consecuencia'])), ev[0] if ev else ''))[:120])
+        vd = pathlib.PurePosixPath(v).parent.as_posix(); est, det = clasificar(v, ev, dep.get(v), set(ver), pub_bad, lambda p: (RAIZ / p).exists() or (RAIZ / vd / p).exists(), str(RAIZ)); reg(est, v, det)
     # 3 verificador del repositorio (integridad, seguridad de publicación)
     try:
         r = subprocess.run([sys.executable, '-B', 'verificar_repositorio.py', '--raiz', str(RAIZ)], cwd=RAIZ / 'INV-00.04', capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=300, env=dict(os.environ, PYTHONIOENCODING='utf-8'))

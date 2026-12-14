@@ -3,7 +3,7 @@ Uso: python -B generar_manifiesto_publico.py [--comprobar]   (sin argumentos esc
 import sys, re, hashlib, subprocess, pathlib
 AQUI = pathlib.Path(__file__).resolve().parent; RAIZ = AQUI.parent
 MANIFIESTO = 'INV-01.01.10.08/Manifiesto_publico.sha256'
-EXCLUSIONES = (MANIFIESTO, 'INV-01.01.10.08/Informe_Fase3.md', 'INV-01.01.10.08/resultados_F3.json')   # autorreferencia y resultados de la propia fase
+EXCLUSIONES = (MANIFIESTO, 'INV-01.01.10.08/Informe_Fase3.md', 'INV-01.01.10.08/resultados_F3.json', 'INV-01.01.10.08/resultados_F3_regresion.json', 'INV-01.01.10.08/Adenda_Informe_Fase3.md')   # autorreferencia y resultados de la propia fase
 PRIVADO = re.compile(r'(^|/)(Confidencial|Fuentes|Pilotos?|rebind|\.claude|\.env)(/|$)|odoo-enterprise-docker')
 PERSONAL = re.compile(r'[A-Za-z]:[\\/]|/Users/|/home/')
 TEXTO = {'.md', '.py', '.txt', '.json', '.jsonl', '.csv', '.sha256', '.sql', '.yml', '.yaml', '.toml', '.cfg', '.ini', '.sh', '.log'}

@@ -44,5 +44,5 @@ ch = subprocess.run(['git', '-C', str(RAIZ), 'diff', '--name-only', 'a9e1d85', '
 sha = [p for p in ch if p.endswith('.sha256') and not p.endswith(('Manifiesto_general.sha256', 'Manifiesto_publico.sha256'))]
 sel = subprocess.run(['git', '-C', str(RAIZ), 'diff', '--quiet', '114e9e0', '--', 'INV-01.01.10.05']).returncode == 0
 t('T9 manifiesto reproducible, sin otros manifiestos modificados y sellados intactos', gm and not sha and sel, 'cambiados .sha256 ajenos: %s' % sha)
-json.dump(T, open(AQUI / 'resultados_F3.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1, sort_keys=True)
+json.dump(T, open(sys.argv[sys.argv.index('--salida') + 1] if '--salida' in sys.argv else AQUI / 'resultados_F3.json', 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1, sort_keys=True)
 print('PRUEBAS %d/%d' % (sum(x['ok'] for x in T), len(T))); sys.exit(0 if all(x['ok'] for x in T) else 1)
