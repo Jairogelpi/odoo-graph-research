@@ -1,0 +1,52 @@
+[
+ {
+  "detalle": "[]",
+  "ok": true,
+  "prueba": "T1 clon limpio sin material privado"
+ },
+ {
+  "detalle": "{'OK': 23, 'NO_COMPROBADO_PÚBLICO': 7, 'AVISO': 1}",
+  "ok": true,
+  "prueba": "T2 verificación pública sin dependencias privadas: 0 FALLO, 0 ERROR_ENTORNO"
+ },
+ {
+  "detalle": "31 líneas",
+  "ok": true,
+  "prueba": "T3 dos ejecuciones con resultados normalizados idénticos"
+ },
+ {
+  "detalle": "NCP=6 OK_py=15",
+  "ok": true,
+  "prueba": "T7 los 6 con dependencia privada = NO_COMPROBADO_PÚBLICO exacto; los verificadores históricos comprobables OK"
+ },
+ {
+  "detalle": "",
+  "ok": true,
+  "prueba": "T10 el clon queda sin cambios tras ejecutar los verificadores"
+ },
+ {
+  "detalle": "",
+  "ok": true,
+  "prueba": "T4 N1 archivo privado sintético en el manifiesto ⇒ FALLO"
+ },
+ {
+  "detalle": "",
+  "ok": true,
+  "prueba": "T5 N2 alteración de un archivo público ⇒ FALLO"
+ },
+ {
+  "detalle": "",
+  "ok": true,
+  "prueba": "T6 N3 dependencia pública ausente ⇒ FALLO de manifiesto y FALLO (no NO_COMPROBADO_PÚBLICO) del verificador"
+ },
+ {
+  "detalle": "1820 líneas; rc actual=0",
+  "ok": true,
+  "prueba": "T8 modo interno actual: 0 fallos y mismas comprobaciones que la versión previa (salvo su propia huella y la copia temporal)"
+ },
+ {
+  "detalle": "cambiados .sha256 ajenos: []",
+  "ok": true,
+  "prueba": "T9 manifiesto reproducible, sin otros manifiestos modificados y sellados intactos"
+ }
+]
