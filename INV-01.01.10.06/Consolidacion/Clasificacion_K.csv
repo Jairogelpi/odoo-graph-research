@@ -1,0 +1,184 @@
+K;nivel_declarado;clase_exclusiva;resultado_hipotesis;disponibilidad_evidencia;suficiencia_segun_nivel;n_enlaces_archivo;n_enlaces_externos;n_enlaces_no_publicados;sin_limite
+K01;3;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;no
+K02;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;no
+K03;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;no
+K04;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;no
+K05;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;2;0;0;no
+K06;4;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;2;0;0;no
+K07;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;2;0;0;no
+K08;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;no
+K09;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;no
+K10;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;no
+K11;4;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;2;0;0;no
+K12;3;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;no
+K13;2;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;no
+K14;3;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;no
+K15;4;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;2;0;0;no
+K16;sin_nivel;E sin nivel asignable (evidencia fuera del repositorio);no_registrado_en_la_fila;privada;no_valorable;0;2;0;si
+K17;sin_nivel;E sin nivel asignable (evidencia fuera del repositorio);no_registrado_en_la_fila;privada;no_valorable;0;2;0;si
+K18;sin_nivel;E sin nivel asignable (evidencia fuera del repositorio);refutada;privada;no_valorable;0;3;0;si
+K19;sin_nivel;E sin nivel asignable (evidencia fuera del repositorio);no_registrado_en_la_fila;privada;no_valorable;0;2;0;si
+K20;sin_nivel;E sin nivel asignable (evidencia fuera del repositorio);no_registrado_en_la_fila;privada;no_valorable;1;2;1;si
+K21;3 · Contraste documental con captura;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K22;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;si
+K23;4 · Validado;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K24;4 · Validado;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K25;2 · Comprendido;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K26;2 · Comprendido;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K27;2 · Comprendido;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K28;2 · Comprendido;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K29;2 · Comprendido;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K30;2 · Comprendido;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K31;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K32;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K33;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K34;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K35;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K36;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K37;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K38;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K39;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K40;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K41;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K42;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K43;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K44;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K45;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;no
+K46;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K47;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K48;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K49;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K50;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K51;4 · Validado localmente;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K52;3 · Observado, mecanismo sin determinar;B parcial (nivel 3);no_registrado_en_la_fila;privada;parcial;0;0;0;si
+K53;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K54;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K55;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K56;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K57;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K58;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K59;1 · Deducido de un caso;D no evaluada (nivel 1 o hipotesis de diseno);no_registrado_en_la_fila;publica;insuficiente;0;0;0;si
+K60;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K61;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K62;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K63;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K64;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K65;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;1;0;0;si
+K66;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K67;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K68;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K69;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K70;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K71;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K72;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K73;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K74;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K75;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K76;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K77;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K78;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K79;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K80;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K81;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K82;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K83;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K84;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K85;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K86;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K87;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K88;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K89;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K90;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K91;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K92;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K93;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K94;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K95;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K96;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K97;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K98;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K99;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K100;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K101;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K102;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K103;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K104;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K105;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K106;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K107;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K108;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K109;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K110;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K111;4 · Experimento;A demostrada en su alcance (nivel 4);refutada;publica;ejecutada;0;0;0;si
+K112;4 · Experimento;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K113;2 · Síntesis documental;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;si
+K114;2 · Síntesis documental;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;si
+K115;4 · Experimento local;A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K116;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;1;0;0;si
+K117;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;1;0;0;si
+K118;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K119;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K120;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K121;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K122;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K123;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K124;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K125;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;0;0;0;si
+K126;2 · Reconstrucción estática;C parcial (nivel 2, sin ejecucion);no_registrado_en_la_fila;publica;sin_ejecucion;2;0;0;si
+K127;3 · Contrastado con extracción existente;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K128;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;1;0;0;si
+K129;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;1;0;0;si
+K130;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K131;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K132;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K133;4 · Experimento (extracción);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;0;0;0;si
+K134;3 · Análisis documental;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K135;3 · Análisis documental;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K136;3 · Análisis documental;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K137;2 · Hipótesis de diseño;D no evaluada (nivel 1 o hipotesis de diseno);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;si
+K138;1 · Sin evidencia propia;D no evaluada (nivel 1 o hipotesis de diseno);no_registrado_en_la_fila;ausente;insuficiente;1;0;0;si
+K139;2 · Hipótesis de diseño;D no evaluada (nivel 1 o hipotesis de diseno);no_registrado_en_la_fila;publica;sin_ejecucion;1;0;0;si
+K140;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K141;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K142;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K143;4 · Experimento (copias de capturas);A demostrada en su alcance (nivel 4);no_registrado_en_la_fila;publica;ejecutada;1;0;0;si
+K144;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K145;1 · Sin evidencia propia;D no evaluada (nivel 1 o hipotesis de diseno);no_registrado_en_la_fila;ausente;insuficiente;1;0;0;si
+K146;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K147;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K148;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K149;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K150;3 · Auditoría;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K151;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K152;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K153;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K154;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K155;3 · Gobernanza;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K156;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K157;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;0;0;0;si
+K158;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;0;0;0;si
+K159;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;0;0;0;si
+K160;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;0;0;0;si
+K161;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;0;0;0;si
+K162;3 · Bibliografía;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K163;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K164;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K165;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K166;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;0;0;0;si
+K167;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;0;0;0;si
+K168;3 · Formalización;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K169;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K170;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K171;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K172;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K173;3 · Experimento de desarrollo;B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K174;3 · Evaluación pública (10.04 A);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K175;3 · Evaluación pública (10.04 A);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K176;3 · Evaluación pública (10.04 A);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K177;3 · Evaluación pública (10.04 A);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K178;3 · Evaluación pública (10.04 A);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K179;3 · Selección arquitectónica (10.05);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K180;3 · Selección arquitectónica (10.05);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
+K181;3 · Selección arquitectónica (10.05);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K182;3 · Selección arquitectónica (10.05);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;2;0;0;si
+K183;3 · Incremento 1 del Core (OGC-001);B parcial (nivel 3);no_registrado_en_la_fila;publica;parcial;1;0;0;si
